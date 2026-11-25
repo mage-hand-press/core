@@ -80,25 +80,25 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795647921511
-      modifiedTime: 1795647991946
+      createdTime: 1795649465668
+      modifiedTime: 1795649465668
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    _key: '!items.effects!mhpEarthstrength.W7kmd8pVypLWJomU'
+    _key: '!items.effects!mhpWardEarthstre.W7kmd8pVypLWJomU'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
+  systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321170408
-  modifiedTime: 1795647642651
+  createdTime: 1795649465668
+  modifiedTime: 1795649465669
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpEarthstrength
+_id: mhpWardEarthstre
 sort: 203125
 ownership:
   default: 0
-_key: '!items!mhpEarthstrength'
+_key: '!items!mhpWardEarthstre'

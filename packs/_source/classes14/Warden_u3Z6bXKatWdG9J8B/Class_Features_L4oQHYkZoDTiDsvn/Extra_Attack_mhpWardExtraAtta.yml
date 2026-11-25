@@ -1,13 +1,12 @@
 folder: L4oQHYkZoDTiDsvn
-name: Crippling
+name: Extra Attack
 type: feat
-img: icons/skills/melee/strike-dagger-blood-red.webp
+img: icons/skills/melee/spear-tips-three-purple.webp
 system:
   description:
     value: >-
-      <p>When you hit a creature with a melee weapon attack, its speed is reduced by 10 feet, to a
-      minimum of 0, until the end of its next turn, and it can’t take the Dash action until the end
-      of its turn.</p>
+      <div><p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the
+      Attack action on your turn.</p></div>
     chat: ''
   source:
     custom: ''
@@ -27,27 +26,27 @@ system:
     subtype: ''
   requirements: Warden
   properties: []
-  identifier: crippling
+  identifier: extra-attack
   activities: {}
   advancement: {}
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
-    level: 2
+    level: 5
 effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
+  systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321172679
-  modifiedTime: 1795647110449
+  createdTime: 1795649408287
+  modifiedTime: 1795649408287
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpCrippling0000
-sort: 225000
+_id: mhpWardExtraAtta
+sort: 193750
 ownership:
   default: 0
-_key: '!items!mhpCrippling0000'
+_key: '!items!mhpWardExtraAtta'

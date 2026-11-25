@@ -54,8 +54,8 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1777321137883
-      modifiedTime: 1795647817498
+      createdTime: 1795649465805
+      modifiedTime: 1795649465805
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -88,23 +88,33 @@ effects:
           conditions: '{}'
           replacement: ''
           priority: null
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
     sort: 0
     start: null
     showIcon: 1
     folder: null
-    _key: '!items.effects!mhpWildblood0000.lJQ1EmNHzF7dMVbg'
+    _key: '!items.effects!mhpWardWildblood.lJQ1EmNHzF7dMVbg'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
+  systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321137883
-  modifiedTime: 1795647644229
+  createdTime: 1795649465805
+  modifiedTime: 1795649465806
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpWildblood0000
+_id: mhpWardWildblood
 sort: 201563
 ownership:
   default: 0
-_key: '!items!mhpWildblood0000'
+_key: '!items!mhpWardWildblood'

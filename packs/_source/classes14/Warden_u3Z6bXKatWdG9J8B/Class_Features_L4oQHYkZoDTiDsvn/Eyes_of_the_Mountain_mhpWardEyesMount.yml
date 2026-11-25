@@ -54,8 +54,8 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1777321134883
-      modifiedTime: 1795648352732
+      createdTime: 1795649465689
+      modifiedTime: 1795649465689
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -80,23 +80,33 @@ effects:
           conditions: '{}'
           replacement: ''
           priority: null
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
     sort: 0
     start: null
     showIcon: 1
     folder: null
-    _key: '!items.effects!mhpEyesMountain0.GTyn1E5wmYjePTry'
+    _key: '!items.effects!mhpWardEyesMount.GTyn1E5wmYjePTry'
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321134883
-  modifiedTime: 1795648376325
+  createdTime: 1795649465689
+  modifiedTime: 1795649465690
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpEyesMountain0
+_id: mhpWardEyesMount
 sort: 159375
 ownership:
   default: 0
-_key: '!items!mhpEyesMountain0'
+_key: '!items!mhpWardEyesMount'

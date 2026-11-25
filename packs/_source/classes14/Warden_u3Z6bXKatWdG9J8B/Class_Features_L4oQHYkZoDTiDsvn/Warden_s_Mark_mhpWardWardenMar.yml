@@ -47,12 +47,14 @@ system:
         spellSlot: true
       description:
         chatFlavor: ''
+        value: ''
       duration:
         concentration: false
         value: '1'
         units: minute
         special: ''
         override: false
+        expiry: null
       effects:
         - _id: iLIUqL40a84Mqgp1
           uuid: null
@@ -96,6 +98,7 @@ system:
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+      behaviors: []
   advancement: {}
   identifier: wardens-mark
   enchant: {}
@@ -143,25 +146,25 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795647327653
-      modifiedTime: 1795647371220
+      createdTime: 1795649408111
+      modifiedTime: 1795649408111
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    _key: '!items.effects!mhpWardensMarkor.iLIUqL40a84Mqgp1'
+    _key: '!items.effects!mhpWardWardenMar.iLIUqL40a84Mqgp1'
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321172740
-  modifiedTime: 1795647381826
+  createdTime: 1795649408111
+  modifiedTime: 1795649408111
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpWardensMarkor
+_id: mhpWardWardenMar
 sort: 162500
 ownership:
   default: 0
-_key: '!items!mhpWardensMarkor'
+_key: '!items!mhpWardWardenMar'

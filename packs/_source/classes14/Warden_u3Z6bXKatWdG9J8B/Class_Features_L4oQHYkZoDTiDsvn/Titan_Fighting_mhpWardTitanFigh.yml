@@ -48,11 +48,11 @@ effects:
     description: ''
     statuses: []
     _stats:
-      coreVersion: '14.367'
+      coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.0.0
-      createdTime: 1777321177965
-      modifiedTime: 1788545797037
+      systemVersion: 6.1.1
+      createdTime: 1795649465785
+      modifiedTime: 1795649465785
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -69,23 +69,33 @@ effects:
           _id: J9obzBhYI5QjBUqU
           conditions: '{}'
           replacement: ''
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
     sort: 0
     start: null
     showIcon: 1
     folder: null
-    _key: '!items.effects!mhpTitanFighting.U9eqH5j69zhqeD1P'
+    _key: '!items.effects!mhpWardTitanFigh.U9eqH5j69zhqeD1P'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
+  systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321177965
-  modifiedTime: 1795647109364
+  createdTime: 1795649465785
+  modifiedTime: 1795649465785
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpTitanFighting
+_id: mhpWardTitanFigh
 sort: 187500
 ownership:
   default: 0
-_key: '!items!mhpTitanFighting'
+_key: '!items!mhpWardTitanFigh'

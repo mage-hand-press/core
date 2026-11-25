@@ -1,16 +1,17 @@
 folder: L4oQHYkZoDTiDsvn
-name: Sentinel's Stand
+name: Sentinel's Step
 type: feat
-img: icons/magic/defensive/shield-barrier-glowing-blue.webp
+img: icons/magic/nature/plant-bamboo-green.webp
 system:
   description:
     value: >-
-      <p>Wardens are towers that cannot easily be felled. At 1st level, choose one of the following
-      features.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie
+      <div><p>Wardens are faultless trackers who can navigate hazardous terrain with ease. At 7th
+      level, select one of the following
+      features.</p></div><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpEarthstrength
       caption=false cite=false
-      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpPrimalToughne
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpThunderingCha
       caption=false cite=false
-      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpStalwartSpiri
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWildblood0000
       caption=false cite=false nameStyle=h5]</p>
     chat: ''
   source:
@@ -31,25 +32,25 @@ system:
     subtype: ''
   requirements: Warden
   properties: []
-  identifier: sentinels-stand
+  identifier: sentinels-step
   activities: {}
   advancement:
-    oKvzv4BLsqToPh7G:
+    CNVUqgFzjJZ0yGOY:
       name: ''
       type: ItemChoice
-      _id: oKvzv4BLsqToPh7G
+      _id: CNVUqgFzjJZ0yGOY
       configuration:
         allowDrops: false
         choices:
-          '1':
+          '7':
             count: 1
             replacement: false
         pool:
           - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpEarthstrength
           - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPrimalToughne
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpStalwartSpiri
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpThunderingCha
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWildblood0000
             sort: 0
         restriction:
           list: []
@@ -62,26 +63,26 @@ system:
         added: {}
         replaced: {}
       hint: >-
-        <p>Wardens are towers that cannot easily be felled. At 1st level, choose one of the
-        following features.</p>
+        <div><p>Wardens are faultless trackers who can navigate hazardous terrain with ease. At 7th
+        level, select one of the following features.</p></div>
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
-    level: 1
+    level: 7
 effects: []
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321173756
-  modifiedTime: 1795646809319
+  createdTime: 1795649408326
+  modifiedTime: 1795649408326
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpSentinelsStan
-sort: 100000
+_id: mhpWardSentinSte
+sort: 206250
 ownership:
   default: 0
-_key: '!items!mhpSentinelsStan'
+_key: '!items!mhpWardSentinSte'

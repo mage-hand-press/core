@@ -1,15 +1,13 @@
 folder: L4oQHYkZoDTiDsvn
-name: Warden's Grasp
+name: Interrupt
 type: feat
-img: icons/skills/melee/maneuver-sword-katana-yellow.webp
+img: icons/skills/melee/swords-parry-block-yellow.webp
 system:
   description:
     value: >-
-      <p>At 1st level, as a bonus action, you can use the force of your daunting presence to ensnare
-      nearby enemies into combat. Until the start of your next turn, you can’t move, and each Large
-      or smaller creature you choose within 5 feet of you can’t willingly move away from you unless
-      it first takes the &amp;Reference[Disengage] action.</p><p>At 14th level, the range of this
-      ability increases to 10 feet.</p>
+      <div><p>Starting at 10th level, when a creature hits you with an attack, you can use your
+      reaction to prevent one of its subsequent strikes. If the creature could make additional
+      attacks before the end of the turn, it can make one fewer than normal.</p></div>
     chat: ''
   source:
     custom: ''
@@ -34,9 +32,9 @@ system:
       _id: dnd5eactivity000
       type: utility
       activation:
-        type: bonus
+        type: reaction
         value: 1
-        condition: ''
+        condition: when a creature hits you with an attack
         override: false
       consumption:
         targets: []
@@ -46,16 +44,16 @@ system:
         spellSlot: true
       description:
         chatFlavor: ''
+        value: ''
       duration:
         concentration: false
-        value: '1'
-        units: round
+        value: ''
+        units: inst
         special: ''
         override: false
-        expiry: sourceStart
+        expiry: null
       effects: []
       range:
-        value: '5'
         units: self
         special: ''
         override: false
@@ -63,17 +61,17 @@ system:
         template:
           count: ''
           contiguous: false
-          type: radius
-          size: '@scale.wardens-grasp.radius'
+          type: ''
+          size: ''
           width: ''
           height: ''
           units: ft
           stationary: false
         affects:
           count: ''
-          type: creature
+          type: ''
           choice: false
-          special: Large of smaller
+          special: ''
         prompt: true
         override: false
       uses:
@@ -97,43 +95,27 @@ system:
         requireMagic: false
         identifier: ''
       name: ''
-  advancement:
-    Gl6VIp8seqSiOdEE:
-      name: Warden's Grasp Radius
-      type: ScaleValue
-      _id: Gl6VIp8seqSiOdEE
-      configuration:
-        identifier: radius
-        type: distance
-        distance:
-          units: ft
-        scale:
-          '1':
-            value: 5
-          '14':
-            value: 10
-      flags: {}
-      value: {}
-      hint: ''
-  identifier: wardens-grasp
+      behaviors: []
+  advancement: {}
+  identifier: interrupt
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
-    level: 1
+    level: 10
 effects: []
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321135674
-  modifiedTime: 1795647039500
+  createdTime: 1795649408416
+  modifiedTime: 1795649408417
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpWardensGraspo
-sort: 200000
+_id: mhpWardInterrupt
+sort: 200782
 ownership:
   default: 0
-_key: '!items!mhpWardensGraspo'
+_key: '!items!mhpWardInterrupt'

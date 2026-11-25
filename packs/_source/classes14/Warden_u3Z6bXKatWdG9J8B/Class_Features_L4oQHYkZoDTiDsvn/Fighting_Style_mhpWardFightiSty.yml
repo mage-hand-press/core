@@ -79,13 +79,13 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321146541
-  modifiedTime: 1795647220673
+  createdTime: 1795649408081
+  modifiedTime: 1795649408082
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpFightingStyl7
+_id: mhpWardFightiSty
 sort: 250000
 ownership:
   default: 0
-_key: '!items!mhpFightingStyl7'
+_key: '!items!mhpWardFightiSty'

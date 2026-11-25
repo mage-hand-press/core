@@ -54,9 +54,9 @@ effects:
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.0.0
-      createdTime: 1777321167218
-      modifiedTime: 1795647576188
+      systemVersion: 6.1.1
+      createdTime: 1795649408181
+      modifiedTime: 1795649408181
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -89,11 +89,21 @@ effects:
           _id: XX9fSwQOTOTeZYXH
           conditions: '{}'
           replacement: ''
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
     sort: 0
     start: null
     showIcon: 1
     folder: null
-    _key: '!items.effects!mhpWardensResol1.hCgz7ukyZVLcJcFg'
+    _key: '!items.effects!mhpWardWardenRes.hCgz7ukyZVLcJcFg'
   - origin: null
     duration:
       value: null
@@ -111,8 +121,8 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795647468352
-      modifiedTime: 1795647560045
+      createdTime: 1795649408181
+      modifiedTime: 1795649408181
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -232,19 +242,19 @@ effects:
     showIcon: 1
     folder: null
     _id: P3WPT9rACQ5aHo2m
-    _key: '!items.effects!mhpWardensResol1.P3WPT9rACQ5aHo2m'
+    _key: '!items.effects!mhpWardWardenRes.P3WPT9rACQ5aHo2m'
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321167218
-  modifiedTime: 1795647601756
+  createdTime: 1795649408181
+  modifiedTime: 1795649408182
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpWardensResol1
+_id: mhpWardWardenRes
 sort: 156250
 ownership:
   default: 0
-_key: '!items!mhpWardensResol1'
+_key: '!items!mhpWardWardenRes'

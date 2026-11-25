@@ -115,8 +115,8 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1777321154547
-      modifiedTime: 1795647886364
+      createdTime: 1795649465766
+      modifiedTime: 1795649465766
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -133,23 +133,33 @@ effects:
           _id: 6uYzSdwjyOtuRxrv
           conditions: '{}'
           replacement: ''
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
     sort: 0
     start: null
     showIcon: 1
     folder: null
-    _key: '!items.effects!mhpThunderingCha.1JYhYhFqPiKtG95V'
+    _key: '!items.effects!mhpWardThundeCha.1JYhYhFqPiKtG95V'
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321154547
-  modifiedTime: 1795647858428
+  createdTime: 1795649465766
+  modifiedTime: 1795649465767
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpThunderingCha
+_id: mhpWardThundeCha
 sort: 190625
 ownership:
   default: 0
-_key: '!items!mhpThunderingCha'
+_key: '!items!mhpWardThundeCha'

@@ -1,10 +1,10 @@
 folder: L4oQHYkZoDTiDsvn
-name: Stalwart Spirit
+name: Armor Proficiency
 type: feat
-img: icons/magic/symbols/runes-star-pentagon-blue.webp
+img: icons/magic/defensive/shield-barrier-flaming-diamond-teal-purple.webp
 system:
   description:
-    value: <p>You gain proficiency in one saving throw of your choice.</p>
+    value: <p>You gain proficiency with heavy armor.</p>
     chat: ''
   source:
     custom: ''
@@ -24,24 +24,23 @@ system:
     subtype: ''
   requirements: Warden
   properties: []
-  identifier: stalwart-spirit
+  identifier: armor-proficiency
   activities: {}
   advancement:
-    J4RHtDnScKOaQwz4:
+    CfbnJ3vY8kbpX2LD:
       name: ''
       type: Trait
-      _id: J4RHtDnScKOaQwz4
+      _id: CfbnJ3vY8kbpX2LD
       configuration:
         allowReplacements: false
-        choices:
-          - count: 1
-            pool:
-              - saves:*
-        grants: []
+        choices: []
+        grants:
+          - armor:hvy
         mode: default
       flags: {}
       level: 1
-      hint: <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpStalwartSpiri inline]</p>
+      hint: <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie inline]</p>
+      value: {}
   enchant: {}
   prerequisites:
     items: []
@@ -53,13 +52,13 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1777321143530
-  modifiedTime: 1795646747096
+  createdTime: 1795649465631
+  modifiedTime: 1795649465632
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpStalwartSpiri
-sort: 175000
+_id: mhpWardArmorProf
+sort: 300000
 ownership:
   default: 0
-_key: '!items!mhpStalwartSpiri'
+_key: '!items!mhpWardArmorProf'
