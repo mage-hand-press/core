@@ -1,0 +1,87 @@
+folder: L4oQHYkZoDTiDsvn
+name: Sentinel's Stand
+type: feat
+img: icons/magic/defensive/shield-barrier-glowing-blue.webp
+system:
+  description:
+    value: >-
+      <p>Wardens are towers that cannot easily be felled. At 1st level, choose one of the following
+      features.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie
+      caption=false cite=false
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpPrimalToughne
+      caption=false cite=false
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpStalwartSpiri
+      caption=false cite=false nameStyle=h5]</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: sentinels-stand
+  activities: {}
+  advancement:
+    oKvzv4BLsqToPh7G:
+      name: ''
+      type: ItemChoice
+      _id: oKvzv4BLsqToPh7G
+      configuration:
+        allowDrops: false
+        choices:
+          '1':
+            count: 1
+            replacement: false
+        pool:
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPrimalToughne
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpStalwartSpiri
+            sort: 0
+        restriction:
+          list: []
+          school: []
+        sorting: a
+        spell: null
+        type: null
+      flags: {}
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        <p>Wardens are towers that cannot easily be felled. At 1st level, choose one of the
+        following features.</p>
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1777321173756
+  modifiedTime: 1795646809319
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpSentinelsStan
+sort: 100000
+ownership:
+  default: 0
+_key: '!items!mhpSentinelsStan'

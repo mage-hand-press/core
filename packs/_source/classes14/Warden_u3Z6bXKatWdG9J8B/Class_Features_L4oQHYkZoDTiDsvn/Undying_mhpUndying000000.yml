@@ -1,0 +1,124 @@
+folder: L4oQHYkZoDTiDsvn
+name: Undying
+type: feat
+img: icons/magic/death/hand-dirt-undead-zombie.webp
+system:
+  description:
+    value: >-
+      <div><p>At 9th level, when you are reduced to 0 hit points and aren’t killed outright, you can
+      choose to drop to 1 hit point instead.</p><p>Once you use this feature, you can’t use it again
+      until you finish a long rest.</p></div>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  cover: null
+  crewed: false
+  uses:
+    max: '1'
+    recovery:
+      - period: lr
+        type: recoverAll
+    spent: 0
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  activities:
+    GvvLeJoPWUACK4FR:
+      type: heal
+      name: ''
+      _id: GvvLeJoPWUACK4FR
+      img: ''
+      sort: 0
+      activation:
+        type: special
+        override: false
+        condition: when you are reduced to 0 hit points and aren’t killed outright
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      healing:
+        types:
+          - healing
+        custom:
+          enabled: true
+          formula: '1'
+        modifiers: []
+        scaling:
+          number: 1
+        number: null
+        denomination: null
+        bonus: ''
+  advancement: {}
+  identifier: undying
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 9
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1788545798079
+  modifiedTime: 1795648085565
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpUndying000000
+sort: 168750
+ownership:
+  default: 0
+_key: '!items!mhpUndying000000'

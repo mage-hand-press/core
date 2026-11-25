@@ -1,0 +1,19 @@
+type: Item
+folder: u3Z6bXKatWdG9J8B
+name: Class Features
+color: '#3a6f3f'
+sorting: a
+_id: L4oQHYkZoDTiDsvn
+description: ''
+sort: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795646160722
+  modifiedTime: 1795646160722
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!L4oQHYkZoDTiDsvn'

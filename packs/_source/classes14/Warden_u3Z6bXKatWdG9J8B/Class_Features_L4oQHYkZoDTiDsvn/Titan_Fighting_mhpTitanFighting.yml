@@ -1,0 +1,91 @@
+folder: L4oQHYkZoDTiDsvn
+name: Titan Fighting
+type: feat
+img: icons/skills/social/intimidation-impressing.webp
+system:
+  description:
+    value: <p>You gain a +2 bonus to melee weapon attacks you make against Large or larger creatures.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: titan-fighting
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: true
+    _id: U9eqH5j69zhqeD1P
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Titan Fighting
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.367'
+      systemId: dnd5e
+      systemVersion: 6.0.0
+      createdTime: 1777321177965
+      modifiedTime: 1788545797037
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/weapons/swords/greatsword-crossguard-blue.webp
+    type: base
+    system:
+      changes:
+        - key: system.bonuses.mwak
+          value: 2
+          priority: null
+          type: add
+          phase: initial
+          _id: J9obzBhYI5QjBUqU
+          conditions: '{}'
+          replacement: ''
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpTitanFighting.U9eqH5j69zhqeD1P'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.370'
+  createdTime: 1777321177965
+  modifiedTime: 1795647109364
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpTitanFighting
+sort: 187500
+ownership:
+  default: 0
+_key: '!items!mhpTitanFighting'

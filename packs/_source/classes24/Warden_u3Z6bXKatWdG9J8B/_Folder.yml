@@ -1,0 +1,19 @@
+type: Item
+folder: null
+name: Warden
+color: '#578d5b'
+sorting: a
+_id: u3Z6bXKatWdG9J8B
+description: ''
+sort: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795646145587
+  modifiedTime: 1795646150445
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!u3Z6bXKatWdG9J8B'

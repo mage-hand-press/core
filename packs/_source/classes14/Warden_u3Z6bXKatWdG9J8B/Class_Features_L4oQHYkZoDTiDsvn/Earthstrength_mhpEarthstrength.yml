@@ -1,0 +1,104 @@
+folder: L4oQHYkZoDTiDsvn
+name: Earthstrength
+type: feat
+img: icons/magic/earth/strike-fist-stone-light.webp
+system:
+  description:
+    value: >-
+      <div><p>You possess the might of the earth itself. Your carrying capacity doubles, and you
+      have advantage on ability checks and saving throws you make to prevent being moved against
+      your will or knocked prone.</p></div>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: earthstrength
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 7
+effects:
+  - name: Earthstrength
+    img: icons/magic/earth/strike-fist-stone-light.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpEarthstrength
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.encumbrance.multipliers.overall
+          type: multiply
+          value: 2
+          phase: initial
+          _id: zSKxQsRzzKuZJLHa
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: W7kmd8pVypLWJomU
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795647921511
+      modifiedTime: 1795647991946
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpEarthstrength.W7kmd8pVypLWJomU'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.370'
+  createdTime: 1777321170408
+  modifiedTime: 1795647642651
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpEarthstrength
+sort: 203125
+ownership:
+  default: 0
+_key: '!items!mhpEarthstrength'

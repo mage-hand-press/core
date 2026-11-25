@@ -1,0 +1,88 @@
+folder: L4oQHYkZoDTiDsvn
+name: Sentinel's Soul
+type: feat
+img: icons/magic/control/debuff-energy-hold-levitate-blue-yellow.webp
+system:
+  description:
+    value: >-
+      <div><p>Wardens are unshakable guardians that can’t be bowed. At 18th level, choose one of the
+      following
+      features:</p></div><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpAgelessGuardi
+      caption=false cite=false
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpEyesMountain0
+      caption=false cite=false
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpImpenetrableM
+      caption=false cite=false nameStyle=h5]</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: sentinels-soul
+  activities: {}
+  advancement:
+    eXWU28zLsnaErE7n:
+      name: ''
+      type: ItemChoice
+      _id: eXWU28zLsnaErE7n
+      configuration:
+        allowDrops: false
+        choices:
+          '18':
+            count: 1
+            replacement: false
+        pool:
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpAgelessGuardi
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpEyesMountain0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpImpenetrableM
+            sort: 0
+        restriction:
+          list: []
+          school: []
+        sorting: a
+        spell: null
+        type: null
+      flags: {}
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        <div><p>Wardens are unshakable guardians that can’t be bowed. At 18th level, choose one of
+        the following features.</p></div>
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 18
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1777321171426
+  modifiedTime: 1795648277901
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpSentinelsSoul
+sort: 200391
+ownership:
+  default: 0
+_key: '!items!mhpSentinelsSoul'

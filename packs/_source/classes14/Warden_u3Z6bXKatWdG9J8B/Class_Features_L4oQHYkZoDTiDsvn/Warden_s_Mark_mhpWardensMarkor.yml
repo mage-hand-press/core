@@ -1,0 +1,167 @@
+folder: L4oQHYkZoDTiDsvn
+name: Warden's Mark
+type: feat
+img: icons/magic/symbols/runes-star-blue.webp
+system:
+  description:
+    value: >-
+      <div><p>At 2nd level, you can use your bonus action to mark a creature you can see within 30
+      feet of you. While a marked creature is within 5 feet of you, it has disadvantage on attack
+      rolls against creatures other than you. The mark lasts for 1 minute, or until you mark another
+      creature or become &amp;Reference[incapacitated apply=false]{incapacitated}.</p><p>At 11th
+      level, whenever you take the Attack action on your turn, you can make one additional attack as
+      part of that action against a creature you have marked.</p></div>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: bonus
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: '1'
+        units: minute
+        special: ''
+        override: false
+      effects:
+        - _id: iLIUqL40a84Mqgp1
+          uuid: null
+          level: {}
+      range:
+        value: '30'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: '1'
+          type: creature
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  advancement: {}
+  identifier: wardens-mark
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects:
+  - name: Warden's Mark
+    img: icons/magic/symbols/runes-star-blue.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpWardensMarkor
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: iLIUqL40a84Mqgp1
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>While within 5 feet of the creature that marked you, you have disadvantage on attack rolls
+      agains creatures other than it.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses:
+      - marked
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795647327653
+      modifiedTime: 1795647371220
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpWardensMarkor.iLIUqL40a84Mqgp1'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1777321172740
+  modifiedTime: 1795647381826
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWardensMarkor
+sort: 162500
+ownership:
+  default: 0
+_key: '!items!mhpWardensMarkor'

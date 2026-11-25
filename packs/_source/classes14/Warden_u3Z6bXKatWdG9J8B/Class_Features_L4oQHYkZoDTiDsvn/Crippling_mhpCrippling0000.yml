@@ -1,0 +1,53 @@
+folder: L4oQHYkZoDTiDsvn
+name: Crippling
+type: feat
+img: icons/skills/melee/strike-dagger-blood-red.webp
+system:
+  description:
+    value: >-
+      <p>When you hit a creature with a melee weapon attack, its speed is reduced by 10 feet, to a
+      minimum of 0, until the end of its next turn, and it can’t take the Dash action until the end
+      of its turn.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: crippling
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.370'
+  createdTime: 1777321172679
+  modifiedTime: 1795647110449
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpCrippling0000
+sort: 225000
+ownership:
+  default: 0
+_key: '!items!mhpCrippling0000'

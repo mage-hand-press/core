@@ -1,0 +1,57 @@
+folder: vjRGxHBVYnRrqMCq
+name: Great Weapon Fighting
+type: feat
+img: icons/skills/melee/hand-grip-sword-white-brown.webp
+system:
+  description:
+    value: >-
+      <p>When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you
+      are wielding with two hands, you can reroll the die and must use the new roll, even if the new
+      roll is a 1 or a 2. The weapon must have the two-handed or versatile property for you to gain
+      this benefit.</p><p></p><p><em><strong>*Foundry Note:</strong> The user will have to copy the
+      following formula(s) into their weapon damage formula. 1d4r&lt;3, 1d6r&lt;3, 1d8r&lt;3,
+      1d10r&lt;3, 1d12r&lt;3, 2d6r&lt;3. Also, keep the @mod in the damage formula if they are
+      proficient with the weapon. (For Example: 1d4r&lt;3 + @mod)</em></p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: great-weapon-fighting
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.370'
+  createdTime: 1777321149936
+  modifiedTime: 1795647150259
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpGreatWeaponFi
+sort: 100000
+ownership:
+  default: 0
+_key: '!items!mhpGreatWeaponFi'

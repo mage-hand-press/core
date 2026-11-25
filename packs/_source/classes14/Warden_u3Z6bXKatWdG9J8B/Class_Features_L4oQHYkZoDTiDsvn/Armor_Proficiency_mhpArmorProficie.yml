@@ -1,0 +1,63 @@
+folder: L4oQHYkZoDTiDsvn
+name: Armor Proficiency
+type: feat
+img: icons/magic/defensive/shield-barrier-flaming-diamond-teal-purple.webp
+system:
+  description:
+    value: <p>You gain proficiency with heavy armor.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: armor-proficiency
+  activities: {}
+  advancement:
+    CfbnJ3vY8kbpX2LD:
+      name: ''
+      type: Trait
+      _id: CfbnJ3vY8kbpX2LD
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - armor:hvy
+        mode: default
+      flags: {}
+      level: 1
+      hint: <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie inline]</p>
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1777321178386
+  modifiedTime: 1795646599603
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpArmorProficie
+sort: 300000
+ownership:
+  default: 0
+_key: '!items!mhpArmorProficie'

@@ -1,0 +1,54 @@
+folder: L4oQHYkZoDTiDsvn
+name: Champion's Call
+type: feat
+img: icons/commodities/treasure/horn-carved-banded.webp
+system:
+  description:
+    value: >-
+      <p>By the time you reach 3rd level, you feel the inexorable pull of an important duty or task
+      that you assume as your own. No outside force compels your choice or enforces your conduct; if
+      you fail in your charge, you alone are responsible.</p><p>Your choice grants you features at
+      3rd level and again at 6th, 13th, and 20th level.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: champions-call
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 3
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1777321176870
+  modifiedTime: 1795647409180
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpChampionsCall
+sort: 212500
+ownership:
+  default: 0
+_key: '!items!mhpChampionsCall'

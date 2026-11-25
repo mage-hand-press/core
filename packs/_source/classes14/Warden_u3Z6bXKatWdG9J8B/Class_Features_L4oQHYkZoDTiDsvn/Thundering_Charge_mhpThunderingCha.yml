@@ -1,0 +1,155 @@
+folder: L4oQHYkZoDTiDsvn
+name: Thundering Charge
+type: feat
+img: icons/magic/sonic/explosion-shock-wave-teal.webp
+system:
+  description:
+    value: >-
+      <div><p>During the first round of combat, your speed increases by 30 feet and you have
+      advantage on the first melee weapon attack you make.</p></div>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: thundering-charge
+  activities:
+    Jqgc6HExF1SERErZ:
+      type: utility
+      name: ''
+      _id: Jqgc6HExF1SERErZ
+      img: ''
+      sort: 0
+      activation:
+        type: encounter
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects:
+        - _id: 1JYhYhFqPiKtG95V
+          uuid: null
+          level: {}
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 7
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: turnEnd
+      expired: false
+    disabled: true
+    _id: 1JYhYhFqPiKtG95V
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Thundering Charge
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1777321154547
+      modifiedTime: 1795647886364
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/magic/nature/wolf-paw-glow-large-green.webp
+    type: base
+    system:
+      changes:
+        - key: system.attributes.movement.speeds.walk
+          value: 30
+          priority: null
+          type: add
+          phase: initial
+          _id: 6uYzSdwjyOtuRxrv
+          conditions: '{}'
+          replacement: ''
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpThunderingCha.1JYhYhFqPiKtG95V'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1777321154547
+  modifiedTime: 1795647858428
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpThunderingCha
+sort: 190625
+ownership:
+  default: 0
+_key: '!items!mhpThunderingCha'

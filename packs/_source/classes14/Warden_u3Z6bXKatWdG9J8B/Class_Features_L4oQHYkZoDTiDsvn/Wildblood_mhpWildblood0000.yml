@@ -1,0 +1,110 @@
+folder: L4oQHYkZoDTiDsvn
+name: Wildblood
+type: feat
+img: icons/magic/nature/beam-hand-leaves-green.webp
+system:
+  description:
+    value: >-
+      <div><p>Your reflexes have been honed by the perils of nature. You can’t be surprised while
+      you are conscious. Additionally, you have a +5 bonus to your passive Wisdom (Perception) and
+      passive Intelligence (Investigation) scores.</p></div>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: wildblood
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 7
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: false
+    _id: lJQ1EmNHzF7dMVbg
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Wildblood
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1777321137883
+      modifiedTime: 1795647817498
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/magic/nature/beam-hand-leaves-green.webp
+    type: base
+    system:
+      changes:
+        - key: system.skills.prc.bonuses.passive
+          value: 5
+          priority: null
+          type: add
+          phase: initial
+          _id: r4yovBYUVuVq1Kus
+          conditions: '{}'
+          replacement: ''
+        - key: system.skills.inv.bonuses.passive
+          value: 5
+          priority: null
+          type: add
+          phase: initial
+          _id: uXPiYVUk4toSrOEM
+          conditions: '{}'
+          replacement: ''
+        - key: system.traits.ci.value
+          type: add
+          value: surprised
+          phase: initial
+          _id: JLXlGb4EbljYJPqo
+          conditions: '{}'
+          replacement: ''
+          priority: null
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpWildblood0000.lJQ1EmNHzF7dMVbg'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.370'
+  createdTime: 1777321137883
+  modifiedTime: 1795647644229
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWildblood0000
+sort: 201563
+ownership:
+  default: 0
+_key: '!items!mhpWildblood0000'

@@ -1,0 +1,52 @@
+folder: L4oQHYkZoDTiDsvn
+name: Extra Attack
+type: feat
+img: icons/skills/melee/spear-tips-three-purple.webp
+system:
+  description:
+    value: >-
+      <div><p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the
+      Attack action on your turn.</p></div>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: extra-attack
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 5
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.370'
+  createdTime: 1777321160625
+  modifiedTime: 1795647617098
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpExtraAttack03
+sort: 193750
+ownership:
+  default: 0
+_key: '!items!mhpExtraAttack03'

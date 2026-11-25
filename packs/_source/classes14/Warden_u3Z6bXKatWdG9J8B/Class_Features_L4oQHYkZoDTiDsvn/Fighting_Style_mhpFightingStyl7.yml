@@ -1,0 +1,91 @@
+folder: L4oQHYkZoDTiDsvn
+name: Fighting Style
+type: feat
+img: icons/skills/melee/hand-grip-staff-blue.webp
+system:
+  description:
+    value: >-
+      <p>At 2nd level, you adopt a style of fighting as your specialty. Choose one of the following
+      options. You can’t take a Fighting Style option more than once, even if you later get to
+      choose again.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpCrippling0000
+      caption=false cite=false
+      nameStyle=h5]</p><p>@Embed[Compendium.dnd5e.classfeatures.Item.3Nc6u9pyStByuJsm caption=false
+      cite=false nameStyle=h5]</p><p>@Embed[Compendium.dnd5e.classfeatures.Item.06NVMYf58Z76O85O
+      caption=false cite=false
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpTitanFighting
+      caption=false cite=false nameStyle=h5]</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: fighting-style
+  activities: {}
+  advancement:
+    CiLeFcojsd4y7pSb:
+      name: ''
+      type: ItemChoice
+      _id: CiLeFcojsd4y7pSb
+      configuration:
+        allowDrops: false
+        choices:
+          '2':
+            count: 1
+            replacement: false
+        pool:
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCrippling0000
+          - sort: 0
+            uuid: Compendium.dnd5e.classfeatures.Item.3Nc6u9pyStByuJsm
+          - sort: 0
+            uuid: Compendium.dnd5e.classfeatures.Item.06NVMYf58Z76O85O
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpTitanFighting
+            sort: 0
+        restriction:
+          list: []
+          school: []
+        sorting: m
+        spell: null
+        type: null
+      flags: {}
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        <p>Choose one of the following options. You can’t take a Fighting Style option more than
+        once, even if you later get to choose again.</p>
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1777321146541
+  modifiedTime: 1795647220673
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpFightingStyl7
+sort: 250000
+ownership:
+  default: 0
+_key: '!items!mhpFightingStyl7'
