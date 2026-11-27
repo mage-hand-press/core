@@ -73,7 +73,7 @@ pages:
       default: -1
     flags:
       dnd5e:
-        title: Warmage Class Features
+        title: Class Features
     _stats:
       duplicateSource: null
       exportSource: null
