@@ -4,7 +4,15 @@ type: feat
 img: icons/magic/defensive/shield-barrier-glowing-blue.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>You gain one of the following benefits of your choice. Whenever you gain a Warden level,
+      you can replace the chosen benefit with another
+      one.</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardStalwaSpi
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardPrimalTou
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.lXmBauF2jLjCTQAk
+      caption=false cite=false nameStyle=inline]</p>
     chat: ''
   source:
     custom: ''
@@ -28,7 +36,7 @@ system:
   activities: {}
   advancement:
     oKvzv4BLsqToPh7G:
-      name: ''
+      name: Choose Sentinel’s Stand
       type: ItemChoice
       _id: oKvzv4BLsqToPh7G
       configuration:
@@ -37,12 +45,69 @@ system:
           '1':
             count: 1
             replacement: false
+          '2':
+            count: null
+            replacement: true
+          '3':
+            count: null
+            replacement: true
+          '4':
+            count: null
+            replacement: true
+          '5':
+            count: null
+            replacement: true
+          '6':
+            count: null
+            replacement: true
+          '7':
+            count: null
+            replacement: true
+          '8':
+            count: null
+            replacement: true
+          '9':
+            count: null
+            replacement: true
+          '10':
+            count: null
+            replacement: true
+          '11':
+            count: null
+            replacement: true
+          '12':
+            count: null
+            replacement: true
+          '13':
+            count: null
+            replacement: true
+          '14':
+            count: null
+            replacement: true
+          '15':
+            count: null
+            replacement: true
+          '16':
+            count: null
+            replacement: true
+          '17':
+            count: null
+            replacement: true
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
         pool:
           - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardArmorProf
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardStalwaSpi
           - sort: 0
             uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardPrimalTou
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardStalwaSpi
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.lXmBauF2jLjCTQAk
             sort: 0
         restriction:
           list: []
@@ -55,8 +120,8 @@ system:
         added: {}
         replaced: {}
       hint: >-
-        <p>Wardens are towers that cannot easily be felled. At 1st level, choose one of the
-        following features.</p>
+        <p>You gain one of the following benefits of your choice. Whenever you gain a Warden level,
+        you can replace the chosen benefit with another one.</p>
   enchant: {}
   prerequisites:
     items: []
@@ -69,12 +134,12 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649408038
-  modifiedTime: 1795649408038
+  modifiedTime: 1795801118336
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
 _id: mhpWardSentinSta
-sort: 100000
+sort: 200000
 ownership:
   default: 0
 _key: '!items!mhpWardSentinSta'

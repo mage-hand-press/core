@@ -53,9 +53,8 @@ system:
           allowed: false
         spellSlot: true
         targets:
-          - type: activityUses
+          - type: itemUses
             value: '1'
-            target: ''
             scaling: {}
       description:
         value: ''
@@ -156,8 +155,10 @@ system:
         prompt: true
       uses:
         spent: 0
-        recovery: []
-        max: ''
+        recovery:
+          - period: lr
+            type: recoverAll
+        max: '1'
       visibility:
         level:
           min: 15
@@ -192,7 +193,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649408242
-  modifiedTime: 1795649408242
+  modifiedTime: 1795799861724
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

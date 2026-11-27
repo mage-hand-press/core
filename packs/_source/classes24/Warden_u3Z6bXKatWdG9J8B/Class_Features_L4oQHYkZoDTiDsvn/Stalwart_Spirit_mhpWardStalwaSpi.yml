@@ -4,7 +4,7 @@ type: feat
 img: icons/magic/symbols/runes-star-pentagon-blue.webp
 system:
   description:
-    value: ''
+    value: <p>You gain proficiency in one saving throw of your choice.</p>
     chat: ''
   source:
     custom: ''
@@ -55,12 +55,12 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649465748
-  modifiedTime: 1795649465748
+  modifiedTime: 1795800872099
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
 _id: mhpWardStalwaSpi
-sort: 175000
+sort: 150000
 ownership:
   default: 0
 _key: '!items!mhpWardStalwaSpi'

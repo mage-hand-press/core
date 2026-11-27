@@ -1,0 +1,54 @@
+folder: L4oQHYkZoDTiDsvn
+name: Mettle
+type: feat
+_id: lMuR7cyfrzQMEarG
+img: icons/magic/defensive/armor-shield-barrier-steel.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <p>Your determination allows you to shrug off effects that would otherwise harm you. When
+      you’re subjected to an effect that allows you to make a Constitution saving throw to take only
+      half damage, you instead take no damage if you succeed on the saving throw and only half
+      damage if you fail. You can’t use this feature if you have the &amp;Reference[Incapacitated
+      apply=false] condition.</p>
+    chat: ''
+  identifier: mettle
+  source:
+    revision: 1
+    rules: '2024'
+    book: Complete Warden
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 7
+  properties: []
+  requirements: Warden
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795798989115
+  modifiedTime: 1795800453301
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!lMuR7cyfrzQMEarG'

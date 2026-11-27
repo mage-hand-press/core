@@ -1,10 +1,12 @@
 folder: L4oQHYkZoDTiDsvn
-name: Wildblood
+name: Unyielding Resolve
 type: feat
-img: icons/magic/nature/beam-hand-leaves-green.webp
+img: icons/magic/defensive/shield-barrier-glowing-triangle-teal.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>While you are &amp;Reference[Bloodied apply=false], you have Resistance to Bludgeoning,
+      Piercing, and Slashing damage.</p>
     chat: ''
   source:
     custom: ''
@@ -24,14 +26,14 @@ system:
     subtype: ''
   requirements: Warden
   properties: []
-  identifier: wildblood
+  identifier: unyielding-resolve
   activities: {}
   advancement: {}
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
-    level: 7
+    level: 2
 effects:
   - origin: null
     duration:
@@ -40,58 +42,62 @@ effects:
       expiry: null
       expired: false
     disabled: false
-    _id: lJQ1EmNHzF7dMVbg
+    _id: hCgz7ukyZVLcJcFg
     tint: '#ffffff'
     transfer: true
     flags: {}
-    name: Wildblood
-    description: ''
+    name: Unyielding Resolve
+    description: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenRes inline]</p>
     statuses: []
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795649465805
-      modifiedTime: 1795649465805
+      createdTime: 1795649408181
+      modifiedTime: 1795799663158
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    img: icons/magic/nature/beam-hand-leaves-green.webp
+    img: icons/magic/defensive/shield-barrier-glowing-triangle-teal.webp
     type: base
     system:
       changes:
-        - key: system.skills.prc.bonuses.passive
-          value: 5
+        - key: system.traits.dr.value
+          value: bludgeoning
           priority: null
           type: add
           phase: initial
-          _id: r4yovBYUVuVq1Kus
+          _id: S8NJUZVD6yI02WY4
           conditions: '{}'
           replacement: ''
-        - key: system.skills.inv.bonuses.passive
-          value: 5
+        - key: system.traits.dr.value
+          value: piercing
           priority: null
           type: add
           phase: initial
-          _id: uXPiYVUk4toSrOEM
+          _id: OHiwCkS3zyoYiMoA
           conditions: '{}'
           replacement: ''
-        - key: system.traits.ci.value
-          type: add
-          value: surprised
-          phase: initial
-          _id: JLXlGb4EbljYJPqo
-          conditions: '{}'
-          replacement: ''
+        - key: system.traits.dr.value
+          value: slashing
           priority: null
+          type: add
+          phase: initial
+          _id: XX9fSwQOTOTeZYXH
+          conditions: '{}'
+          replacement: ''
       origin:
         actor: null
         behavior: null
         effect: null
         item: null
         message: null
-      conditions: '{}'
+      conditions: |-
+        {
+          "k": "statuses.bloodied",
+          "v": 1
+        }
       magical: false
       rider:
         statuses: []
@@ -99,19 +105,19 @@ effects:
     start: null
     showIcon: 1
     folder: null
-    _key: '!items.effects!mhpWardWildblood.lJQ1EmNHzF7dMVbg'
+    _key: '!items.effects!mhpWardWardenRes.hCgz7ukyZVLcJcFg'
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1795649465805
-  modifiedTime: 1795649465806
+  createdTime: 1795649408181
+  modifiedTime: 1795799637176
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpWardWildblood
-sort: 201563
+_id: mhpWardWardenRes
+sort: 175000
 ownership:
   default: 0
-_key: '!items!mhpWardWildblood'
+_key: '!items!mhpWardWardenRes'

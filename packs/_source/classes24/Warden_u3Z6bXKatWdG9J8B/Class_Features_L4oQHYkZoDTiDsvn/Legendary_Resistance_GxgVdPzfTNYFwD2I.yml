@@ -1,0 +1,114 @@
+folder: L4oQHYkZoDTiDsvn
+name: Legendary Resistance
+type: feat
+_id: GxgVdPzfTNYFwD2I
+img: icons/skills/melee/shield-block-fire-orange.webp
+system:
+  activities:
+    eKE1D5EsXlo7zH8E:
+      type: utility
+      name: Succeed
+      _id: eKE1D5EsXlo7zH8E
+      img: ''
+      sort: 0
+      activation:
+        type: special
+        override: false
+        condition: when you fail a saving throw
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+  uses:
+    spent: 0
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '3'
+  advancement: {}
+  description:
+    value: >-
+      <p>If you fail a saving throw, you can choose to succeed instead.</p><p>You can use this
+      feature three times, and regain all expended uses when you finish a Long Rest.</p>
+    chat: ''
+  identifier: legendary-resistance
+  source:
+    revision: 1
+    rules: '2024'
+    book: Complete Warden
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 20
+  properties: []
+  requirements: Warden
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795799297664
+  modifiedTime: 1795801596526
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!GxgVdPzfTNYFwD2I'

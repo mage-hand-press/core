@@ -1,0 +1,379 @@
+folder: L4oQHYkZoDTiDsvn
+name: Guardian Tactics
+type: feat
+_id: 9kZeMLOxFWrK23Gf
+img: icons/skills/melee/shield-block-bash-blue.webp
+system:
+  activities:
+    k1MCdEn1scNbSK9v:
+      type: utility
+      name: Block
+      _id: k1MCdEn1scNbSK9v
+      img: systems/dnd5e/icons/svg/action/reduce-damage.svg
+      sort: 0
+      activation:
+        type: bonus
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: >-
+          <p>As a Bonus Action, you can choose one ally you can see. Until the start of your next
+          turn, the ally’s AC equals your AC if it is lower than that while the ally is within 5
+          feet of you. This effect ends early if you or the ally have the
+          &amp;Reference[Incapacitated apply=false] condition.</p>
+        chatFlavor: ''
+      duration:
+        units: round
+        expiry: sourceStart
+        concentration: false
+        override: false
+        value: '1'
+      effects:
+        - _id: CylnMPyQzTH6ure9
+          uuid: null
+          level:
+            min: null
+            max: null
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '@scale.guardian-tactics.range'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ally
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+    4kyNpBYok8FtDhr4:
+      type: utility
+      name: Challenge
+      _id: 4kyNpBYok8FtDhr4
+      img: systems/dnd5e/icons/svg/action/command.svg
+      sort: 100000
+      activation:
+        type: bonus
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: >-
+          <p>As a Bonus Action, you can goad an enemy that can see or hear you into attacking you.
+          Until the start of your next turn, the enemy has Disadvantage on attack rolls against
+          creatures other than you while it is within 5 feet of you. This effect ends early if you
+          have the &amp;Reference[Incapacitated apply=false] condition.</p>
+        chatFlavor: ''
+      duration:
+        units: round
+        expiry: sourceStart
+        concentration: false
+        override: false
+        value: '1'
+      effects:
+        - _id: FfFYrBZoKCrs2C9E
+          uuid: null
+          level:
+            min: null
+            max: null
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '@scale.guardian-tactics.range'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: enemy
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+    NQTtjtxGGVU0jgtF:
+      type: utility
+      name: Grasp
+      _id: NQTtjtxGGVU0jgtF
+      img: systems/dnd5e/icons/svg/statuses/grappled.svg
+      sort: 200000
+      activation:
+        type: bonus
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: >-
+          <p>As a Bonus Action, you can block the retreat of foes within a 5-foot Emanation
+          originating from you until the start of your next turn. A creature within the Emanation
+          can’t willingly move further away from you unless it first takes the
+          &amp;Reference[Disengage] action. The Emanation ends early if you have the
+          &amp;Reference[Incapacitated apply=false] condition.</p>
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: radius
+          size: '@scale.guardian-tactics.range'
+          count: ''
+        affects:
+          choice: false
+          type: enemy
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement:
+    DWCvgM7SEmlw8vUS:
+      name: Tactics Range
+      type: ScaleValue
+      _id: DWCvgM7SEmlw8vUS
+      configuration:
+        identifier: range
+        type: distance
+        distance:
+          units: ft
+        scale:
+          '2':
+            value: 5
+          '14':
+            value: 10
+      flags: {}
+      value: {}
+      hint: ''
+  description:
+    value: >-
+      <p>Your resolute fortitude allows you to hinder your foes and protect your allies using the
+      following tactics.</p><p>@Embed[.Activity.k1MCdEn1scNbSK9v caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[.Activity.4kyNpBYok8FtDhr4 caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[.Activity.NQTtjtxGGVU0jgtF caption=false cite=false
+      nameStyle=inline]</p>
+    chat: ''
+  identifier: guardian-tactics
+  source:
+    revision: 1
+    rules: '2024'
+    book: Complete Warden
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+  properties: []
+  requirements: Warden
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: Blocked
+    img: systems/dnd5e/icons/svg/action/reduce-damage.svg
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.9kZeMLOxFWrK23Gf
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.ac.min
+          type: upgrade
+          value: '@attributes.ac.value'
+          phase: initial
+          _id: ezxv3YhqBeUat1vp
+          conditions: '{}'
+          replacement: origin
+          priority: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: CylnMPyQzTH6ure9
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>Your AC equals the blocker’s AC if it is lower than that while the you are within 5 feet of
+      them. This effect ends early if you or the ally have the &amp;Reference[Incapacitated
+      apply=false] condition.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795801417255
+      modifiedTime: 1795801519309
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!9kZeMLOxFWrK23Gf.CylnMPyQzTH6ure9'
+  - name: Challenged
+    img: systems/dnd5e/icons/svg/action/command.svg
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.9kZeMLOxFWrK23Gf
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: FfFYrBZoKCrs2C9E
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>You have Disadvantage on attack rolls against creatures other than the challenger while you
+      are within 5 feet of it.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795801422061
+      modifiedTime: 1795801552945
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!9kZeMLOxFWrK23Gf.FfFYrBZoKCrs2C9E'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795798828662
+  modifiedTime: 1795801584369
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!9kZeMLOxFWrK23Gf'

@@ -4,7 +4,17 @@ type: feat
 img: icons/skills/melee/swords-parry-block-yellow.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>When an enemy within 5 feet of you takes an action—such as Multiattack—that allows it to
+      make multiple attacks or use additional abilities as a part of the same action, you can take a
+      Reaction to prevent one of its attacks or abilities. You take this Reaction before any
+      &amp;Reference[D20 Test] is rolled for the action.</p><p>The enemy makes one fewer attack or
+      uses one fewer ability than normal. You learn what attacks and abilities the enemy uses and
+      choose which one to interrupt.</p><p><em><strong>Number of Uses.</strong></em> You can use
+      this Reaction three times. You regain one expended use when you finish a Short Rest, and you
+      regain all expended uses when you finish a Long Rest.</p><p><em><strong>At Higher
+      Levels.</strong></em> When you reach certain Warden levels, you gain more uses of this
+      Reaction, as shown in the Interrupt column of the Warden Features table.</p>
     chat: ''
   source:
     custom: ''
@@ -16,8 +26,13 @@ system:
   cover: null
   crewed: false
   uses:
-    max: ''
-    recovery: []
+    max: '@scale.warden.interrupt'
+    recovery:
+      - period: sr
+        type: formula
+        formula: '1'
+      - period: lr
+        type: recoverAll
     spent: 0
   type:
     value: class
@@ -31,10 +46,16 @@ system:
       activation:
         type: reaction
         value: 1
-        condition: when a creature hits you with an attack
+        condition: >-
+          when an enemy within 5 feet of you takes an action—such as Multiattack—that allows it to
+          make multiple attacks or use additional abilities as a part of the same action
         override: false
       consumption:
-        targets: []
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
         scaling:
           allowed: false
           max: ''
@@ -51,9 +72,10 @@ system:
         expiry: null
       effects: []
       range:
-        units: self
+        units: ft
         special: ''
         override: false
+        value: '5'
       target:
         template:
           count: ''
@@ -65,8 +87,8 @@ system:
           units: ft
           stationary: false
         affects:
-          count: ''
-          type: ''
+          count: '1'
+          type: enemy
           choice: false
           special: ''
         prompt: true
@@ -99,7 +121,7 @@ system:
   prerequisites:
     items: []
     repeatable: false
-    level: 10
+    level: 5
 effects: []
 flags: {}
 _stats:
@@ -107,12 +129,12 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649408416
-  modifiedTime: 1795649408417
+  modifiedTime: 1795800594431
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
 _id: mhpWardInterrupt
-sort: 200782
+sort: 250000
 ownership:
   default: 0
 _key: '!items!mhpWardInterrupt'

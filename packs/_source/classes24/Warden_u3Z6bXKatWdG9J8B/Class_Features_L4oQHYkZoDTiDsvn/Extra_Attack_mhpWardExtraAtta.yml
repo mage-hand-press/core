@@ -4,7 +4,7 @@ type: feat
 img: icons/skills/melee/spear-tips-three-purple.webp
 system:
   description:
-    value: ''
+    value: <p>You can attack twice instead of once whenever you take the Attack action on your turn.</p>
     chat: ''
   source:
     custom: ''
@@ -39,12 +39,12 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649408287
-  modifiedTime: 1795649408287
+  modifiedTime: 1795800610986
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
 _id: mhpWardExtraAtta
-sort: 193750
+sort: 125000
 ownership:
   default: 0
 _key: '!items!mhpWardExtraAtta'

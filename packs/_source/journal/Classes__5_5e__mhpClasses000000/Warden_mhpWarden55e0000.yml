@@ -6,14 +6,18 @@ pages:
     type: class
     _id: mhpWarden0000000
     system:
-      item: ''
+      item: Compendium.mage-hand-press-core.classes24.Item.mhpClasWarden000
       description:
-        value: ''
+        value: >-
+          <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpClasWarden000
+          caption=false]</p>
         additionalHitPoints: ''
         additionalTraits: ''
         additionalEquipment: ''
         subclass: ''
       subclassItems: []
+      style: ''
+      subclassHeader: ''
     title:
       show: true
       level: 1
@@ -33,7 +37,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1795796396328
-      modifiedTime: 1795796396329
+      modifiedTime: 1795802066036
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null

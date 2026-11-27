@@ -4,7 +4,16 @@ type: feat
 img: icons/magic/control/debuff-energy-hold-levitate-blue-yellow.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>You gain one of the following benefits of your choice. Whenever you finish a Long Rest, you
+      can replace the chosen benefit with another one.</p><p><em><strong>All-Seeing.</strong></em>
+      You have &amp;Reference[Blindsight] with a range of 30 feet. If you already have Blindsight,
+      its range increases by 30 feet</p><p><em><strong>Fortified.</strong></em> No attack roll can
+      have Advantage against you unless you have the &amp;Reference[Incapacitated apply=false]
+      condition.</p><p><em><strong>Unstoppable.</strong></em> You can move through the space of any
+      creature. Moving through its space doesn’t cost you extra movement, but you can’t stop in the
+      same space. If the creature is your size or smaller, it has the &amp;Reference[Prone]
+      condition when you enter its space.</p>
     chat: ''
   source:
     custom: ''
@@ -25,7 +34,74 @@ system:
   requirements: Warden
   properties: []
   identifier: sentinels-soul
-  activities: {}
+  activities:
+    k1TdKYVmpUGc7E2z:
+      type: utility
+      name: Select Benefit
+      _id: k1TdKYVmpUGc7E2z
+      img: ''
+      sort: 0
+      activation:
+        type: longRest
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: longRest
+        concentration: false
+        override: false
+      effects:
+        - _id: 6ws04iGUVa4IB3hO
+          uuid: null
+          level: {}
+        - _id: 0zj7Y8Qg78pY5Caf
+          uuid: null
+          level: {}
+        - _id: UYkjDy0pvwdfXTf2
+          uuid: null
+          level: {}
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
   advancement:
     eXWU28zLsnaErE7n:
       name: ''
@@ -62,19 +138,163 @@ system:
     items: []
     repeatable: false
     level: 18
-effects: []
+effects:
+  - name: All-Seeing
+    img: icons/magic/perception/eye-winged-pink.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinSou
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.senses.ranges.blindsight
+          type: add
+          value: 30
+          phase: initial
+          _id: ldFHcUHrsCa4KBVQ
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: 6ws04iGUVa4IB3hO
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>You have &amp;Reference[Blindsight] with a range of 30 feet. If you already have
+      Blindsight, its range increases by 30 feet</p>
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795799485186
+      modifiedTime: 1795799535881
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpWardSentinSou.6ws04iGUVa4IB3hO'
+  - name: Fortified
+    img: icons/magic/defensive/armor-green-hex.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinSou
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: 0zj7Y8Qg78pY5Caf
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>No attack roll can have Advantage against you unless you have the
+      &amp;Reference[Incapacitated apply=false] condition.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795799488712
+      modifiedTime: 1795799574078
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpWardSentinSou.0zj7Y8Qg78pY5Caf'
+  - name: Unstoppable
+    img: icons/magic/movement/trail-streak-zigzag-teal.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinSou
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: UYkjDy0pvwdfXTf2
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>You can move through the space of any creature. Moving through its space doesn’t cost you
+      extra movement, but you can’t stop in the same space. If the creature is your size or smaller,
+      it has the &amp;Reference[Prone] condition when you enter its space.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795799491605
+      modifiedTime: 1795799585599
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpWardSentinSou.UYkjDy0pvwdfXTf2'
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649408457
-  modifiedTime: 1795649408457
+  modifiedTime: 1795799553989
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
 _id: mhpWardSentinSou
-sort: 200391
+sort: 275000
 ownership:
   default: 0
 _key: '!items!mhpWardSentinSou'

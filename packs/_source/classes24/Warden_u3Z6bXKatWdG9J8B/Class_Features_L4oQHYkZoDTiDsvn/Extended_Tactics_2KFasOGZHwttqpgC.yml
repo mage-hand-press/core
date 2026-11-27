@@ -1,0 +1,52 @@
+folder: L4oQHYkZoDTiDsvn
+name: Extended Tactics
+type: feat
+_id: 2KFasOGZHwttqpgC
+img: icons/skills/melee/spear-tips-double-purple.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <p>The range of your Guardian Tactics increases to 10 feet: your Block affects an ally within
+      10 feet of yourself, your Challenge affects an enemy within 10 feet of yourself, and your
+      Grasp is a 10-foot Emanation.</p>
+    chat: ''
+  identifier: extended-tactics
+  source:
+    revision: 1
+    rules: '2024'
+    book: Complete Warden
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 14
+  properties: []
+  requirements: Warden
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795799150314
+  modifiedTime: 1795799780739
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!2KFasOGZHwttqpgC'

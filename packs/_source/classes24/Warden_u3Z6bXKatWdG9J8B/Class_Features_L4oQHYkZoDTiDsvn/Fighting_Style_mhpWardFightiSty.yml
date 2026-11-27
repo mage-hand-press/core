@@ -4,7 +4,11 @@ type: feat
 img: icons/skills/melee/hand-grip-staff-blue.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>You gain a Fighting Style feat of your choice.
+      @UUID[Compendium.dnd5e.feats24.Item.phbfstDefense000]{Defense} is recommended.</p><p>Whenever
+      you gain a Warden level, you can replace the feat you chose with a different Fighting Style
+      feat.</p>
     chat: ''
   source:
     custom: ''
@@ -28,42 +32,93 @@ system:
   activities: {}
   advancement:
     CiLeFcojsd4y7pSb:
-      name: ''
+      name: Choose Fighting Style
       type: ItemChoice
       _id: CiLeFcojsd4y7pSb
       configuration:
-        allowDrops: false
+        allowDrops: true
         choices:
-          '2':
+          '1':
             count: 1
             replacement: false
+          '2':
+            count: null
+            replacement: true
+          '3':
+            count: null
+            replacement: true
+          '4':
+            count: null
+            replacement: true
+          '5':
+            count: null
+            replacement: true
+          '6':
+            count: null
+            replacement: true
+          '7':
+            count: null
+            replacement: true
+          '8':
+            count: null
+            replacement: true
+          '9':
+            count: null
+            replacement: true
+          '10':
+            count: null
+            replacement: true
+          '11':
+            count: null
+            replacement: true
+          '12':
+            count: null
+            replacement: true
+          '13':
+            count: null
+            replacement: true
+          '14':
+            count: null
+            replacement: true
+          '15':
+            count: null
+            replacement: true
+          '16':
+            count: null
+            replacement: true
+          '17':
+            count: null
+            replacement: true
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
         pool:
-          - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardCrippling
-          - sort: 0
-            uuid: Compendium.dnd5e.classfeatures.Item.3Nc6u9pyStByuJsm
-          - sort: 0
-            uuid: Compendium.dnd5e.classfeatures.Item.06NVMYf58Z76O85O
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardTitanFigh
+          - uuid: Compendium.dnd5e.feats24.Item.phbfstDefense000
             sort: 0
         restriction:
           list: []
           school: []
+          type: feat
+          subtype: fightingStyle
         sorting: m
         spell: null
-        type: null
+        type: feat
       flags: {}
       value:
         added: {}
         replaced: {}
-      hint: >-
-        <p>Choose one of the following options. You can’t take a Fighting Style option more than
-        once, even if you later get to choose again.</p>
+      hint: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardFightiSty inline]</p>
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
-    level: 2
+    level: 1
 effects: []
 flags: {}
 _stats:
@@ -71,12 +126,12 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649408081
-  modifiedTime: 1795649408082
+  modifiedTime: 1795801100123
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
 _id: mhpWardFightiSty
-sort: 250000
+sort: 100000
 ownership:
   default: 0
 _key: '!items!mhpWardFightiSty'

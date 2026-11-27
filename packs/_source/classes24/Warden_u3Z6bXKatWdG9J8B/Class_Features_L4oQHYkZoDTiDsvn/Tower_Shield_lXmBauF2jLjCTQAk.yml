@@ -1,0 +1,128 @@
+folder: L4oQHYkZoDTiDsvn
+name: Tower Shield
+type: feat
+_id: lXmBauF2jLjCTQAk
+img: icons/equipment/shield/heater-wooden-sword-green.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <p>While you are holding a Shield, you have a +3 bonus to your AC instead of +2. At Warden
+      level 10, this bonus increases to +4.</p>
+    chat: ''
+  identifier: tower-shield
+  source:
+    revision: 1
+    rules: '2024'
+    book: Complete Warden
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+  properties: []
+  requirements: Warden
+  type:
+    value: class
+    subtype: ''
+effects:
+  - name: Tower Shield
+    img: icons/equipment/shield/heater-wooden-sword-green.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.lXmBauF2jLjCTQAk
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.ac.bonus
+          type: add
+          value: 1
+          phase: initial
+          _id: KvYaBIwbcxDkaZ8A
+          conditions: |-
+            {
+              "o": "NOT",
+              "v": {
+                "k": "attributes.ac.equippedShield",
+                "o": "empty"
+              }
+            }
+          replacement: ''
+          priority: null
+        - key: system.attributes.ac.bonus
+          type: add
+          value: 1
+          phase: initial
+          conditions: |-
+            [{
+              "o": "NOT",
+              "v": {
+                "k": "attributes.ac.equippedShield",
+                "o": "empty"
+              }
+            }, {
+              "k": "classes.warden.leevels",
+              "o": "gte",
+              "v": 10
+            }]
+          replacement: ''
+          priority: null
+          _id: QmHukrbIXY5mlckg
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: C7YXtAQlZ80bUDIf
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.lXmBauF2jLjCTQAk inline]</p>
+    origin: null
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795800938170
+      modifiedTime: 1795801007205
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!lXmBauF2jLjCTQAk.C7YXtAQlZ80bUDIf'
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795798771815
+  modifiedTime: 1795800909373
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!lXmBauF2jLjCTQAk'

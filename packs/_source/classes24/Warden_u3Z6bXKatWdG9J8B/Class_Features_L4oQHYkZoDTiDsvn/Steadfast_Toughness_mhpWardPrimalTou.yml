@@ -1,10 +1,12 @@
 folder: L4oQHYkZoDTiDsvn
-name: Impenetrable Mind
+name: Steadfast Toughness
 type: feat
-img: icons/magic/defensive/armor-shield-barrier-steel.webp
+img: icons/magic/defensive/armor-stone-skin.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>Your Hit Point maximum is increased by your Constitution modifier plus your Warden level.
+      If you later replace this choice, your Hit Point maximum no longer receives this increase.</p>
     chat: ''
   source:
     custom: ''
@@ -24,14 +26,14 @@ system:
     subtype: ''
   requirements: Warden
   properties: []
-  identifier: impenetrable-mind
+  identifier: steadfast-toughness
   activities: {}
   advancement: {}
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
-    level: 18
+    level: 1
 effects:
   - origin: null
     duration:
@@ -40,51 +42,35 @@ effects:
       expiry: null
       expired: false
     disabled: false
-    _id: jX91xBU7pV4KJy71
+    _id: gpWNd8k54giQQk8Q
     tint: '#ffffff'
     transfer: true
     flags: {}
-    name: Impenetrable Mind
+    name: Primal Toughness
     description: ''
     statuses: []
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795649465710
-      modifiedTime: 1795649465710
+      createdTime: 1795649465730
+      modifiedTime: 1795649465730
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    img: icons/magic/defensive/armor-shield-barrier-steel.webp
+    img: icons/magic/defensive/armor-stone-skin.webp
     type: base
     system:
       changes:
-        - key: system.traits.ci.value
-          value: frightened
+        - key: system.attributes.hp.bonuses.overall
+          value: '@classes.warden.levels + @abilities.con.mod'
           priority: null
           type: add
           phase: initial
-          _id: wF6cNQObizAsCuFP
+          _id: 5t1zpsiXiJlLV2JI
           conditions: '{}'
           replacement: ''
-        - key: system.traits.ci.value
-          value: charmed
-          priority: null
-          type: add
-          phase: initial
-          _id: 5K6Dkaw2fxDHrQWJ
-          conditions: '{}'
-          replacement: ''
-        - key: system.abilities.wis.save.roll.mode
-          type: add
-          value: 1
-          phase: initial
-          _id: BZJknBBh291pihgF
-          conditions: '{}'
-          replacement: ''
-          priority: null
       origin:
         actor: null
         behavior: null
@@ -99,19 +85,19 @@ effects:
     start: null
     showIcon: 1
     folder: null
-    _key: '!items.effects!mhpWardImpeneMin.jX91xBU7pV4KJy71'
+    _key: '!items.effects!mhpWardPrimalTou.gpWNd8k54giQQk8Q'
 flags: {}
 _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1795649465710
-  modifiedTime: 1795649465710
+  createdTime: 1795649465730
+  modifiedTime: 1795800880695
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpWardImpeneMin
-sort: 164063
+_id: mhpWardPrimalTou
+sort: 300000
 ownership:
   default: 0
-_key: '!items!mhpWardImpeneMin'
+_key: '!items!mhpWardPrimalTou'

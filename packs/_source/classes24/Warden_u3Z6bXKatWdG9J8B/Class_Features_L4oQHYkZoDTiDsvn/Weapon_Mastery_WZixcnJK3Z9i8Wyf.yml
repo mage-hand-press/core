@@ -1,0 +1,118 @@
+folder: L4oQHYkZoDTiDsvn
+name: Weapon Mastery
+type: feat
+_id: WZixcnJK3Z9i8Wyf
+img: icons/skills/ranged/arrow-flying-spiral-blue.webp
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement:
+    mJnrjhWpEz2lMDq4:
+      _id: mJnrjhWpEz2lMDq4
+      type: Trait
+      configuration:
+        mode: mastery
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 2
+            pool:
+              - weapon:sim:*
+              - weapon:mar:*
+      value:
+        chosen: []
+      level: 1
+      hint: >-
+        <p>Your training with weapons allows you to use the mastery properties of two kinds of
+        Simple or Martial Melee weapons of your choice, such as Halberds and Longswords. Whenever
+        you finish a Long Rest, you can practice weapon drills and change one of those weapon
+        choices.</p>
+      name: Weapon Mastery
+      flags: {}
+    0gOiaqoAxQR5eGhd:
+      type: Trait
+      configuration:
+        mode: mastery
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - weapon:sim:*
+              - weapon:mar:*
+      value:
+        chosen: []
+      level: 4
+      hint: >-
+        <p>When you reach certain Warden levels, you gain the ability to use the mastery properties
+        of more kinds of weapons, as shown in the Weapon Mastery column of the Warden Features
+        table.</p>
+      name: Weapon Mastery
+      flags: {}
+      _id: 0gOiaqoAxQR5eGhd
+    6w06BtRCdK3pGivw:
+      type: Trait
+      configuration:
+        mode: mastery
+        allowReplacements: false
+        grants: []
+        choices:
+          - count: 1
+            pool:
+              - weapon:sim:*
+              - weapon:mar:*
+      value:
+        chosen: []
+      level: 10
+      hint: >-
+        <p>When you reach certain Warden levels, you gain the ability to use the mastery properties
+        of more kinds of weapons, as shown in the Weapon Mastery column of the Warden Features
+        table.</p>
+      name: Weapon Mastery
+      flags: {}
+      _id: 6w06BtRCdK3pGivw
+  description:
+    value: >-
+      <p>Your training with weapons allows you to use the mastery properties of two kinds of Simple
+      or Martial Melee weapons of your choice, such as Halberds and Longswords. Whenever you finish
+      a Long Rest, you can practice weapon drills and change one of those weapon choices.</p><p>When
+      you reach certain Warden levels, you gain the ability to use the mastery properties of more
+      kinds of weapons, as shown in the Weapon Mastery column of the Warden Features table.</p>
+    chat: ''
+  identifier: weapon-mastery
+  source:
+    revision: 1
+    rules: '2024'
+    book: Complete Warden
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+  properties: []
+  requirements: Warden
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795798678298
+  modifiedTime: 1795800778833
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!WZixcnJK3Z9i8Wyf'

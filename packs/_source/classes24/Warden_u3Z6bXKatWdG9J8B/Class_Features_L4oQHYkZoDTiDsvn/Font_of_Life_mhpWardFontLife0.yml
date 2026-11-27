@@ -4,7 +4,14 @@ type: feat
 img: icons/magic/life/heart-cross-blue.webp
 system:
   description:
-    value: ''
+    value: >-
+      <p>At the start of your turn, you can end one of the following conditions on yourself (no
+      action required): &amp;Reference[Blinded apply=false], &amp;Reference[Charmed apply=false],
+      &amp;Reference[Deafened apply=false], &amp;Reference[Frightened apply=false],
+      &amp;Reference[Paralyzed apply=false], &amp;Reference[Poisoned apply=false],
+      &amp;Reference[Stunned apply=false], or &amp;Reference[Restrained apply=false].</p><p>You can
+      use this feature twice. You regain one expended use when you finish a Short Rest, and you
+      regain all expended uses when you finish a Long Rest.</p>
     chat: ''
   source:
     custom: ''
@@ -16,9 +23,12 @@ system:
   cover: null
   crewed: false
   uses:
-    max: '1'
+    max: '2'
     recovery:
       - period: sr
+        type: formula
+        formula: '1'
+      - period: lr
         type: recoverAll
     spent: 0
   type:
@@ -34,16 +44,16 @@ system:
       img: ''
       sort: 0
       activation:
-        type: action
+        type: special
         override: false
-        condition: ''
+        condition: when you start your turn
       behaviors: []
       consumption:
         scaling:
           allowed: false
         spellSlot: true
         targets:
-          - type: activityUses
+          - type: itemUses
             value: '1'
             target: ''
             scaling: {}
@@ -95,86 +105,13 @@ system:
         number: null
         denomination: null
         bonus: ''
-    lJ233DuqJ1HH807U:
-      type: heal
-      name: Heal Half HP
-      _id: lJ233DuqJ1HH807U
-      img: ''
-      sort: 100000
-      activation:
-        type: action
-        override: false
-        condition: ''
-      behaviors: []
-      consumption:
-        scaling:
-          allowed: false
-        spellSlot: true
-        targets:
-          - type: activityUses
-            value: '1'
-            scaling: {}
-          - type: itemUses
-            value: '1'
-            target: ''
-            scaling: {}
-      description:
-        value: ''
-        chatFlavor: ''
-      duration:
-        units: inst
-        expiry: null
-        concentration: false
-        override: false
-      effects: []
-      flags: {}
-      range:
-        units: self
-        override: false
-        special: ''
-      target:
-        template:
-          contiguous: false
-          stationary: false
-          units: ft
-          type: ''
-        affects:
-          choice: false
-          type: self
-          special: ''
-        override: false
-        prompt: true
-      uses:
-        spent: 0
-        recovery: []
-        max: ''
-      visibility:
-        level:
-          min: 15
-          max: null
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-        identifier: warden
-      healing:
-        types:
-          - healing
-        custom:
-          enabled: true
-          formula: max(1, (@attributes.hp.max / 2) - @attributes.hp.value)
-        modifiers: []
-        scaling:
-          number: 1
-        number: null
-        denomination: null
-        bonus: ''
   advancement: {}
   identifier: font-of-life
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
-    level: 4
+    level: 13
 effects: []
 flags: {}
 _stats:
@@ -182,12 +119,12 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649408242
-  modifiedTime: 1795649408242
+  modifiedTime: 1795799883470
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
 _id: mhpWardFontLife0
-sort: 163282
+sort: 137500
 ownership:
   default: 0
 _key: '!items!mhpWardFontLife0'

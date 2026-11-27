@@ -5,9 +5,24 @@ img: modules/mage-hand-press-core/assets/options/warden.webp
 system:
   description:
     value: >-
-      <div class="item-entry-details"><p class="item-entry-tag"></p></div><p></p><p
+      <p>Armed with a shield and stubborn resolve, Wardens stand in defense of their allies and the
+      innocent wherever they travel.</p><h3>Guardian’s Call</h3><p>Every Warden hears a call to
+      defend the helpless. Sometimes, they are directly called, such as when a village selects their
+      mightiest member to defend them. Other times, they are compelled by more subtle means, such as
+      witnessing uncontested injustice or feeling the weight of responsibility when tragedy occurs.
+      The result is the same: Wardens who pick up their Shields and dedicate themselves to a
+      charge.</p><h3>Strength of Champtions</h3><p>A Warden’s source of strength is their bottomless
+      tolerance for punishment. Once they have adopted a group of creatures as their charge, a
+      Warden might also reflect those particular strengths: a Beastblood Guardian learns to hunt and
+      roar with Beasts, and a Verdant Protector commands plants as a treant does.</p><p
       class="hide-in-embed">@UUID[Compendium.mage-hand-press-core.journal.JournalEntry.mhpWarden55e0000.JournalEntryPage.mhpWarden0000000]{Continue
-      reading…}</p><p></p>
+      reading…}</p><h3>Becoming a Warden…</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all of
+      the traits in the Core Warden Traits table.</p></li><li><p>Gain the Warden’s level 1 features,
+      which are listed in the Warden Features table.</p></li></ul><h4>As a Multiclass
+      Character</h4><ul><li><p>Gain the following traits from the Core Warden Traits table: Hit
+      Point Die, proficiency with Martial weapons, and training with Light and Medium armor and
+      Shields.</p></li><li><p>Gain the Warden’s level 1 features, which are listed in the Warden
+      Features table</p></li></ul><p></p>
     chat: ''
   source:
     custom: ''
@@ -32,11 +47,14 @@ system:
       configuration:
         items:
           - optional: false
-            sort: 200000
-            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenGra
-          - optional: false
             sort: 100000
             uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinSta
+          - optional: false
+            sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardFightiSty
+          - optional: false
+            sort: 200000
+            uuid: Compendium.mage-hand-press-core.classes24.Item.WZixcnJK3Z9i8Wyf
         optional: false
         spell:
           ability: []
@@ -50,7 +68,7 @@ system:
       level: 1
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     7v9bqjVkyHvk3D8b:
       _id: 7v9bqjVkyHvk3D8b
@@ -58,34 +76,8 @@ system:
       configuration:
         items:
           - optional: false
-            sort: 0
-            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardFightiSty
-          - optional: false
-            sort: 100000
-            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenMar
-        optional: false
-        spell:
-          ability: []
-          uses:
-            max: ''
-            per: ''
-            requireSlot: false
-          prepared: 0
-        sorting: m
-      value: {}
-      level: 2
-      flags: {}
-      hint: ''
-      name: Class Features
-      classRestriction: ''
-    b5xLFw5g1u7twabB:
-      _id: b5xLFw5g1u7twabB
-      type: ItemGrant
-      configuration:
-        items:
-          - optional: false
             sort: -100000
-            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardChampiCal
+            uuid: Compendium.mage-hand-press-core.classes24.Item.9kZeMLOxFWrK23Gf
           - optional: false
             sort: 0
             uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenRes
@@ -99,10 +91,10 @@ system:
           prepared: 0
         sorting: m
       value: {}
-      level: 3
+      level: 2
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     y0VQWfRZIDmmMyBJ:
       _id: y0VQWfRZIDmmMyBJ
@@ -209,37 +201,17 @@ system:
       flags: {}
       hint: ''
       name: ''
-    Z5UJypQo7YfuWTof:
-      _id: Z5UJypQo7YfuWTof
-      type: ItemGrant
-      configuration:
-        items:
-          - optional: false
-            sort: 0
-            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardFontLife0
-        optional: false
-        spell:
-          ability: []
-          uses:
-            max: ''
-            per: ''
-            requireSlot: false
-          prepared: 0
-        sorting: m
-      value: {}
-      level: 4
-      flags: {}
-      hint: ''
-      classRestriction: ''
-      name: Class Features
     nao8aPsNskqmis3M:
       _id: nao8aPsNskqmis3M
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardExtraAtta
-            optional: false
+          - optional: false
+            sort: -100000
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardExtraAtta
+          - optional: false
             sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardInterrupt
         optional: false
         spell:
           ability: []
@@ -253,14 +225,14 @@ system:
       level: 5
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     e590ZWPJQvrvUK0P:
       _id: e590ZWPJQvrvUK0P
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinSte
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.lMuR7cyfrzQMEarG
             optional: false
             sort: 0
         optional: false
@@ -276,7 +248,7 @@ system:
       level: 7
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     6jFNJyxHL5puo3Ak:
       _id: 6jFNJyxHL5puo3Ak
@@ -299,30 +271,7 @@ system:
       level: 9
       flags: {}
       hint: ''
-      name: Class Features
-      classRestriction: ''
-    6yaqqHDHVEjKIcOy:
-      _id: 6yaqqHDHVEjKIcOy
-      type: ItemGrant
-      configuration:
-        items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardInterrupt
-            optional: false
-            sort: 0
-        optional: false
-        spell:
-          ability: []
-          uses:
-            max: ''
-            per: ''
-            requireSlot: false
-          prepared: 0
-        sorting: m
-      value: {}
-      level: 10
-      flags: {}
-      hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     o7qdKIM2pXrAu5ag:
       _id: o7qdKIM2pXrAu5ag
@@ -345,7 +294,7 @@ system:
       level: 18
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     F11CWiXlJJyrnG1r:
       type: Trait
@@ -376,8 +325,11 @@ system:
             pool:
               - skills:ani
               - skills:ath
-              - skills:nat
+              - skills:ins
+              - skills:itm
+              - skills:med
               - skills:prc
+              - skills:per
               - skills:sur
         mode: default
         allowReplacements: false
@@ -398,14 +350,15 @@ system:
         grants:
           - armor:lgt
           - armor:med
+          - armor:hvy
           - armor:shl
         choices: []
       level: 1
-      classRestriction: ''
+      classRestriction: primary
       value: {}
       flags: {}
       hint: ''
-      name: Armor
+      name: ''
       img: null
     ysopRuKEnkllt1OJ:
       _id: ysopRuKEnkllt1OJ
@@ -418,11 +371,11 @@ system:
           - weapon:mar
         choices: []
       level: 1
-      classRestriction: ''
+      classRestriction: primary
       value: {}
       flags: {}
       hint: ''
-      name: Weapons
+      name: ''
       img: null
     LwRSoRX2DRck9iWw:
       classRestriction: ''
@@ -430,7 +383,7 @@ system:
         <p>Wardens are towers that cannot easily be felled. At 1st level, choose one of the
         following features.</p>
     Noah9kW5MiHzYCxx:
-      name: Champion's Call
+      name: ''
       type: Subclass
       _id: Noah9kW5MiHzYCxx
       flags: {}
@@ -438,9 +391,171 @@ system:
         document: null
         uuid: null
       level: 3
-      hint: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpChampionsCall inline]</p>
+      hint: >-
+        <p>You gain a Warden subclass of your choice. A subclass is a specialization that grants you
+        features at certain Warden levels. For the rest of your career, you gain each of your
+        subclass’s features that are of your Warden level or lower.</p>
       classRestriction: ''
       configuration: {}
+    rsOqYiKOsl4nB0T6:
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+          - armor:med
+          - armor:shl
+        choices: []
+      level: 1
+      classRestriction: secondary
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+      _id: rsOqYiKOsl4nB0T6
+    jIwKQjEooEXqYRmg:
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:mar
+        choices: []
+      level: 1
+      classRestriction: secondary
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+      _id: jIwKQjEooEXqYRmg
+    pVhulBw4fYKwAj93:
+      name: ''
+      type: ItemGrant
+      _id: pVhulBw4fYKwAj93
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.3YOPHNH8XVGEOWGt
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell: null
+      flags: {}
+      value: {}
+      level: 11
+      hint: ''
+      classRestriction: ''
+    Xw2ZxurCTQIge4u5:
+      name: ''
+      type: ItemGrant
+      _id: Xw2ZxurCTQIge4u5
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardFontLife0
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell: null
+      flags: {}
+      value: {}
+      level: 13
+      hint: ''
+      classRestriction: ''
+    GHTApfcDH3vB1bta:
+      name: ''
+      type: ItemGrant
+      _id: GHTApfcDH3vB1bta
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.2KFasOGZHwttqpgC
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell: null
+      flags: {}
+      value: {}
+      level: 14
+      hint: ''
+      classRestriction: ''
+    ru5h0XUlhUL96Wb5:
+      name: ''
+      type: ItemGrant
+      _id: ru5h0XUlhUL96Wb5
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.UxLnrPOpteL5kS7K
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell: null
+      flags: {}
+      value: {}
+      level: 15
+      hint: ''
+      classRestriction: ''
+    80bNTCi5qJMmUAzT:
+      name: ''
+      type: ItemGrant
+      _id: 80bNTCi5qJMmUAzT
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.GxgVdPzfTNYFwD2I
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell: null
+      flags: {}
+      value: {}
+      level: 20
+      hint: ''
+      classRestriction: ''
+    Vadfmr1nulZWp3TN:
+      name: Interrupt
+      type: ScaleValue
+      _id: Vadfmr1nulZWp3TN
+      configuration:
+        identifier: interrupt
+        type: usage
+        distance:
+          units: ''
+        scale:
+          '5':
+            value: 3
+          '9':
+            value: 4
+          '13':
+            value: 5
+          '17':
+            value: 6
+      flags: {}
+      value: {}
+      hint: ''
+      classRestriction: ''
+    YFA9cldCLtX87fSy:
+      name: Weapon Mastery
+      type: ScaleValue
+      _id: YFA9cldCLtX87fSy
+      configuration:
+        identifier: mastery
+        type: number
+        distance:
+          units: ''
+        scale:
+          '1':
+            value: 2
+          '4':
+            value: 3
+          '10':
+            value: 4
+      flags: {}
+      value: {}
+      hint: ''
+      classRestriction: ''
   spellcasting:
     progression: none
     ability: ''
@@ -458,98 +573,53 @@ system:
       sort: 100000
     - type: linked
       count: null
-      key: Compendium.dnd5e.items.Item.sSs3hSzkKBMNBgTs
+      key: Compendium.dnd5e.equipment24.Item.phbarmChainMail0
       requiresProficiency: false
-      _id: Q3J9MmFbzWAF0rSN
+      _id: 7B6tiwIy8WJvMN8K
       group: atDSIwMrj8i6MPU6
-      sort: 500000
-    - type: weapon
-      count: null
-      key: mar
-      requiresProficiency: false
-      _id: 968tpN9TMwsMyVUj
-      group: atDSIwMrj8i6MPU6
-      sort: 600000
-    - type: OR
-      requiresProficiency: false
-      _id: sKtBCf9Dw1mqrVwa
-      group: ''
       sort: 200000
     - type: linked
       count: null
-      key: Compendium.dnd5e.items.Item.rLMflzmxpe8JGTOA
+      key: Compendium.dnd5e.equipment24.Item.phbarmShield0000
       requiresProficiency: false
-      _id: zSrYU7QkeqUvBpsP
-      group: sKtBCf9Dw1mqrVwa
-      sort: 1000000
-    - type: AND
-      requiresProficiency: false
-      _id: HSdf1P2ibqBrkjtj
-      group: sKtBCf9Dw1mqrVwa
-      sort: 1050000
-    - type: linked
-      count: null
-      key: Compendium.dnd5e.items.Item.WwdpHLXGX5r8uZu5
-      requiresProficiency: false
-      _id: m4W6CINOxAyWJrzD
-      group: HSdf1P2ibqBrkjtj
-      sort: 1200000
-    - type: linked
-      count: null
-      key: Compendium.dnd5e.items.Item.OG4nBBydvmfWYXIk
-      requiresProficiency: false
-      _id: OFfbxqIujrlQ6MWI
-      group: HSdf1P2ibqBrkjtj
-      sort: 1300000
-    - type: linked
-      count: null
-      key: Compendium.dnd5e.items.Item.rLMflzmxpe8JGTOA
-      requiresProficiency: true
-      _id: PLoIVGu4pa3xwNgr
-      group: sKtBCf9Dw1mqrVwa
-      sort: 1400000
-    - type: OR
-      requiresProficiency: false
-      _id: sDpSjG1mlV3VORtR
-      group: ''
+      _id: b8Iup0WmYatzT3X6
+      group: atDSIwMrj8i6MPU6
       sort: 300000
     - type: linked
-      count: 2
-      key: Compendium.dnd5e.items.Item.XVK6TOL4sGItssAE
-      requiresProficiency: false
-      _id: oB8Qqfm8HG2vHS8C
-      group: sDpSjG1mlV3VORtR
-      sort: 1500000
-    - type: weapon
       count: null
-      key: simpleM
+      key: Compendium.dnd5e.equipment24.Item.phbwepWarhammer0
       requiresProficiency: false
-      _id: GKaJ1W3wf1AFzE3e
-      group: sDpSjG1mlV3VORtR
-      sort: 1600000
-    - type: OR
-      requiresProficiency: false
-      _id: 99l9Phb3C4yHeTX2
-      group: ''
+      _id: OCK6JsFuUh00XrsU
+      group: atDSIwMrj8i6MPU6
       sort: 400000
     - type: linked
+      count: 6
+      key: Compendium.dnd5e.equipment24.Item.phbwepJavelin000
+      requiresProficiency: false
+      _id: LhmSGDyKzjTviAiX
+      group: atDSIwMrj8i6MPU6
+      sort: 500000
+    - type: linked
       count: null
-      key: Compendium.dnd5e.items.Item.XY8b594Dn7plACLL
+      key: Compendium.dnd5e.equipment24.Item.phbagDungeoneers
       requiresProficiency: false
-      _id: WoVVUkO1Q4E0Ih46
-      group: 99l9Phb3C4yHeTX2
-      sort: 1700000
-    - _id: P9yYOWGA7J7NsgNw
-      group: 99l9Phb3C4yHeTX2
-      sort: 1800000
-      type: linked
-      key: Compendium.dnd5e.items.Item.8KWz5DJbWUpNWniP
+      _id: DmCL1gfrLBmLF397
+      group: atDSIwMrj8i6MPU6
+      sort: 600000
+    - type: currency
+      count: 15
+      key: gp
       requiresProficiency: false
+      _id: CVy9Bx2Kkd0fHUT1
+      group: atDSIwMrj8i6MPU6
+      sort: 700000
   primaryAbility:
-    value: []
+    value:
+      - str
+      - con
     all: true
   properties: []
-  wealth: ''
+  wealth: '130'
 effects: []
 flags: {}
 _stats:
@@ -557,7 +627,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649407961
-  modifiedTime: 1795649408476
+  modifiedTime: 1795800688591
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

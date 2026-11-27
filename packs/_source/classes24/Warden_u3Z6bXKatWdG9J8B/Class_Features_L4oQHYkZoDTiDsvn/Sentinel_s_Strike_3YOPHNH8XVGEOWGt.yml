@@ -1,0 +1,554 @@
+folder: L4oQHYkZoDTiDsvn
+name: Sentinel’s Strike
+type: feat
+_id: 3YOPHNH8XVGEOWGt
+img: icons/skills/melee/spear-tips-quintuple-orange.webp
+system:
+  activities:
+    Qae4WtkneAextyHE:
+      type: utility
+      name: Interdict
+      _id: Qae4WtkneAextyHE
+      img: systems/dnd5e/icons/svg/action/reduce-damage.svg
+      sort: 0
+      activation:
+        type: special
+        override: false
+        condition: when you use Interrupt
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: >-
+          <p>When you use Interrupt, you can make a melee attack against the enemy as a part of the
+          same Reaction. Additionally, you regain a use of Interrupt when you roll Initiative.</p>
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '5'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: enemy
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+    K3RejGJ44eDZyRVe:
+      type: damage
+      name: Shield Bash
+      _id: K3RejGJ44eDZyRVe
+      img: ''
+      sort: 100000
+      activation:
+        type: special
+        override: false
+        condition: >-
+          when you attack a creature within 5 feet of you as part of the Attack action and hit with
+          a Melee weapon
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: >-
+          <p>Once per turn when you attack a creature within 5 feet of you as part of the
+          &amp;Reference[Attack] action and hit with a Melee weapon, you can immediately bash the
+          target with your Shield if it’s equipped. The target takes Bludgeoning damage equal to 1d8
+          plus the Shield’s AC bonus.</p>
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '5'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      damage:
+        critical:
+          allow: false
+        parts:
+          - custom:
+              enabled: false
+              formula: ''
+            number: 1
+            denomination: 8
+            bonus: '@attributes.ac.shield'
+            modifiers: []
+            types:
+              - bludgeoning
+            scaling:
+              number: 1
+    Pnk2M8eABy9k6eHo:
+      type: utility
+      name: Sweep
+      _id: Pnk2M8eABy9k6eHo
+      img: systems/dnd5e/icons/svg/action/opportunity-attack.svg
+      sort: 200000
+      activation:
+        type: special
+        override: false
+        condition: when you take the Attack aciton on your turn using a Melee weapon
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: >-
+          <p>When you take the &amp;Reference[Attack] action on your turn using a Melee weapon, you
+          can make an attack against each creature you choose within 5 feet of you, with a separate
+          attack roll for each target, instead of attacking twice.</p>
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '5'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+    IDKVNiv9vJAwRvsm:
+      type: enchant
+      name: Choose Sentinel’s Strike
+      _id: IDKVNiv9vJAwRvsm
+      img: ''
+      sort: 300000
+      activation:
+        type: longRest
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: longRest
+        concentration: false
+        override: false
+      effects:
+        - _id: ifRCNvWnuFQRoB9N
+          uuid: null
+          level:
+            min: null
+            max: null
+          riders:
+            activity:
+              - Qae4WtkneAextyHE
+              - 2DQmRP19wPWa0uTH
+            effect: []
+            item: []
+        - _id: 6cXyqCsSeXTlYF5G
+          uuid: null
+          level:
+            min: null
+            max: null
+          riders:
+            activity:
+              - K3RejGJ44eDZyRVe
+            effect: []
+            item: []
+        - _id: NjKfYTzyQARTdRCH
+          uuid: null
+          level:
+            min: null
+            max: null
+          riders:
+            activity:
+              - Pnk2M8eABy9k6eHo
+            effect: []
+            item: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      enchant:
+        self: true
+      restrictions:
+        allowMagical: false
+        categories: []
+        properties: []
+        type: ''
+    2DQmRP19wPWa0uTH:
+      type: utility
+      name: Regain Interrupt Use
+      _id: 2DQmRP19wPWa0uTH
+      img: systems/dnd5e/icons/svg/action/restore-use.svg
+      sort: 400000
+      activation:
+        type: encounter
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '-1'
+            target: feat:interrupt
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <p>You gain one of the following benefits of your choice. Whenever you finish a Long Rest, you
+      can replace the chosen benefit with another
+      one.</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.3YOPHNH8XVGEOWGt.Activity.Qae4WtkneAextyHE
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.3YOPHNH8XVGEOWGt.Activity.K3RejGJ44eDZyRVe
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.3YOPHNH8XVGEOWGt.Activity.Pnk2M8eABy9k6eHo
+      caption=false cite=false nameStyle=inline]</p>
+    chat: ''
+  identifier: sentinels-strike
+  source:
+    revision: 1
+    rules: '2024'
+    book: Complete Warden
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 11
+  properties: []
+  requirements: Warden
+  type:
+    value: class
+    subtype: ''
+effects:
+  - type: enchantment
+    name: Interdict
+    img: icons/skills/melee/spear-tips-quintuple-orange.webp
+    disabled: true
+    transfer: false
+    _id: ifRCNvWnuFQRoB9N
+    system:
+      changes: []
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      magical: false
+      rider:
+        activities: []
+        effects: []
+        items: []
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795801933643
+      modifiedTime: 1795801947999
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!3YOPHNH8XVGEOWGt.ifRCNvWnuFQRoB9N'
+  - type: enchantment
+    name: Shield Bash
+    img: icons/skills/melee/spear-tips-quintuple-orange.webp
+    disabled: true
+    transfer: false
+    _id: 6cXyqCsSeXTlYF5G
+    system:
+      changes: []
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      magical: false
+      rider:
+        activities: []
+        effects: []
+        items: []
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795801934860
+      modifiedTime: 1795801946737
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!3YOPHNH8XVGEOWGt.6cXyqCsSeXTlYF5G'
+  - type: enchantment
+    name: Sweep
+    img: icons/skills/melee/spear-tips-quintuple-orange.webp
+    disabled: true
+    transfer: false
+    _id: NjKfYTzyQARTdRCH
+    system:
+      changes: []
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      magical: false
+      rider:
+        activities: []
+        effects: []
+        items: []
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795801935103
+      modifiedTime: 1795801955663
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!3YOPHNH8XVGEOWGt.NjKfYTzyQARTdRCH'
+sort: 0
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    riders:
+      activity:
+        - Qae4WtkneAextyHE
+        - 2DQmRP19wPWa0uTH
+        - K3RejGJ44eDZyRVe
+        - Pnk2M8eABy9k6eHo
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1795799042518
+  modifiedTime: 1795802026465
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!3YOPHNH8XVGEOWGt'
