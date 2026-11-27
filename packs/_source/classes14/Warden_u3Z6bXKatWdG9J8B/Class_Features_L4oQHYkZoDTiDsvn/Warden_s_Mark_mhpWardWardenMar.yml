@@ -58,7 +58,9 @@ system:
       effects:
         - _id: iLIUqL40a84Mqgp1
           uuid: null
-          level: {}
+          level:
+            min: null
+            max: null
       range:
         value: '30'
         units: ft
@@ -90,15 +92,19 @@ system:
         name: ''
         prompt: false
         visible: false
-      img: null
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: Mark
   advancement: {}
   identifier: wardens-mark
   enchant: {}
@@ -159,7 +165,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649408111
-  modifiedTime: 1795649408111
+  modifiedTime: 1795797406488
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

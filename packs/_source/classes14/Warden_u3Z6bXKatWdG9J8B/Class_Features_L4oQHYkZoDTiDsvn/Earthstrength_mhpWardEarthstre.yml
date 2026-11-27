@@ -7,7 +7,7 @@ system:
     value: >-
       <p>You possess the might of the earth itself. Your carrying capacity doubles, and you have
       advantage on ability checks and saving throws you make to prevent being moved against your
-      will or knocked prone.</p>
+      will or knocked &amp;Reference[prone apply=false]{prone}.</p>
     chat: ''
   source:
     custom: ''
@@ -93,7 +93,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649465668
-  modifiedTime: 1795649465669
+  modifiedTime: 1795797195644
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

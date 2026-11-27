@@ -30,7 +30,7 @@ system:
   activities:
     Jqgc6HExF1SERErZ:
       type: utility
-      name: ''
+      name: Charge
       _id: Jqgc6HExF1SERErZ
       img: ''
       sort: 0
@@ -55,7 +55,9 @@ system:
       effects:
         - _id: 1JYhYhFqPiKtG95V
           uuid: null
-          level: {}
+          level:
+            min: null
+            max: null
       flags: {}
       range:
         units: self
@@ -116,7 +118,7 @@ effects:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1795649465766
-      modifiedTime: 1795649465766
+      modifiedTime: 1795797350799
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -125,7 +127,7 @@ effects:
     type: base
     system:
       changes:
-        - key: system.attributes.movement.speeds.walk
+        - key: system.attributes.movement.bonus
           value: 30
           priority: null
           type: add
@@ -154,7 +156,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649465766
-  modifiedTime: 1795649465767
+  modifiedTime: 1795797339611
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

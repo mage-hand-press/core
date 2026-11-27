@@ -1,7 +1,7 @@
 folder: L4oQHYkZoDTiDsvn
 name: Armor Proficiency
 type: feat
-img: icons/magic/defensive/shield-barrier-flaming-diamond-teal-purple.webp
+img: icons/equipment/chest/coat-collared-red-gold.webp
 system:
   description:
     value: <p>You gain proficiency with heavy armor.</p>
@@ -53,7 +53,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649465631
-  modifiedTime: 1795649465632
+  modifiedTime: 1795797029109
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

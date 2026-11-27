@@ -314,7 +314,8 @@ pages:
         class</p><ul><li><p>Moved Sentinel's Stand, Fighting Style, Sentinel's Step, &amp;
         Sentinel's Soul advancement into features</p></li><li><p>Added subclass
         advancement</p></li><li><p>Added advancement to Armor Proficiency &amp; Stalwart
-        Spirit</p></li><li><p>Combined duplicate Warden's Mark, Warden's Resolve, &amp; Font of
+        Spirit</p></li><li><p>Added activity &amp; effect to Crippling fighting
+        style</p></li><li><p>Combined duplicate Warden's Mark, Warden's Resolve, &amp; Font of
         Life</p></li><li><p>Added effect for Earthstrength and activity to Thundering
         Charged</p></li><li><p>Updated AE for Wildblood to include immunity to
         surprise</p></li><li><p>Updated AEs for Sentinel's Soul to include advantage on various
@@ -333,7 +334,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1795796317754
-      modifiedTime: 1795796939536
+      modifiedTime: 1795797173199
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null

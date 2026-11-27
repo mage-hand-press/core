@@ -43,20 +43,22 @@ effects:
       units: seconds
       expiry: null
       expired: false
-    disabled: true
+    disabled: false
     _id: hCgz7ukyZVLcJcFg
     tint: '#ffffff'
     transfer: true
     flags: {}
     name: Warden's Resolve (3rd Level)
-    description: ''
+    description: >-
+      <p>Whenever your hit points are less than half your maximum, you have resistance to
+      bludgeoning, piercing, and slashing damage.</p>
     statuses: []
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1795649408181
-      modifiedTime: 1795649408181
+      modifiedTime: 1795797537648
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -95,7 +97,11 @@ effects:
         effect: null
         item: null
         message: null
-      conditions: '{}'
+      conditions: |-
+        {
+          "k": "statuses.bloodied",
+          "v": 1
+        }
       magical: false
       rider:
         statuses: []
@@ -110,19 +116,21 @@ effects:
       units: seconds
       expiry: null
       expired: false
-    disabled: true
+    disabled: false
     tint: '#ffffff'
     transfer: true
     flags: {}
     name: Warden's Resolve (17th Level)
-    description: ''
+    description: >-
+      <p>Starting at 17th level, when your hit points are less than half your maximum, you have
+      resistance to all damage except psychic damage.</p>
     statuses: []
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1795649408181
-      modifiedTime: 1795649408181
+      modifiedTime: 1795797544328
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -131,30 +139,6 @@ effects:
     type: base
     system:
       changes:
-        - key: system.traits.dr.value
-          value: bludgeoning
-          priority: null
-          type: add
-          phase: initial
-          _id: S8NJUZVD6yI02WY4
-          conditions: '{}'
-          replacement: ''
-        - key: system.traits.dr.value
-          value: piercing
-          priority: null
-          type: add
-          phase: initial
-          _id: OHiwCkS3zyoYiMoA
-          conditions: '{}'
-          replacement: ''
-        - key: system.traits.dr.value
-          value: slashing
-          priority: null
-          type: add
-          phase: initial
-          _id: XX9fSwQOTOTeZYXH
-          conditions: '{}'
-          replacement: ''
         - key: system.traits.dr.value
           value: acid
           priority: null
@@ -233,7 +217,15 @@ effects:
         effect: null
         item: null
         message: null
-      conditions: '{}'
+      conditions: |-
+        [{
+          "k": "statuses.bloodied",
+          "v": 1
+        }, {
+          "k": "classes.warden.levels",
+          "o": "gte",
+          "v": 17
+        }]
       magical: false
       rider:
         statuses: []
