@@ -10,19 +10,19 @@ pages:
       description:
         value: >-
           <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpGunslinger000 caption=false
-          nameStyle=h1]</p><h2>Guts and Gunpowder</h2><p>Black powder is not for the faint of heart.
-          Its thunderous applause is volatile and imprecise—a barely controlled explosion directed
-          at an enemy. Only the truly fearless seek to master it, for one must be mad or have nerves
-          of steel to weather the risk of its use. But those who call themselves gunslingers are
-          fearless combatants, hurling death from their guns in a roaring cacophony. Adapted for
-          shootouts, gunslingers are mobile and daring, knowing that life or death hangs on snap
-          decision-making and one’s own mettle.</p><h2>Dangerous Outsiders</h2><p>A gunslinger’s
-          explosive lifestyle lends well to wandering and adventuring. Gunslingers will often shoot
-          first and ask questions later, an attitude which earns them few friends and bountiful
-          enemies. In their travels, most gunslingers are secretive and take great lengths to go
-          unnoticed, lest they be spotted by old foes with scores to settle.</p><p>Yet, their skills
-          are not unneeded. Anyone requiring protection or revenge of their own can count on a
-          gunslinger to be in need of an odd job when they roll into town. After all, skill with a
+          nameStyle=h1 no-toc]</p><h2>Guts and Gunpowder</h2><p>Black powder is not for the faint of
+          heart. Its thunderous applause is volatile and imprecise—a barely controlled explosion
+          directed at an enemy. Only the truly fearless seek to master it, for one must be mad or
+          have nerves of steel to weather the risk of its use. But those who call themselves
+          gunslingers are fearless combatants, hurling death from their guns in a roaring cacophony.
+          Adapted for shootouts, gunslingers are mobile and daring, knowing that life or death hangs
+          on snap decision-making and one’s own mettle.</p><h2>Dangerous Outsiders</h2><p>A
+          gunslinger’s explosive lifestyle lends well to wandering and adventuring. Gunslingers will
+          often shoot first and ask questions later, an attitude which earns them few friends and
+          bountiful enemies. In their travels, most gunslingers are secretive and take great lengths
+          to go unnoticed, lest they be spotted by old foes with scores to settle.</p><p>Yet, their
+          skills are not unneeded. Anyone requiring protection or revenge of their own can count on
+          a gunslinger to be in need of an odd job when they roll into town. After all, skill with a
           gun is always in demand somewhere.</p><h2>Creating a Gunslinger</h2><p>When creating your
           gunslinger, consider where firearms fit in the campaign’s world and what the common
           perceptions are of those who use them. If firearms are the norm, your gunslinger might be
@@ -57,12 +57,12 @@ pages:
       default: -1
     flags: {}
     _stats:
-      coreVersion: '14.367'
+      coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.0.0
+      systemVersion: 6.1.1
       lastModifiedBy: magehandpress000
       createdTime: 1783115752043
-      modifiedTime: 1788994015064
+      modifiedTime: 1795796289707
       duplicateSource: null
       exportSource: null
     _key: '!journal.pages!mhpGunslinger5e0.mhpGunslinger000'

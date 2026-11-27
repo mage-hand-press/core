@@ -5,20 +5,20 @@ img: icons/magic/life/heart-cross-blue.webp
 system:
   description:
     value: >-
-      <div><p>By 4th level, you can use your action to end either one disease or one condition
-      afflicting you. The condition can be &amp;Reference[blinded apply=false]{blinded},
-      &amp;Reference[charmed apply=false]{charmed}, &amp;Reference[deafened apply=false]{deafened},
+      <p>By 4th level, you can use your action to end either one disease or one condition afflicting
+      you. The condition can be &amp;Reference[blinded apply=false]{blinded}, &amp;Reference[charmed
+      apply=false]{charmed}, &amp;Reference[deafened apply=false]{deafened},
       &amp;Reference[frightened apply=false]{frightened}, &amp;Reference[paralyzed
       apply=false]{paralyzed}, or &amp;Reference[poisoned apply=false]{poisoned}. You can use this
       action even if the condition you end would otherwise prevent it. Once you use this ability,
       you must finish a short or long rest before you can use it again.</p><p>Starting at 15th
       level, when you use this feature, you can choose to restore your hit points to half your
       maximum, if they were lower. Once you restore your hit points in this way, you can’t do so
-      again until you finish a long rest.</p></div>
+      again until you finish a long rest.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     revision: 1

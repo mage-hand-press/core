@@ -1,0 +1,65 @@
+name: Warden
+_id: mhpWarden55e0000
+pages:
+  - sort: 100000
+    name: Warden
+    type: class
+    _id: Wilczc8hbe2Cfrgf
+    system:
+      item: ''
+      description:
+        value: ''
+        additionalHitPoints: ''
+        additionalTraits: ''
+        additionalEquipment: ''
+        subclass: ''
+      subclassItems: []
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795796396328
+      modifiedTime: 1795796396329
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpWarden55e0000.Wilczc8hbe2Cfrgf'
+folder: mhpClasses000000
+sort: 100000
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    type: chapter
+    position: 11
+    title: Warden (5.5e)
+  core:
+    sheetClass: mage-hand-press-core.MageHandPressJournalEntrySheet
+  mage-hand-press-core:
+    casClasses:
+      - accent-yellow
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.367'
+  systemId: dnd5e
+  systemVersion: 6.0.0
+  createdTime: 1763856630498
+  modifiedTime: 1788993775296
+  lastModifiedBy: magehandpress000
+categories: []
+_key: '!journal!mhpWarden55e0000'

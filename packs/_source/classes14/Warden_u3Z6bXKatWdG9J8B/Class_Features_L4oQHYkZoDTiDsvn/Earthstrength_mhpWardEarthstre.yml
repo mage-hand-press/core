@@ -5,13 +5,13 @@ img: icons/magic/earth/strike-fist-stone-light.webp
 system:
   description:
     value: >-
-      <div><p>You possess the might of the earth itself. Your carrying capacity doubles, and you
-      have advantage on ability checks and saving throws you make to prevent being moved against
-      your will or knocked prone.</p></div>
+      <p>You possess the might of the earth itself. Your carrying capacity doubles, and you have
+      advantage on ability checks and saving throws you make to prevent being moved against your
+      will or knocked prone.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     rules: '2014'

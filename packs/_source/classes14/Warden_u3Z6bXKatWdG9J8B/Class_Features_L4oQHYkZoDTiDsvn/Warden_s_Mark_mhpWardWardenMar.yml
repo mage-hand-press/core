@@ -5,16 +5,16 @@ img: icons/magic/symbols/runes-star-blue.webp
 system:
   description:
     value: >-
-      <div><p>At 2nd level, you can use your bonus action to mark a creature you can see within 30
-      feet of you. While a marked creature is within 5 feet of you, it has disadvantage on attack
-      rolls against creatures other than you. The mark lasts for 1 minute, or until you mark another
+      <p>At 2nd level, you can use your bonus action to mark a creature you can see within 30 feet
+      of you. While a marked creature is within 5 feet of you, it has disadvantage on attack rolls
+      against creatures other than you. The mark lasts for 1 minute, or until you mark another
       creature or become &amp;Reference[incapacitated apply=false]{incapacitated}.</p><p>At 11th
       level, whenever you take the Attack action on your turn, you can make one additional attack as
-      part of that action against a creature you have marked.</p></div>
+      part of that action against a creature you have marked.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     revision: 1

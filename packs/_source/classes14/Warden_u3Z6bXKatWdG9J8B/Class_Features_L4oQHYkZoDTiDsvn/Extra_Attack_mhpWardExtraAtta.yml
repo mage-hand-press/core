@@ -5,12 +5,12 @@ img: icons/skills/melee/spear-tips-three-purple.webp
 system:
   description:
     value: >-
-      <div><p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the
-      Attack action on your turn.</p></div>
+      <p>Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack
+      action on your turn.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     rules: '2014'

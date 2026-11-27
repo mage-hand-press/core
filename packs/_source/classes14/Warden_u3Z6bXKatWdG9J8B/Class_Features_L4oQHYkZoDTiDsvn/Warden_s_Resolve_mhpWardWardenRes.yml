@@ -5,14 +5,14 @@ img: icons/magic/defensive/shield-barrier-glowing-triangle-teal.webp
 system:
   description:
     value: >-
-      <div><p>Starting at 3rd level, whenever your hit points are less than half your maximum, you
-      have resistance to bludgeoning, piercing, and slashing damage.</p><p>Starting at 17th level,
-      when your hit points are less than half your maximum, you have resistance to all damage except
-      psychic damage.</p></div>
+      <p>Starting at 3rd level, whenever your hit points are less than half your maximum, you have
+      resistance to bludgeoning, piercing, and slashing damage.</p><p>Starting at 17th level, when
+      your hit points are less than half your maximum, you have resistance to all damage except
+      psychic damage.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     rules: '2014'

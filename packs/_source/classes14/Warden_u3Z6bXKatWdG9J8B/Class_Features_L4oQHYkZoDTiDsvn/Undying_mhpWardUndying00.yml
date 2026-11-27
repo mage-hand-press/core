@@ -5,13 +5,13 @@ img: icons/magic/death/hand-dirt-undead-zombie.webp
 system:
   description:
     value: >-
-      <div><p>At 9th level, when you are reduced to 0 hit points and aren’t killed outright, you can
+      <p>At 9th level, when you are reduced to 0 hit points and aren’t killed outright, you can
       choose to drop to 1 hit point instead.</p><p>Once you use this feature, you can’t use it again
-      until you finish a long rest.</p></div>
+      until you finish a long rest.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     revision: 1

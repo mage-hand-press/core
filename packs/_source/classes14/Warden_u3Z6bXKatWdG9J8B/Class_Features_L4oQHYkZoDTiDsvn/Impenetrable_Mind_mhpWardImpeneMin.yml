@@ -5,14 +5,13 @@ img: icons/magic/defensive/armor-shield-barrier-steel.webp
 system:
   description:
     value: >-
-      <div><p>Your thoughts can’t be read, and you can’t be &amp;Reference[charmed
-      apply=false]{charmed} or &amp;Reference[frightened
-      apply=false]{frightened}.</p><p>Additionally, you have advantage on Wisdom saving
-      throws.</p></div>
+      <p>Your thoughts can’t be read, and you can’t be &amp;Reference[charmed apply=false]{charmed}
+      or &amp;Reference[frightened apply=false]{frightened}.</p><p>Additionally, you have advantage
+      on Wisdom saving throws.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     rules: '2014'

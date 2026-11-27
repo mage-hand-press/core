@@ -1,0 +1,99 @@
+name: Warmage
+_id: mhpWarden5e00000
+pages:
+  - sort: 100000
+    name: Warden
+    type: class
+    _id: rtrVZ1uN0LcG5roN
+    system:
+      item: Compendium.mage-hand-press-core.classes14.Item.mhpClasWarden000
+      description:
+        value: >-
+          <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpClasWarden000 caption=false
+          nameStyle=h1 no-toc]</p><h2>Guardian's Call</h2><p>Every warden feels a gravitational pull
+          to defend the helpless. Sometimes, they are directly called, such as when a village or
+          tribe selects their mightiest member to defend them, or when the spirits of a sacred grove
+          beckon a new champion to protect their forest. Other times, the warden is compelled by
+          more subtle means, such as witnessing uncontested injustice, or feeling the weight of
+          responsibility when tragedy occurs. The result is the same: wardens that conclude their
+          minds and pick up their shields to answer the call.</p><p>Wherever wardens travel, new
+          calls make themselves evident. There is never a shortage of those in need, whereas those
+          with strength and conscience are perpetually in short supply.</p><h2>Primal
+          Strength</h2><p>Wardens are like mighty trees in a gale storm or the rocks along the
+          shore, constantly battered by waves. They demonstrate almost supernatural resilience to
+          hardship, and can’t be easily broken or slain.</p><p>Most wardens draw their might from
+          the wild—the strength of the earth beneath their feet and the vitality of the air in their
+          lungs—though some attribute their resiliency to an inward resolve or the absolute belief
+          in a deity. Regardless of its source, a warden’s power is intuitive and forceful, allowing
+          them to stop foes dead in their tracks, mark those standing in their way, and shug off
+          otherwise deadly conditions. Only those wardens who choose to defend an obviously magical
+          charge appear to be supernatural; others simply possess a daunting force of will and
+          bottomless tolerance for punishment.</p><h2>Creating a Warden</h2><p>When creating a
+          warden, consider what drives you. What brought you to raise up your shield for others? Do
+          you fight to protect an individual or a particular location? A threat to your homeland or
+          loved ones might have been your catalyst, but you also might have risen to combat a menace
+          to the natural world. What was your call, and how do you honor it? What motivates you to
+          keep fighting, even when you’re at death’s door?</p><p>Most wardens have been recognized
+          as exemplary defenders. Perhaps, you are known as a wandering knight of the northern
+          provinces, or perhaps you were beckoned by spirits of the forest to protect them from
+          invaders. Who has called you, and how did you respond?</p><h3>Quick Build</h3><p>You can
+          build a warden quickly with these suggestions. First, make Constitution your highest
+          ability score, followed by Strength and Dexterity. Then, choose the Primal Toughness
+          option for Sentinel’s Stand. Finally, choose any background, preferably one that sheds
+          light on your history of guardianship.</p>
+        additionalHitPoints: ''
+        additionalTraits: ''
+        additionalEquipment: ''
+        subclass: ''
+      subclassItems: []
+      style: ''
+      subclassHeader: ''
+    title:
+      show: false
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795796075404
+      modifiedTime: 1795796273101
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpWarden5e00000.rtrVZ1uN0LcG5roN'
+folder: mhpClasses5e0000
+categories: []
+sort: 100000
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    type: chapter
+    position: 24
+    title: Warden (5e)
+  core:
+    sheetClass: mage-hand-press-core.MageHandPressJournalEntrySheet
+  mage-hand-press-core:
+    casClasses:
+      - accent-yellow
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.367'
+  systemId: dnd5e
+  systemVersion: 6.0.0
+  createdTime: 1763856630412
+  modifiedTime: 1788993780582
+  lastModifiedBy: magehandpress000
+_key: '!journal!mhpWarden5e00000'

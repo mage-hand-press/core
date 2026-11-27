@@ -5,13 +5,13 @@ img: icons/skills/melee/swords-parry-block-yellow.webp
 system:
   description:
     value: >-
-      <div><p>Starting at 10th level, when a creature hits you with an attack, you can use your
-      reaction to prevent one of its subsequent strikes. If the creature could make additional
-      attacks before the end of the turn, it can make one fewer than normal.</p></div>
+      <p>Starting at 10th level, when a creature hits you with an attack, you can use your reaction
+      to prevent one of its subsequent strikes. If the creature could make additional attacks before
+      the end of the turn, it can make one fewer than normal.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     revision: 1

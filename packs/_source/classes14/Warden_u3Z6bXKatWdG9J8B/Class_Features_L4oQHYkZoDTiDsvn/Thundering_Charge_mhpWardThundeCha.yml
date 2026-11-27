@@ -5,12 +5,12 @@ img: icons/magic/sonic/explosion-shock-wave-teal.webp
 system:
   description:
     value: >-
-      <div><p>During the first round of combat, your speed increases by 30 feet and you have
-      advantage on the first melee weapon attack you make.</p></div>
+      <p>During the first round of combat, your speed increases by 30 feet and you have advantage on
+      the first melee weapon attack you make.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     rules: '2014'

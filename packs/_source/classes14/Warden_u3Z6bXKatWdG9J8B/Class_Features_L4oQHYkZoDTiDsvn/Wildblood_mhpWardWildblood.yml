@@ -5,13 +5,13 @@ img: icons/magic/nature/beam-hand-leaves-green.webp
 system:
   description:
     value: >-
-      <div><p>Your reflexes have been honed by the perils of nature. You can’t be surprised while
-      you are conscious. Additionally, you have a +5 bonus to your passive Wisdom (Perception) and
-      passive Intelligence (Investigation) scores.</p></div>
+      <p>Your reflexes have been honed by the perils of nature. You can’t be surprised while you are
+      conscious. Additionally, you have a +5 bonus to your passive Wisdom (Perception) and passive
+      Intelligence (Investigation) scores.</p>
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     rules: '2014'

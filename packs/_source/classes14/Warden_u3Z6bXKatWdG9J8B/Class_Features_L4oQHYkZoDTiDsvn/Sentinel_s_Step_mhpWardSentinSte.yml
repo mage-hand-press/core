@@ -5,9 +5,9 @@ img: icons/magic/nature/plant-bamboo-green.webp
 system:
   description:
     value: >-
-      <div><p>Wardens are faultless trackers who can navigate hazardous terrain with ease. At 7th
-      level, select one of the following
-      features.</p></div><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpEarthstrength
+      <p>Wardens are faultless trackers who can navigate hazardous terrain with ease. At 7th level,
+      select one of the following
+      features.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpEarthstrength
       caption=false cite=false
       nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpThunderingCha
       caption=false cite=false
@@ -16,7 +16,7 @@ system:
     chat: ''
   source:
     custom: ''
-    book: ''
+    book: Complete Warden
     page: ''
     license: ''
     rules: '2014'
@@ -63,8 +63,8 @@ system:
         added: {}
         replaced: {}
       hint: >-
-        <div><p>Wardens are faultless trackers who can navigate hazardous terrain with ease. At 7th
-        level, select one of the following features.</p></div>
+        <p>Wardens are faultless trackers who can navigate hazardous terrain with ease. At 7th
+        level, select one of the following features.</p>
   enchant: {}
   prerequisites:
     items: []

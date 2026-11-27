@@ -297,6 +297,38 @@ pages:
       duplicateSource: null
       exportSource: null
     _key: '!journal.pages!mhpChangelog0000.mhpVersion211000'
+  - sort: 400000
+    name: Version 2.2.0
+    type: text
+    _id: ggJj0Hyve1dvkLTW
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: >-
+        <ul><li><p>[<a href="https://github.com/mage-hand-press/premium-content/issues/64"
+        title="Implement Warden base class">#64</a>] Implemented Warden base class</p></li></ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795796317754
+      modifiedTime: 1795796365648
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpChangelog0000.ggJj0Hyve1dvkLTW'
 folder: null
 categories: []
 sort: 0
