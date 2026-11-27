@@ -58,7 +58,7 @@ system:
       level: 1
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     7v9bqjVkyHvk3D8b:
       _id: 7v9bqjVkyHvk3D8b
@@ -84,7 +84,7 @@ system:
       level: 2
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     b5xLFw5g1u7twabB:
       _id: b5xLFw5g1u7twabB
@@ -110,7 +110,7 @@ system:
       level: 3
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     y0VQWfRZIDmmMyBJ:
       _id: y0VQWfRZIDmmMyBJ
@@ -239,7 +239,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     nao8aPsNskqmis3M:
       _id: nao8aPsNskqmis3M
       type: ItemGrant
@@ -261,7 +261,7 @@ system:
       level: 5
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     e590ZWPJQvrvUK0P:
       _id: e590ZWPJQvrvUK0P
@@ -284,7 +284,7 @@ system:
       level: 7
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     6jFNJyxHL5puo3Ak:
       _id: 6jFNJyxHL5puo3Ak
@@ -307,7 +307,7 @@ system:
       level: 9
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     6yaqqHDHVEjKIcOy:
       _id: 6yaqqHDHVEjKIcOy
@@ -330,7 +330,7 @@ system:
       level: 10
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     o7qdKIM2pXrAu5ag:
       _id: o7qdKIM2pXrAu5ag
@@ -353,7 +353,7 @@ system:
       level: 18
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     F11CWiXlJJyrnG1r:
       type: Trait
@@ -413,7 +413,7 @@ system:
       value: {}
       flags: {}
       hint: ''
-      name: Armor
+      name: ''
       img: null
     ysopRuKEnkllt1OJ:
       _id: ysopRuKEnkllt1OJ
@@ -430,7 +430,7 @@ system:
       value: {}
       flags: {}
       hint: ''
-      name: Weapons
+      name: ''
       img: null
     LwRSoRX2DRck9iWw:
       classRestriction: ''
@@ -565,7 +565,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649407961
-  modifiedTime: 1795649408476
+  modifiedTime: 1795798510607
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

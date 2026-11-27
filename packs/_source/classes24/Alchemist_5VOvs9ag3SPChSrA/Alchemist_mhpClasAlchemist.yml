@@ -208,7 +208,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     tWl0JgPD98ugsRik:
       _id: tWl0JgPD98ugsRik
       type: AbilityScoreImprovement

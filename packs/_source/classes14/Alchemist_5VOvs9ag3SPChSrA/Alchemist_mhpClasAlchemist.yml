@@ -60,7 +60,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     FcWITjVh8WG5xvyH:
       _id: FcWITjVh8WG5xvyH
       type: ItemGrant
@@ -86,7 +86,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     uisDksXb9ZdogNhS:
       _id: uisDksXb9ZdogNhS
       type: ItemGrant
@@ -109,7 +109,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     X40xTi46evs2ppEH:
       _id: X40xTi46evs2ppEH
       type: ItemGrant
@@ -132,7 +132,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     o5AOmRKolhk9cM2d:
       _id: o5AOmRKolhk9cM2d
       type: ItemGrant
@@ -155,7 +155,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     djGAM2EXRCfm8jnX:
       _id: djGAM2EXRCfm8jnX
       type: ItemGrant
@@ -178,7 +178,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     Fe6af0wGFATboHGV:
       _id: Fe6af0wGFATboHGV
       type: ItemGrant
@@ -201,7 +201,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     MkR034b8YDWxgW3d:
       _id: MkR034b8YDWxgW3d
       type: ItemGrant
@@ -224,7 +224,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     tWl0JgPD98ugsRik:
       _id: tWl0JgPD98ugsRik
       type: AbilityScoreImprovement

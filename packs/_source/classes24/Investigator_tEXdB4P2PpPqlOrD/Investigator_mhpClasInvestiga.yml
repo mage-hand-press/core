@@ -175,7 +175,7 @@ system:
       level: 1
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     Kjy790xnAzqaxAnG:
       _id: Kjy790xnAzqaxAnG
@@ -204,7 +204,7 @@ system:
       level: 2
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     mdZn93ZHb8hTm5hc:
       _id: mdZn93ZHb8hTm5hc
@@ -228,7 +228,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     RuPR0SBiDjdkILka:
       _id: RuPR0SBiDjdkILka
       type: ItemGrant
@@ -250,7 +250,7 @@ system:
       level: 5
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
     plqUzA8gUvr4axCc:
       _id: plqUzA8gUvr4axCc
       type: ItemGrant
@@ -273,7 +273,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     2MtMvdfSxXQwCqZl:
       _id: 2MtMvdfSxXQwCqZl
       type: ItemGrant
@@ -295,7 +295,7 @@ system:
       level: 11
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
       classRestriction: ''
     4kvQE4sylB0e9DOg:
       _id: 4kvQE4sylB0e9DOg
@@ -320,7 +320,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     FE7qZH5UDFqOsEgn:
       _id: FE7qZH5UDFqOsEgn
       type: ItemGrant
@@ -344,7 +344,7 @@ system:
       flags: {}
       hint: ''
       classRestriction: ''
-      name: Class Features
+      name: ''
     vUKC0HG4oaWJffvm:
       _id: vUKC0HG4oaWJffvm
       type: ItemGrant
@@ -366,7 +366,7 @@ system:
       level: 20
       flags: {}
       hint: ''
-      name: Class Features
+      name: ''
     xA15Ih7Mnq1CGgDQ:
       type: Trait
       level: 1
