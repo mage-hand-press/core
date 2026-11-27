@@ -1,0 +1,80 @@
+folder: L4oQHYkZoDTiDsvn
+name: Sentinel's Soul
+type: feat
+img: icons/magic/control/debuff-energy-hold-levitate-blue-yellow.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: ''
+    book: Complete Warden
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: sentinels-soul
+  activities: {}
+  advancement:
+    eXWU28zLsnaErE7n:
+      name: ''
+      type: ItemChoice
+      _id: eXWU28zLsnaErE7n
+      configuration:
+        allowDrops: false
+        choices:
+          '18':
+            count: 1
+            replacement: false
+        pool:
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardAgelesGua
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardEyesMount
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardImpeneMin
+            sort: 0
+        restriction:
+          list: []
+          school: []
+        sorting: a
+        spell: null
+        type: null
+      flags: {}
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        <p>Wardens are unshakable guardians that can’t be bowed. At 18th level, choose one of the
+        following features.</p>
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 18
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1795649408457
+  modifiedTime: 1795649408457
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWardSentinSou
+sort: 200391
+ownership:
+  default: 0
+_key: '!items!mhpWardSentinSou'

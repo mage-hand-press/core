@@ -1,10 +1,10 @@
-name: Warmage
+name: Warden
 _id: mhpWarden5e00000
 pages:
   - sort: 100000
     name: Warden
     type: class
-    _id: rtrVZ1uN0LcG5roN
+    _id: mhpWarden0000000
     system:
       item: Compendium.mage-hand-press-core.classes14.Item.mhpClasWarden000
       description:
@@ -71,7 +71,7 @@ pages:
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
-    _key: '!journal.pages!mhpWarden5e00000.rtrVZ1uN0LcG5roN'
+    _key: '!journal.pages!mhpWarden5e00000.mhpWarden0000000'
 folder: mhpClasses5e0000
 categories: []
 sort: 100000

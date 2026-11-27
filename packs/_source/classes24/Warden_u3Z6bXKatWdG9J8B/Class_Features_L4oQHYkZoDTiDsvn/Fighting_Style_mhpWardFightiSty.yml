@@ -1,0 +1,82 @@
+folder: L4oQHYkZoDTiDsvn
+name: Fighting Style
+type: feat
+img: icons/skills/melee/hand-grip-staff-blue.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: ''
+    book: Complete Warden
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: fighting-style
+  activities: {}
+  advancement:
+    CiLeFcojsd4y7pSb:
+      name: ''
+      type: ItemChoice
+      _id: CiLeFcojsd4y7pSb
+      configuration:
+        allowDrops: false
+        choices:
+          '2':
+            count: 1
+            replacement: false
+        pool:
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardCrippling
+          - sort: 0
+            uuid: Compendium.dnd5e.classfeatures.Item.3Nc6u9pyStByuJsm
+          - sort: 0
+            uuid: Compendium.dnd5e.classfeatures.Item.06NVMYf58Z76O85O
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardTitanFigh
+            sort: 0
+        restriction:
+          list: []
+          school: []
+        sorting: m
+        spell: null
+        type: null
+      flags: {}
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        <p>Choose one of the following options. You can’t take a Fighting Style option more than
+        once, even if you later get to choose again.</p>
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1795649408081
+  modifiedTime: 1795649408082
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWardFightiSty
+sort: 250000
+ownership:
+  default: 0
+_key: '!items!mhpWardFightiSty'

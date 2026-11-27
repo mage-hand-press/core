@@ -1,0 +1,169 @@
+folder: L4oQHYkZoDTiDsvn
+name: Crippling
+type: feat
+img: icons/skills/melee/strike-dagger-blood-red.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: ''
+    book: Complete Warden
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: crippling
+  activities:
+    Q88i2U5H7HUrNjM2:
+      type: utility
+      name: Cripple
+      _id: Q88i2U5H7HUrNjM2
+      img: ''
+      sort: 0
+      activation:
+        type: special
+        override: false
+        condition: when you hit a creature with a melee weapon attack
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: targetEnd
+        concentration: false
+        override: false
+      effects:
+        - _id: BF7jtn0LthONjfxF
+          uuid: null
+          level:
+            min: null
+            max: null
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '5'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects:
+  - name: Crippled
+    img: icons/skills/melee/strike-dagger-blood-red.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpWardCrippling
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.movement.bonus
+          type: subtract
+          value: 10
+          phase: initial
+          _id: BYFhpK1izPRJi3QZ
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: BF7jtn0LthONjfxF
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>Your speed is reduced by 10 feet, you a minimum of 0, and you can’t take the
+      &amp;Reference[Dash] action.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795797102047
+      modifiedTime: 1795797148184
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpWardCrippling.BF7jtn0LthONjfxF'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1795649465650
+  modifiedTime: 1795797137368
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWardCrippling
+sort: 225000
+ownership:
+  default: 0
+_key: '!items!mhpWardCrippling'

@@ -1,0 +1,50 @@
+folder: L4oQHYkZoDTiDsvn
+name: Titan Fighting
+type: feat
+img: icons/skills/social/intimidation-impressing.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: ''
+    book: Complete Warden
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: titan-fighting
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1795649465785
+  modifiedTime: 1795649465785
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWardTitanFigh
+sort: 187500
+ownership:
+  default: 0
+_key: '!items!mhpWardTitanFigh'

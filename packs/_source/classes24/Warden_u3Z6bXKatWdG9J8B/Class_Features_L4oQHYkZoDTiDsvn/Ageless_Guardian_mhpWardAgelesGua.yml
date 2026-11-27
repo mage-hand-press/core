@@ -1,0 +1,133 @@
+folder: L4oQHYkZoDTiDsvn
+name: Ageless Guardian
+type: feat
+img: icons/creatures/magical/construct-iron-stomping-yellow.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: ''
+    book: Complete Warden
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: ageless-guardian
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 18
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: false
+    _id: H9V3qodoJlXXktji
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Ageless Guardian
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1795649465612
+      modifiedTime: 1795649465612
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/creatures/magical/construct-iron-stomping-yellow.webp
+    type: base
+    system:
+      changes:
+        - key: system.traits.ci.value
+          value: poisoned
+          priority: null
+          type: add
+          phase: initial
+          _id: D1O1FAkck1NNNDIM
+          conditions: '{}'
+          replacement: ''
+        - key: system.traits.ci.value
+          value: diseased
+          priority: null
+          type: add
+          phase: initial
+          _id: v5oK2y6AmkJ7NQHE
+          conditions: '{}'
+          replacement: ''
+        - key: system.traits.ci.value
+          type: add
+          value: dehydration
+          phase: initial
+          _id: JoILchJVzMFseFy1
+          conditions: '{}'
+          replacement: ''
+          priority: null
+        - key: system.traits.ci.value
+          type: add
+          value: starvation
+          phase: initial
+          conditions: '{}'
+          replacement: ''
+          priority: null
+          _id: NXrtwbtt8nCaKr4Z
+        - key: system.abilities.con.save.roll.mode
+          type: add
+          value: 1
+          phase: initial
+          _id: irYbBFjiM1CpkvVt
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpWardAgelesGua.H9V3qodoJlXXktji'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1795649465612
+  modifiedTime: 1795649465613
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWardAgelesGua
+sort: 165625
+ownership:
+  default: 0
+_key: '!items!mhpWardAgelesGua'

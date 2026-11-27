@@ -1,0 +1,568 @@
+folder: u3Z6bXKatWdG9J8B
+name: Warden
+type: class
+img: modules/mage-hand-press-core/assets/options/warden.webp
+system:
+  description:
+    value: >-
+      <div class="item-entry-details"><p class="item-entry-tag"></p></div><p></p><p
+      class="hide-in-embed">@UUID[Compendium.mage-hand-press-core.journal.JournalEntry.mhpWarden55e0000.JournalEntryPage.mhpWarden0000000]{Continue
+      reading…}</p><p></p>
+    chat: ''
+  source:
+    custom: ''
+    book: Complete Warden
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  identifier: warden
+  levels: 1
+  advancement:
+    mU2DXSLHizjXoj63:
+      _id: mU2DXSLHizjXoj63
+      type: HitPoints
+      configuration: {}
+      value: {}
+      flags: {}
+      hint: ''
+    UrRFmNawpBSDfUz3:
+      _id: UrRFmNawpBSDfUz3
+      type: ItemGrant
+      configuration:
+        items:
+          - optional: false
+            sort: 200000
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenGra
+          - optional: false
+            sort: 100000
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinSta
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 1
+      flags: {}
+      hint: ''
+      name: Class Features
+      classRestriction: ''
+    7v9bqjVkyHvk3D8b:
+      _id: 7v9bqjVkyHvk3D8b
+      type: ItemGrant
+      configuration:
+        items:
+          - optional: false
+            sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardFightiSty
+          - optional: false
+            sort: 100000
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenMar
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 2
+      flags: {}
+      hint: ''
+      name: Class Features
+      classRestriction: ''
+    b5xLFw5g1u7twabB:
+      _id: b5xLFw5g1u7twabB
+      type: ItemGrant
+      configuration:
+        items:
+          - optional: false
+            sort: -100000
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardChampiCal
+          - optional: false
+            sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenRes
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 3
+      flags: {}
+      hint: ''
+      name: Class Features
+      classRestriction: ''
+    y0VQWfRZIDmmMyBJ:
+      _id: y0VQWfRZIDmmMyBJ
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 4
+      flags: {}
+      hint: ''
+      name: ''
+    RWbxygk2tmXUvS0B:
+      _id: RWbxygk2tmXUvS0B
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 8
+      flags: {}
+      hint: ''
+      name: ''
+    5J9haxAsL29ARVaD:
+      _id: 5J9haxAsL29ARVaD
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 12
+      flags: {}
+      hint: ''
+      name: ''
+    QjPP7IglY1Di0mo3:
+      _id: QjPP7IglY1Di0mo3
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 16
+      flags: {}
+      hint: ''
+      name: ''
+    sSxIVRjhbsSisAUR:
+      _id: sSxIVRjhbsSisAUR
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 19
+      flags: {}
+      hint: ''
+      name: ''
+    Z5UJypQo7YfuWTof:
+      _id: Z5UJypQo7YfuWTof
+      type: ItemGrant
+      configuration:
+        items:
+          - optional: false
+            sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardFontLife0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 4
+      flags: {}
+      hint: ''
+      classRestriction: ''
+      name: Class Features
+    nao8aPsNskqmis3M:
+      _id: nao8aPsNskqmis3M
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardExtraAtta
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 5
+      flags: {}
+      hint: ''
+      name: Class Features
+      classRestriction: ''
+    e590ZWPJQvrvUK0P:
+      _id: e590ZWPJQvrvUK0P
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinSte
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 7
+      flags: {}
+      hint: ''
+      name: Class Features
+      classRestriction: ''
+    6jFNJyxHL5puo3Ak:
+      _id: 6jFNJyxHL5puo3Ak
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardUndying00
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 9
+      flags: {}
+      hint: ''
+      name: Class Features
+      classRestriction: ''
+    6yaqqHDHVEjKIcOy:
+      _id: 6yaqqHDHVEjKIcOy
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardInterrupt
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 10
+      flags: {}
+      hint: ''
+      name: Class Features
+      classRestriction: ''
+    o7qdKIM2pXrAu5ag:
+      _id: o7qdKIM2pXrAu5ag
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinSou
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 18
+      flags: {}
+      hint: ''
+      name: Class Features
+      classRestriction: ''
+    F11CWiXlJJyrnG1r:
+      type: Trait
+      level: 1
+      configuration:
+        grants:
+          - saves:str
+          - saves:con
+        mode: default
+        allowReplacements: false
+        choices: []
+      value:
+        chosen:
+          - saves:str
+          - saves:con
+      _id: F11CWiXlJJyrnG1r
+      classRestriction: primary
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+    apemC2Dy85HdjAAP:
+      type: Trait
+      level: 1
+      configuration:
+        choices:
+          - count: 2
+            pool:
+              - skills:ani
+              - skills:ath
+              - skills:nat
+              - skills:prc
+              - skills:sur
+        mode: default
+        allowReplacements: false
+        grants: []
+      _id: apemC2Dy85HdjAAP
+      classRestriction: primary
+      value: {}
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+    h530xpXO4EWl7Pzd:
+      _id: h530xpXO4EWl7Pzd
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+          - armor:med
+          - armor:shl
+        choices: []
+      level: 1
+      classRestriction: ''
+      value: {}
+      flags: {}
+      hint: ''
+      name: Armor
+      img: null
+    ysopRuKEnkllt1OJ:
+      _id: ysopRuKEnkllt1OJ
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:sim
+          - weapon:mar
+        choices: []
+      level: 1
+      classRestriction: ''
+      value: {}
+      flags: {}
+      hint: ''
+      name: Weapons
+      img: null
+    LwRSoRX2DRck9iWw:
+      classRestriction: ''
+      hint: >-
+        <p>Wardens are towers that cannot easily be felled. At 1st level, choose one of the
+        following features.</p>
+    Noah9kW5MiHzYCxx:
+      name: Champion's Call
+      type: Subclass
+      _id: Noah9kW5MiHzYCxx
+      flags: {}
+      value:
+        document: null
+        uuid: null
+      level: 3
+      hint: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpChampionsCall inline]</p>
+      classRestriction: ''
+      configuration: {}
+  spellcasting:
+    progression: none
+    ability: ''
+    preparation:
+      formula: ''
+  hd:
+    denomination: d10
+    spent: 0
+    additional: ''
+  startingEquipment:
+    - type: AND
+      requiresProficiency: false
+      _id: atDSIwMrj8i6MPU6
+      group: ''
+      sort: 100000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.sSs3hSzkKBMNBgTs
+      requiresProficiency: false
+      _id: Q3J9MmFbzWAF0rSN
+      group: atDSIwMrj8i6MPU6
+      sort: 500000
+    - type: weapon
+      count: null
+      key: mar
+      requiresProficiency: false
+      _id: 968tpN9TMwsMyVUj
+      group: atDSIwMrj8i6MPU6
+      sort: 600000
+    - type: OR
+      requiresProficiency: false
+      _id: sKtBCf9Dw1mqrVwa
+      group: ''
+      sort: 200000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.rLMflzmxpe8JGTOA
+      requiresProficiency: false
+      _id: zSrYU7QkeqUvBpsP
+      group: sKtBCf9Dw1mqrVwa
+      sort: 1000000
+    - type: AND
+      requiresProficiency: false
+      _id: HSdf1P2ibqBrkjtj
+      group: sKtBCf9Dw1mqrVwa
+      sort: 1050000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.WwdpHLXGX5r8uZu5
+      requiresProficiency: false
+      _id: m4W6CINOxAyWJrzD
+      group: HSdf1P2ibqBrkjtj
+      sort: 1200000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.OG4nBBydvmfWYXIk
+      requiresProficiency: false
+      _id: OFfbxqIujrlQ6MWI
+      group: HSdf1P2ibqBrkjtj
+      sort: 1300000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.rLMflzmxpe8JGTOA
+      requiresProficiency: true
+      _id: PLoIVGu4pa3xwNgr
+      group: sKtBCf9Dw1mqrVwa
+      sort: 1400000
+    - type: OR
+      requiresProficiency: false
+      _id: sDpSjG1mlV3VORtR
+      group: ''
+      sort: 300000
+    - type: linked
+      count: 2
+      key: Compendium.dnd5e.items.Item.XVK6TOL4sGItssAE
+      requiresProficiency: false
+      _id: oB8Qqfm8HG2vHS8C
+      group: sDpSjG1mlV3VORtR
+      sort: 1500000
+    - type: weapon
+      count: null
+      key: simpleM
+      requiresProficiency: false
+      _id: GKaJ1W3wf1AFzE3e
+      group: sDpSjG1mlV3VORtR
+      sort: 1600000
+    - type: OR
+      requiresProficiency: false
+      _id: 99l9Phb3C4yHeTX2
+      group: ''
+      sort: 400000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.XY8b594Dn7plACLL
+      requiresProficiency: false
+      _id: WoVVUkO1Q4E0Ih46
+      group: 99l9Phb3C4yHeTX2
+      sort: 1700000
+    - _id: P9yYOWGA7J7NsgNw
+      group: 99l9Phb3C4yHeTX2
+      sort: 1800000
+      type: linked
+      key: Compendium.dnd5e.items.Item.8KWz5DJbWUpNWniP
+      requiresProficiency: false
+  primaryAbility:
+    value: []
+    all: true
+  properties: []
+  wealth: ''
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1795649407961
+  modifiedTime: 1795649408476
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpClasWarden000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpClasWarden000'

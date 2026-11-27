@@ -4,7 +4,7 @@ pages:
   - sort: 100000
     name: Warden
     type: class
-    _id: Wilczc8hbe2Cfrgf
+    _id: mhpWarden0000000
     system:
       item: ''
       description:
@@ -37,7 +37,7 @@ pages:
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
-    _key: '!journal.pages!mhpWarden55e0000.Wilczc8hbe2Cfrgf'
+    _key: '!journal.pages!mhpWarden55e0000.mhpWarden0000000'
 folder: mhpClasses000000
 sort: 100000
 ownership:

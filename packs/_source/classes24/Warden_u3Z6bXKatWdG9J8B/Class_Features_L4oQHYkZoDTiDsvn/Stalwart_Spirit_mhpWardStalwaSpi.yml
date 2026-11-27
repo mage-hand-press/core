@@ -1,0 +1,66 @@
+folder: L4oQHYkZoDTiDsvn
+name: Stalwart Spirit
+type: feat
+img: icons/magic/symbols/runes-star-pentagon-blue.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: ''
+    book: Complete Warden
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: stalwart-spirit
+  activities: {}
+  advancement:
+    J4RHtDnScKOaQwz4:
+      name: ''
+      type: Trait
+      _id: J4RHtDnScKOaQwz4
+      configuration:
+        allowReplacements: false
+        choices:
+          - count: 1
+            pool:
+              - saves:*
+        grants: []
+        mode: default
+      flags: {}
+      level: 1
+      hint: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardStalwaSpi inline]</p>
+      value: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1795649465748
+  modifiedTime: 1795649465748
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWardStalwaSpi
+sort: 175000
+ownership:
+  default: 0
+_key: '!items!mhpWardStalwaSpi'

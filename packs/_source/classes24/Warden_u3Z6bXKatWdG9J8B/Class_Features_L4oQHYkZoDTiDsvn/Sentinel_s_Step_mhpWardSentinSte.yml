@@ -1,0 +1,80 @@
+folder: L4oQHYkZoDTiDsvn
+name: Sentinel's Step
+type: feat
+img: icons/magic/nature/plant-bamboo-green.webp
+system:
+  description:
+    value: ''
+    chat: ''
+  source:
+    custom: ''
+    book: Complete Warden
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Warden
+  properties: []
+  identifier: sentinels-step
+  activities: {}
+  advancement:
+    CNVUqgFzjJZ0yGOY:
+      name: ''
+      type: ItemChoice
+      _id: CNVUqgFzjJZ0yGOY
+      configuration:
+        allowDrops: false
+        choices:
+          '7':
+            count: 1
+            replacement: false
+        pool:
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardEarthstre
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardThundeCha
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWildblood
+            sort: 0
+        restriction:
+          list: []
+          school: []
+        sorting: a
+        spell: null
+        type: null
+      flags: {}
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        <p>Wardens are faultless trackers who can navigate hazardous terrain with ease. At 7th
+        level, select one of the following features.</p>
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 7
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1795649408326
+  modifiedTime: 1795649408326
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWardSentinSte
+sort: 206250
+ownership:
+  default: 0
+_key: '!items!mhpWardSentinSte'
