@@ -41,7 +41,7 @@ effects:
     system:
       magical: false
       origin:
-        item: Compendium.mage-hand-press-core.classes14.Item.mhpEarthstrength
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpWardEarthstre
         actor: null
         behavior: null
         effect: null

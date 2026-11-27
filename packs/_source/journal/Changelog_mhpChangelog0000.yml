@@ -297,7 +297,7 @@ pages:
       duplicateSource: null
       exportSource: null
     _key: '!journal.pages!mhpChangelog0000.mhpVersion211000'
-  - sort: 400000
+  - sort: -500000
     name: Version 2.2.0
     type: text
     _id: ggJj0Hyve1dvkLTW
@@ -310,7 +310,16 @@ pages:
       format: 1
       content: >-
         <ul><li><p>[<a href="https://github.com/mage-hand-press/premium-content/issues/64"
-        title="Implement Warden base class">#64</a>] Implemented Warden base class</p></li></ul>
+        title="Implement Warden base class">#64</a>] Implemented Warden base
+        class</p><ul><li><p>Moved Sentinel's Stand, Fighting Style, Sentinel's Step, &amp;
+        Sentinel's Soul advancement into features</p></li><li><p>Added subclass
+        advancement</p></li><li><p>Added advancement to Armor Proficiency &amp; Stalwart
+        Spirit</p></li><li><p>Combined duplicate Warden's Mark, Warden's Resolve, &amp; Font of
+        Life</p></li><li><p>Added effect for Earthstrength and activity to Thundering
+        Charged</p></li><li><p>Updated AE for Wildblood to include immunity to
+        surprise</p></li><li><p>Updated AEs for Sentinel's Soul to include advantage on various
+        saves</p></li><li><p>Updated AE for Ageless Guardian to include dehydration &amp; starvation
+        immunity</p></li></ul></li></ul>
     video:
       controls: true
       volume: 0.5
@@ -324,7 +333,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1795796317754
-      modifiedTime: 1795796365648
+      modifiedTime: 1795796939536
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null

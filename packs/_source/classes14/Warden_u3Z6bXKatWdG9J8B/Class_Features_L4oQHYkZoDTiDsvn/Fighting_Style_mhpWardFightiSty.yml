@@ -7,12 +7,12 @@ system:
     value: >-
       <p>At 2nd level, you adopt a style of fighting as your specialty. Choose one of the following
       options. You can’t take a Fighting Style option more than once, even if you later get to
-      choose again.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpCrippling0000
+      choose again.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardCrippling
       caption=false cite=false
       nameStyle=h5]</p><p>@Embed[Compendium.dnd5e.classfeatures.Item.3Nc6u9pyStByuJsm caption=false
       cite=false nameStyle=h5]</p><p>@Embed[Compendium.dnd5e.classfeatures.Item.06NVMYf58Z76O85O
       caption=false cite=false
-      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpTitanFighting
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardTitanFigh
       caption=false cite=false nameStyle=h5]</p>
     chat: ''
   source:
@@ -48,12 +48,12 @@ system:
             replacement: false
         pool:
           - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCrippling0000
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWardCrippling
           - sort: 0
             uuid: Compendium.dnd5e.classfeatures.Item.3Nc6u9pyStByuJsm
           - sort: 0
             uuid: Compendium.dnd5e.classfeatures.Item.06NVMYf58Z76O85O
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpTitanFighting
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWardTitanFigh
             sort: 0
         restriction:
           list: []

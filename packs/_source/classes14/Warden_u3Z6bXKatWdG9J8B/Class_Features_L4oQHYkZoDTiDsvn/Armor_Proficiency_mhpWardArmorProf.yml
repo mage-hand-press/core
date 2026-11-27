@@ -39,7 +39,7 @@ system:
         mode: default
       flags: {}
       level: 1
-      hint: <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie inline]</p>
+      hint: <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardArmorProf inline]</p>
       value: {}
   enchant: {}
   prerequisites:

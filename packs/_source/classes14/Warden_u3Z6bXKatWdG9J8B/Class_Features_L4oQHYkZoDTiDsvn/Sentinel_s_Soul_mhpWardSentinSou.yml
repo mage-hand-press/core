@@ -7,11 +7,11 @@ system:
     value: >-
       <p>Wardens are unshakable guardians that can’t be bowed. At 18th level, choose one of the
       following
-      features:</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpAgelessGuardi
+      features:</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardAgelesGua
       caption=false cite=false
-      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpEyesMountain0
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardEyesMount
       caption=false cite=false
-      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpImpenetrableM
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardImpeneMin
       caption=false cite=false nameStyle=h5]</p>
     chat: ''
   source:
@@ -47,10 +47,10 @@ system:
             replacement: false
         pool:
           - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpAgelessGuardi
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWardAgelesGua
           - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpEyesMountain0
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpImpenetrableM
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWardEyesMount
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWardImpeneMin
             sort: 0
         restriction:
           list: []

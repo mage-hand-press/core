@@ -6,11 +6,11 @@ system:
   description:
     value: >-
       <p>Wardens are towers that cannot easily be felled. At 1st level, choose one of the following
-      features.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie
+      features.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardArmorProf
       caption=false cite=false
-      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpPrimalToughne
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardPrimalTou
       caption=false cite=false
-      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpStalwartSpiri
+      nameStyle=h5]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWardStalwaSpi
       caption=false cite=false nameStyle=h5]</p>
     chat: ''
   source:
@@ -46,10 +46,10 @@ system:
             replacement: false
         pool:
           - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpArmorProficie
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWardArmorProf
           - sort: 0
-            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPrimalToughne
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpStalwartSpiri
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWardPrimalTou
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWardStalwaSpi
             sort: 0
         restriction:
           list: []
