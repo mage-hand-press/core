@@ -54,7 +54,7 @@ system:
             uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardFightiSty
           - optional: false
             sort: 200000
-            uuid: Compendium.mage-hand-press-core.classes24.Item.WZixcnJK3Z9i8Wyf
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWeaponMas
         optional: false
         spell:
           ability: []
@@ -77,10 +77,10 @@ system:
         items:
           - optional: false
             sort: -100000
-            uuid: Compendium.mage-hand-press-core.classes24.Item.9kZeMLOxFWrK23Gf
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardGuardiTac
           - optional: false
             sort: 0
-            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenRes
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardUnyielRes
         optional: false
         spell:
           ability: []
@@ -232,7 +232,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.lMuR7cyfrzQMEarG
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardMettle000
             optional: false
             sort: 0
         optional: false
@@ -255,7 +255,7 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardUndying00
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardSurvive00
             optional: false
             sort: 0
         optional: false
@@ -435,7 +435,7 @@ system:
       _id: pVhulBw4fYKwAj93
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.3YOPHNH8XVGEOWGt
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardSentinStr
             optional: false
             sort: 0
         optional: false
@@ -469,7 +469,7 @@ system:
       _id: GHTApfcDH3vB1bta
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.2KFasOGZHwttqpgC
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardExtendTac
             optional: false
             sort: 0
         optional: false
@@ -486,7 +486,7 @@ system:
       _id: ru5h0XUlhUL96Wb5
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.UxLnrPOpteL5kS7K
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardImprovRes
             optional: false
             sort: 0
         optional: false
@@ -503,7 +503,7 @@ system:
       _id: 80bNTCi5qJMmUAzT
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.GxgVdPzfTNYFwD2I
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardLegendRes
             optional: false
             sort: 0
         optional: false
@@ -627,7 +627,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1795649407961
-  modifiedTime: 1795800688591
+  modifiedTime: 1795802231685
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

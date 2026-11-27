@@ -1,7 +1,7 @@
 folder: L4oQHYkZoDTiDsvn
 name: Tower Shield
 type: feat
-_id: lXmBauF2jLjCTQAk
+_id: mhpWardTowerShie
 img: icons/equipment/shield/heater-wooden-sword-green.webp
 system:
   activities: {}
@@ -40,7 +40,7 @@ effects:
     system:
       magical: false
       origin:
-        item: Compendium.mage-hand-press-core.classes24.Item.lXmBauF2jLjCTQAk
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpWardTowerShie
         actor: null
         behavior: null
         effect: null
@@ -92,7 +92,7 @@ effects:
       units: seconds
       expiry: null
       expired: false
-    description: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.lXmBauF2jLjCTQAk inline]</p>
+    description: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardTowerShie inline]</p>
     origin: null
     tint: '#ffffff'
     transfer: true
@@ -111,7 +111,7 @@ effects:
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    _key: '!items.effects!lXmBauF2jLjCTQAk.C7YXtAQlZ80bUDIf'
+    _key: '!items.effects!mhpWardTowerShie.C7YXtAQlZ80bUDIf'
 sort: 0
 ownership:
   default: 0
@@ -125,4 +125,4 @@ _stats:
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_key: '!items!lXmBauF2jLjCTQAk'
+_key: '!items!mhpWardTowerShie'

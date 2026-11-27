@@ -1,8 +1,8 @@
 folder: L4oQHYkZoDTiDsvn
-name: Mettle
+name: Extended Tactics
 type: feat
-_id: lMuR7cyfrzQMEarG
-img: icons/magic/defensive/armor-shield-barrier-steel.webp
+_id: mhpWardExtendTac
+img: icons/skills/melee/spear-tips-double-purple.webp
 system:
   activities: {}
   uses:
@@ -12,13 +12,11 @@ system:
   advancement: {}
   description:
     value: >-
-      <p>Your determination allows you to shrug off effects that would otherwise harm you. When
-      you’re subjected to an effect that allows you to make a Constitution saving throw to take only
-      half damage, you instead take no damage if you succeed on the saving throw and only half
-      damage if you fail. You can’t use this feature if you have the &amp;Reference[Incapacitated
-      apply=false] condition.</p>
+      <p>The range of your Guardian Tactics increases to 10 feet: your Block affects an ally within
+      10 feet of yourself, your Challenge affects an enemy within 10 feet of yourself, and your
+      Grasp is a 10-foot Emanation.</p>
     chat: ''
-  identifier: mettle
+  identifier: extended-tactics
   source:
     revision: 1
     rules: '2024'
@@ -31,7 +29,7 @@ system:
   prerequisites:
     items: []
     repeatable: false
-    level: 7
+    level: 14
   properties: []
   requirements: Warden
   type:
@@ -46,9 +44,9 @@ _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.1
-  createdTime: 1795798989115
-  modifiedTime: 1795800453301
+  createdTime: 1795802231562
+  modifiedTime: 1795802231562
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_key: '!items!lMuR7cyfrzQMEarG'
+_key: '!items!mhpWardExtendTac'

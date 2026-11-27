@@ -1,7 +1,7 @@
 folder: L4oQHYkZoDTiDsvn
 name: Weapon Mastery
 type: feat
-_id: WZixcnJK3Z9i8Wyf
+_id: mhpWardWeaponMas
 img: icons/skills/ranged/arrow-flying-spiral-blue.webp
 system:
   activities: {}
@@ -110,9 +110,9 @@ _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.1
-  createdTime: 1795798678298
-  modifiedTime: 1795800778833
+  createdTime: 1795802231171
+  modifiedTime: 1795802231171
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_key: '!items!WZixcnJK3Z9i8Wyf'
+_key: '!items!mhpWardWeaponMas'

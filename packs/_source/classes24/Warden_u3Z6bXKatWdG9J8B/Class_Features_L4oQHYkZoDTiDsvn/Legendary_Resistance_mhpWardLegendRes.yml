@@ -1,7 +1,7 @@
 folder: L4oQHYkZoDTiDsvn
 name: Legendary Resistance
 type: feat
-_id: GxgVdPzfTNYFwD2I
+_id: mhpWardLegendRes
 img: icons/skills/melee/shield-block-fire-orange.webp
 system:
   activities:
@@ -106,9 +106,9 @@ _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.1
-  createdTime: 1795799297664
-  modifiedTime: 1795801596526
+  createdTime: 1795802231666
+  modifiedTime: 1795802231666
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_key: '!items!GxgVdPzfTNYFwD2I'
+_key: '!items!mhpWardLegendRes'

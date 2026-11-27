@@ -11,7 +11,7 @@ system:
       caption=false cite=false
       nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardPrimalTou
       caption=false cite=false
-      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.lXmBauF2jLjCTQAk
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardTowerShie
       caption=false cite=false nameStyle=inline]</p>
     chat: ''
   source:
@@ -107,7 +107,7 @@ system:
             uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardStalwaSpi
           - sort: 0
             uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardPrimalTou
-          - uuid: Compendium.mage-hand-press-core.classes24.Item.lXmBauF2jLjCTQAk
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWardTowerShie
             sort: 0
         restriction:
           list: []

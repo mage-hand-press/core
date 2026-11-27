@@ -113,13 +113,13 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.1.1
   coreVersion: '14.370'
-  createdTime: 1795649408372
-  modifiedTime: 1795800333337
+  createdTime: 1795802231402
+  modifiedTime: 1795802231402
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpWardUndying00
+_id: mhpWardSurvive00
 sort: 187500
 ownership:
   default: 0
-_key: '!items!mhpWardUndying00'
+_key: '!items!mhpWardSurvive00'

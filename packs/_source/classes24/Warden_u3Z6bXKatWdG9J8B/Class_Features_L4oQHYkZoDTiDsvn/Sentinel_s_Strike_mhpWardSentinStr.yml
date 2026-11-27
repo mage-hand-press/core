@@ -1,7 +1,7 @@
 folder: L4oQHYkZoDTiDsvn
 name: Sentinel’s Strike
 type: feat
-_id: 3YOPHNH8XVGEOWGt
+_id: mhpWardSentinStr
 img: icons/skills/melee/spear-tips-quintuple-orange.webp
 system:
   activities:
@@ -371,12 +371,9 @@ system:
   description:
     value: >-
       <p>You gain one of the following benefits of your choice. Whenever you finish a Long Rest, you
-      can replace the chosen benefit with another
-      one.</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.3YOPHNH8XVGEOWGt.Activity.Qae4WtkneAextyHE
-      caption=false cite=false
-      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.3YOPHNH8XVGEOWGt.Activity.K3RejGJ44eDZyRVe
-      caption=false cite=false
-      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.3YOPHNH8XVGEOWGt.Activity.Pnk2M8eABy9k6eHo
+      can replace the chosen benefit with another one.</p><p>@Embed[.Activity.Qae4WtkneAextyHE
+      caption=false cite=false nameStyle=inline]</p><p>@Embed[.Activity.K3RejGJ44eDZyRVe
+      caption=false cite=false nameStyle=inline]</p><p>@Embed[.Activity.Pnk2M8eABy9k6eHo
       caption=false cite=false nameStyle=inline]</p>
     chat: ''
   identifier: sentinels-strike
@@ -436,13 +433,13 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795801933643
-      modifiedTime: 1795801947999
+      createdTime: 1795802231484
+      modifiedTime: 1795802231484
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    _key: '!items.effects!3YOPHNH8XVGEOWGt.ifRCNvWnuFQRoB9N'
+    _key: '!items.effects!mhpWardSentinStr.ifRCNvWnuFQRoB9N'
   - type: enchantment
     name: Shield Bash
     img: icons/skills/melee/spear-tips-quintuple-orange.webp
@@ -480,13 +477,13 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795801934860
-      modifiedTime: 1795801946737
+      createdTime: 1795802231484
+      modifiedTime: 1795802231484
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    _key: '!items.effects!3YOPHNH8XVGEOWGt.6cXyqCsSeXTlYF5G'
+    _key: '!items.effects!mhpWardSentinStr.6cXyqCsSeXTlYF5G'
   - type: enchantment
     name: Sweep
     img: icons/skills/melee/spear-tips-quintuple-orange.webp
@@ -524,13 +521,13 @@ effects:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795801935103
-      modifiedTime: 1795801955663
+      createdTime: 1795802231484
+      modifiedTime: 1795802231484
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    _key: '!items.effects!3YOPHNH8XVGEOWGt.NjKfYTzyQARTdRCH'
+    _key: '!items.effects!mhpWardSentinStr.NjKfYTzyQARTdRCH'
 sort: 0
 ownership:
   default: 0
@@ -546,9 +543,9 @@ _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.1
-  createdTime: 1795799042518
-  modifiedTime: 1795802026465
+  createdTime: 1795802231484
+  modifiedTime: 1795802231484
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_key: '!items!3YOPHNH8XVGEOWGt'
+_key: '!items!mhpWardSentinStr'

@@ -1,7 +1,7 @@
 folder: L4oQHYkZoDTiDsvn
 name: Improved Resolve
 type: feat
-_id: UxLnrPOpteL5kS7K
+_id: mhpWardImprovRes
 img: icons/magic/defensive/shield-barrier-flaming-diamond-teal.webp
 system:
   activities: {}
@@ -46,17 +46,17 @@ effects:
     transfer: true
     flags: {}
     name: Improved Resolve
-    description: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.UxLnrPOpteL5kS7K inline]</p>
+    description: <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWardImprovRes inline]</p>
     statuses: []
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
       systemVersion: 6.1.1
-      createdTime: 1795799641922
-      modifiedTime: 1795799737493
+      createdTime: 1795802231615
+      modifiedTime: 1795802231615
       lastModifiedBy: magehandpress000
       compendiumSource: >-
-        Compendium.mage-hand-press-core.classes24.Item.mhpWardWardenRes.ActiveEffect.P3WPT9rACQ5aHo2m
+        Compendium.mage-hand-press-core.classes24.Item.mhpWardUnyielRes.ActiveEffect.P3WPT9rACQ5aHo2m
       duplicateSource: null
       exportSource: null
     img: icons/magic/defensive/shield-barrier-flaming-diamond-teal.webp
@@ -113,8 +113,10 @@ effects:
           _id: J3MnDC00maBUTbmr
       origin:
         behavior: null
-        item: Compendium.mage-hand-press-core.classes24.Item.UxLnrPOpteL5kS7K
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpWardImprovRes
         message: null
+        actor: null
+        effect: null
       conditions: |-
         {
           "k": "statuses.bloodied",
@@ -128,7 +130,7 @@ effects:
     showIcon: 1
     folder: null
     _id: X6BQs6KTPurZ4YfI
-    _key: '!items.effects!UxLnrPOpteL5kS7K.X6BQs6KTPurZ4YfI'
+    _key: '!items.effects!mhpWardImprovRes.X6BQs6KTPurZ4YfI'
 sort: 0
 ownership:
   default: 0
@@ -137,9 +139,9 @@ _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.1
-  createdTime: 1795799216264
-  modifiedTime: 1795799691310
+  createdTime: 1795802231615
+  modifiedTime: 1795802231615
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_key: '!items!UxLnrPOpteL5kS7K'
+_key: '!items!mhpWardImprovRes'
