@@ -1,0 +1,102 @@
+folder: mz4aWB56C07JXVRx
+name: Forceful Personality
+type: feat
+img: icons/magic/control/mouth-smile-deception-purple.webp
+system:
+  description:
+    value: <p>Your Charisma score increases by 2, and your maximum for this score increases to 22.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: grandHex
+  requirements: Witch
+  properties:
+    - mgc
+  identifier: forceful-personality
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: false
+    _id: MFuDbdwOdEmtWJ4F
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Forceful Personality
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1796074159925
+      modifiedTime: 1796074159925
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/magic/control/mouth-smile-deception-purple.webp
+    type: base
+    system:
+      changes:
+        - key: system.abilities.cha.value
+          value: 2
+          priority: null
+          type: add
+          phase: initial
+          _id: B66QWNs4XEVKt50v
+          conditions: '{}'
+          replacement: ''
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpHexForcefuPer.MFuDbdwOdEmtWJ4F'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1796074159925
+  modifiedTime: 1796074159925
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexForcefuPer
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexForcefuPer'

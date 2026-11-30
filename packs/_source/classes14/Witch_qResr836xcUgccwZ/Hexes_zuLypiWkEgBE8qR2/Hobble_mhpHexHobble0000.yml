@@ -1,0 +1,110 @@
+folder: zuLypiWkEgBE8qR2
+name: Hobble
+type: feat
+img: icons/skills/melee/blade-tips-triple-bent-white.webp
+system:
+  description:
+    value: >-
+      <p>As an action, choose one creature you can see within 60 feet of you to make a Strength
+      saving throw. On a failed save, the target’s speed is reduced to 10 feet until the end of your
+      next turn. If the creature is flying, it falls, unless it has the ability to hover or it is
+      being held aloft by magic.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  properties:
+    - mgc
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: save
+      activation:
+        type: action
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        expiry: null
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        prompt: true
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      damage:
+        onSave: none
+        parts: []
+      save:
+        ability:
+          - str
+        dc:
+          calculation: spellcasting
+          formula: ''
+        visible: true
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+  identifier: hobble
+  requirements: Witch
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+  type:
+    value: class
+    subtype: hex
+  advancement: {}
+  crewed: false
+  enchant: {}
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1796074167856
+  modifiedTime: 1796074167856
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexHobble0000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexHobble0000'

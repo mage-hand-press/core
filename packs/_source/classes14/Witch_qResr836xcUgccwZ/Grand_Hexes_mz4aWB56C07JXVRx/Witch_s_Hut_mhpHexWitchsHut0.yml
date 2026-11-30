@@ -1,0 +1,136 @@
+folder: mz4aWB56C07JXVRx
+name: Witch's Hut
+type: feat
+img: modules/mage-hand-press-valdas-spire-of-secrets/assets/portraits/witch-hut.webp
+system:
+  description:
+    value: >-
+      <p>You can perform a 24-hour ritual to enchant a structure that can fit within a 15-foot cube,
+      animating it as a Huge object, as per the
+      <em>@UUID[Compendium.dnd5e.spells.ATo0Eb63TDtnu6iA]{animate objects}</em> spell. The structure
+      rises up on a pair of magical legs and follows your commands.</p><p>The entrance to the
+      structure is linked to an extradimensional dwelling, as per the
+      <em>@UUID[Compendium.dnd5e.spells.pn4SnsFDvYDiE6rC]{magnificent mansion}</em> spell. You can
+      command the structure from inside this dwelling. If the structure is destroyed, the
+      extradimensional dwelling is unharmed, but any creatures inside it are expelled into the
+      unoccupied spaces nearest to the entrance.</p><p>As an action, you can teleport the structure
+      to an unoccupied space you can see within 60 feet of you. Once you teleport the structure, you
+      can’t do so again until you finish a long rest.</p><p>You can repeat the 24-hour ritual to end
+      the enchantment on your previous structure and enchant a new one.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  cover: null
+  crewed: false
+  uses:
+    max: '1'
+    recovery:
+      - period: lr
+        type: recoverAll
+    spent: 0
+  type:
+    value: class
+    subtype: grandHex
+  requirements: Witch
+  properties:
+    - mgc
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling:
+              mode: ''
+              formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+        expiry: null
+      effects: []
+      range:
+        value: '60'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: cube
+          size: '15'
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: ''
+          type: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+  advancement: {}
+  identifier: witchs-hut
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1796074160041
+  modifiedTime: 1796074160042
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexWitchsHut0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexWitchsHut0'

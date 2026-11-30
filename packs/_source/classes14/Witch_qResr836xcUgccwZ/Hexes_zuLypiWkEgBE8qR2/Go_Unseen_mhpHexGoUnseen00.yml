@@ -1,0 +1,105 @@
+folder: zuLypiWkEgBE8qR2
+name: Go Unseen
+type: feat
+img: icons/magic/air/wind-swirl-pink-purple.webp
+system:
+  description:
+    value: >-
+      <p>As an action, you and your familiar become invisible (as per the
+      <em>@UUID[Compendium.dnd5e.spells.1N8dDMMgZ1h1YJ3B]{invisibility}</em> spell). The effect ends
+      at the end of your next turn, or if you or your familiar attack or cast a spell.</p><p>Once
+      you cast this hex, you can’t cast it again for 1 minute.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  properties:
+    - mgc
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: action
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        expiry: null
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        prompt: true
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+  identifier: go-unseen
+  requirements: Witch
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+  type:
+    value: class
+    subtype: hex
+  advancement: {}
+  crewed: false
+  enchant: {}
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1796074167840
+  modifiedTime: 1796074167840
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexGoUnseen00
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexGoUnseen00'

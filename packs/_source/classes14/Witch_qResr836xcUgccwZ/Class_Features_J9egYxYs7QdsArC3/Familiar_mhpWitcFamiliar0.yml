@@ -1,0 +1,86 @@
+folder: J9egYxYs7QdsArC3
+name: Familiar
+type: feat
+img: icons/creatures/mammals/cat-hunched-glowing-red.webp
+system:
+  description:
+    value: >-
+      <p>At 2nd level, you learn the
+      <em>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFindFamiliaro]{find familiar}</em>
+      spell and can cast it as a ritual without expending material components. This spell doesn’t
+      count against your number of spells known. The spell is improved in the following
+      ways:</p><ul><li><p>Your familiar takes its turn immediately before or after your turn each
+      round (your choice).</p></li><li><p>Once on each of your turns as an action or a bonus action,
+      you can mentally command your familiar to use its reaction to make one
+      attack.</p></li><li><p>You can use the <em>find familiar</em> spell to deliver spells that
+      have ranges other than touch through your familiar.</p></li><li><p>When you cast the spell,
+      you can choose one of the normal forms for your familiar or one of the following special
+      forms: <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.lZ7QFs3yAMoYIOzx]{death
+      snail}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.XcA2sI4sYPxeegtR]{flying
+      book}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.RByKniWZtow4WFPl]{homunculus}</strong>,
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.i75c3LyDI1Blx3Op]{mock}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.0dWauzK3hYtbIvkj]{moon
+      jelly}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.hbdjS7EffkjVwQ0M]{pet
+      rock}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.Ste0iCzcnnnWOgG1]{pseudodragon}</strong>,
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.eYgFQPk8t3ccppYs]{rag
+      doll}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.Bkw1DUIHaD7UXT4B]{sprite}</strong>,
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.ApNuKggeSV6pCwKu]{tin
+      soldier}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.JQLdChOxpuDNiUIF]{winter wolf
+      pup}</strong>,* and
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.qFiqrkjjGfc6LbZn]{yarn
+      golem}</strong>.* The statistics for creatures marked with an asterisk can also be found in
+      Appendix B.</p></li></ul><aside class="notable"><h3 data-no-toc>Witch Familiar</h3><p>As a
+      witch, familiars you summon are imbued with your insidious magic, granting them the following
+      benefits:</p><ul><li><p>Your familiar can use your spell attack modifier for its attack
+      rolls.</p></li><li><p>Your familiar adds your proficiency bonus to its Armor Class, saving
+      throws, and damage rolls.</p></li><li><p>You add twice your witch level to your familiar’s hit
+      point maximum.</p></li></ul></aside>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: familiar
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1796074134549
+  modifiedTime: 1796074134549
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcFamiliar0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcFamiliar0'

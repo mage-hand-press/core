@@ -1,0 +1,111 @@
+folder: zuLypiWkEgBE8qR2
+name: Scurry
+type: feat
+img: icons/commodities/treasure/broach-gold-eye-green.webp
+system:
+  description:
+    value: >-
+      <p>As an action, a nonmagical object you choose within 30 feet of you sprouts legs and runs
+      away. You can’t target an object that weighs more than 10 pounds, nor can you target one that
+      is being worn as clothing or armor; however, you can target certain objects that are being
+      carried, as long as they aren’t affixed entirely around a creature’s body or being held in a
+      hand. For example, you can’t target a creature’s helmet or a sword it is wielding, but you can
+      target a drawstring pouch it is wearing or a dagger that is sheathed at its side.</p><p>The
+      object animates, wriggles free of its owner (if it has one), sprouts two legs, and moves 20
+      feet in a direction you choose. At the start of each of your turns, you can choose which
+      direction the object moves. The object has an AC of 10, if its AC wasn’t already higher, and
+      remains animated until the end of your next turn, or until it is picked up.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  properties:
+    - mgc
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: action
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        expiry: null
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        prompt: true
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+  identifier: scurry
+  requirements: Witch
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+  type:
+    value: class
+    subtype: hex
+  advancement: {}
+  crewed: false
+  enchant: {}
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1796074167988
+  modifiedTime: 1796074167988
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexScurry0000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexScurry0000'

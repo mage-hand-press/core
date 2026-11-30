@@ -1,0 +1,106 @@
+folder: zuLypiWkEgBE8qR2
+name: Duplicity
+type: feat
+img: icons/magic/defensive/illusion-evasion-echo-purple.webp
+system:
+  description:
+    value: >-
+      <p>As an action, you can create an illusory duplicate of yourself composed of shadowstuff to
+      confuse your enemies. When a creature attacks you, roll any die. On an odd number, the attack
+      strikes the duplicate and misses, regardless of its roll, and the hex ends. On an even number,
+      the attack targets you as normal. This effect lasts until the end of your next
+      turn.</p><p></p><p>[[/r 1d20]] [[/r 1d12]] [[/r 1d10]] [[/r 1d8]] [[/r 1d6]] [[/r 1d4]]</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  properties:
+    - mgc
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: action
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+        expiry: null
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        prompt: true
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+  identifier: duplicity
+  type:
+    value: class
+    subtype: hex
+  prerequisites:
+    level: null
+    items: []
+    repeatable: false
+  requirements: Witch
+  advancement: {}
+  crewed: false
+  enchant: {}
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1796074167791
+  modifiedTime: 1796074167792
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexDuplicity0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexDuplicity0'
