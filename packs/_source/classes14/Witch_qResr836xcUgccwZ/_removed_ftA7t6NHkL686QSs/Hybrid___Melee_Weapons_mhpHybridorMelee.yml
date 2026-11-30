@@ -1,4 +1,4 @@
-folder: mz4aWB56C07JXVRx
+folder: ftA7t6NHkL686QSs
 name: Hybrid | Melee Weapons
 type: weapon
 img: icons/magic/nature/wolf-paw-glow-small-purple-teal.webp
@@ -35,6 +35,7 @@ system:
     value: null
     long: null
     units: ft
+    reach: null
   uses:
     max: ''
     recovery: []
@@ -156,19 +157,20 @@ system:
   crew:
     value: []
   ammunition: {}
+  mastery: ''
 effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
-  coreVersion: '14.360'
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
   createdTime: 1777321149073
-  modifiedTime: 1777321149074
+  modifiedTime: 1796072978497
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
 _id: mhpHybridorMelee
-sort: 0
+sort: 150000
 ownership:
   default: 0
 _key: '!items!mhpHybridorMelee'

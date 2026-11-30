@@ -5,8 +5,7 @@ img: icons/skills/toxins/cauldron-pot-bubbles-green.webp
 system:
   description:
     value: >-
-      <p>You can
-      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCauldronorBre]{brew
+      <p>You can @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCauldronorBre]{brew
       potions} in a bubbling cauldron using raw components scavenged from nature. To this end, you
       have a pool of alchemy points equal to half your witch level, rounded down. You regain all
       expended alchemy points when you finish a long rest.</p><p>You can spend 10 minutes and expend
@@ -33,9 +32,8 @@ system:
       Diminution}</td><td>3</td></tr><tr><td>@UUID[Compendium.dnd5e.items.bqZ6NTLDCUB98YjV]{Potion
       of Gaseous Form}</td><td>3</td></tr></tbody></table><p></p><h3></h3><p><em><strong>*Foundry
       Note:</strong> you can keep track of available alchemy points using this feature. You can use
-      the
-      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCauldronorBre]{Brewing
-      Potions} feature to brew potions and expend alchemy points.</em></p>
+      the @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCauldronorBre]{Brewing Potions}
+      feature to brew potions and expend alchemy points.</em></p>
     chat: ''
   source:
     custom: ''
@@ -54,7 +52,7 @@ system:
     spent: 0
   type:
     value: class
-    subtype: ''
+    subtype: grandHex
   requirements: Witch
   properties: []
   activities:
@@ -134,15 +132,15 @@ system:
   prerequisites:
     items: []
     repeatable: false
-    level: 11
+    level: null
 effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.0.0
-  coreVersion: '14.367'
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
   createdTime: 1788545787018
-  modifiedTime: 1788545787018
+  modifiedTime: 1796072994519
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

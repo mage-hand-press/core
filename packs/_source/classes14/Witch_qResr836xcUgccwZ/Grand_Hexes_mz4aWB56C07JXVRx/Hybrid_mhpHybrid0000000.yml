@@ -11,16 +11,15 @@ system:
       points.</li><li>Your AC equals 10 + your Dexterity modifier + your Charisma modifier, as long
       as you aren’t wielding a shield. You can use this calculation to determine your AC if the
       armor you wear would leave you with a lower AC.</li><li>You gain two
-      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpHybridorMelee]{natural
-      melee weapons}, corresponding to your familiar’s attacks. You are proficient with these
-      weapons, and use Charisma for their attack and damage rolls. On a hit, these natural weapons
-      deal 1d10 bludgeoning, piercing, or slashing damage (your choice).</li><li>You can attack
-      twice, instead of once, when you take the Attack action on your turn. You ignore this benefit
-      if you already have a feature, like Extra Attack, that gives you extra attacks.</li><li>You
-      can use any action or movement your familiar possesses.</li></ul><p>This transformation lasts
-      for 1 minute or until you dismiss it on your turn (no action required). When it ends, your
-      familiar is dismissed, and you can’t summon it again until you finish a short or long
-      rest.</p>
+      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpHybridorMelee]{natural melee weapons},
+      corresponding to your familiar’s attacks. You are proficient with these weapons, and use
+      Charisma for their attack and damage rolls. On a hit, these natural weapons deal 1d10
+      bludgeoning, piercing, or slashing damage (your choice).</li><li>You can attack twice, instead
+      of once, when you take the Attack action on your turn. You ignore this benefit if you already
+      have a feature, like Extra Attack, that gives you extra attacks.</li><li>You can use any
+      action or movement your familiar possesses.</li></ul><p>This transformation lasts for 1 minute
+      or until you dismiss it on your turn (no action required). When it ends, your familiar is
+      dismissed, and you can’t summon it again until you finish a short or long rest.</p>
     chat: ''
   source:
     custom: ''
@@ -39,7 +38,7 @@ system:
     spent: 0
   type:
     value: class
-    subtype: ''
+    subtype: grandHex
   requirements: Witch
   properties: []
   activities:
@@ -120,7 +119,7 @@ system:
   prerequisites:
     items: []
     repeatable: false
-    level: 11
+    level: null
 effects:
   - origin: null
     duration:
@@ -174,10 +173,10 @@ effects:
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.0.0
-  coreVersion: '14.367'
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
   createdTime: 1788545791358
-  modifiedTime: 1788545791358
+  modifiedTime: 1796073035621
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

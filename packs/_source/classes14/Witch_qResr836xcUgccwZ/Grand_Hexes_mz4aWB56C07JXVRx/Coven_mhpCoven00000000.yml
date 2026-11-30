@@ -47,7 +47,7 @@ system:
     spent: 0
   type:
     value: class
-    subtype: ''
+    subtype: grandHex
   requirements: Witch
   properties: []
   activities:
@@ -118,15 +118,15 @@ system:
   prerequisites:
     items: []
     repeatable: false
-    level: 11
+    level: null
 effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
-  coreVersion: '14.360'
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
   createdTime: 1777321175237
-  modifiedTime: 1777330828579
+  modifiedTime: 1796073049894
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

@@ -10,9 +10,9 @@ system:
       it gains a bonus to its damage rolls equal to your Charisma modifier.</p><p>You can cast other
       hexes while this hex is in effect. Once you cast this hex, you can’t cast it again until your
       familiar is dismissed, or until its duration expires.</p><p>You must have the
-      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFamiliar00000]{Familiar}
-      feature to choose this hex.</p><p></p><p><em><strong>*Foundry Note:</strong> The user will
-      have to update the hit points and the damage bonus of the familiar manually.</em></p>
+      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFamiliar00000]{Familiar} feature to
+      choose this hex.</p><p></p><p><em><strong>*Foundry Note:</strong> The user will have to update
+      the hit points and the damage bonus of the familiar manually.</em></p>
     chat: ''
   source:
     custom: ''

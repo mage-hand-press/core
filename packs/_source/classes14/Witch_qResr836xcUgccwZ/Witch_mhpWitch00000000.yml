@@ -264,12 +264,12 @@ system:
       type: ItemGrant
       configuration:
         items:
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCackle0000000
-            optional: false
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpFamiliar00000
-            optional: false
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpFindFamiliaro
-            optional: false
+          - optional: false
+            sort: 0
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCackle0000000
+          - optional: false
+            sort: 100000
+            uuid: Compendium.mage-hand-press-core.classes14.Item.mhpFamiliar00000
         optional: false
         spell:
           ability: []
@@ -278,11 +278,13 @@ system:
             per: ''
             requireSlot: false
           prepared: 0
+          method: ''
       value: {}
       level: 2
       title: ''
       flags: {}
       hint: ''
+      classRestriction: ''
     hOxARoPzdf6CG6JN:
       _id: hOxARoPzdf6CG6JN
       type: ItemGrant
@@ -300,27 +302,6 @@ system:
           prepared: 0
       value: {}
       level: 3
-      title: ''
-      flags: {}
-      hint: ''
-    GQtXssFtVq2ruJTl:
-      _id: GQtXssFtVq2ruJTl
-      type: ItemGrant
-      configuration:
-        items:
-          - uuid: >-
-              Compendium.mage-hand-press-valdas-spire-of-secrets.valdas-classes.Item.DOC5ZSPq42KfvePB
-            optional: false
-        optional: false
-        spell:
-          ability: []
-          uses:
-            max: ''
-            per: ''
-            requireSlot: false
-          prepared: 0
-      value: {}
-      level: 4
       title: ''
       flags: {}
       hint: ''
@@ -424,48 +405,6 @@ system:
       title: ''
       flags: {}
       hint: ''
-    qZtt2ExfDE4MnYkb:
-      _id: qZtt2ExfDE4MnYkb
-      type: ItemChoice
-      configuration:
-        choices:
-          '1':
-            count: 1
-            replacement: false
-        allowDrops: true
-        type: null
-        pool:
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpBurned0000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpDrowned000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpFeral00000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHideous000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHollow0000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpInfested00000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpLoveless00000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPossessed0000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpStarving00000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpVisions000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWhispers00000
-        spell:
-          ability: []
-          uses:
-            max: ''
-            per: ''
-            requireSlot: false
-          prepared: 0
-        restriction:
-          type: ''
-          subtype: ''
-          level: ''
-          list: []
-      value:
-        added: {}
-        replaced: {}
-      title: Witch's Curse
-      hint: >-
-        You are wracked by a terrible curse, which infects your body and soul. At 1st level, choose
-        the form that this curse takes from the options below.
-      flags: {}
     VJFIro2PoL4YqT9p:
       type: Trait
       level: 1
@@ -565,108 +504,6 @@ system:
       flags: {}
       hint: ''
       name: ''
-    PCm2ASct2s0DvAoS:
-      _id: PCm2ASct2s0DvAoS
-      type: ItemChoice
-      configuration:
-        choices:
-          '1':
-            count: 2
-            replacement: false
-          '2':
-            count: 1
-            replacement: false
-          '5':
-            count: 1
-            replacement: false
-          '9':
-            count: 1
-            replacement: false
-          '13':
-            count: 1
-            replacement: false
-          '17':
-            count: 1
-            replacement: false
-        allowDrops: false
-        type: null
-        pool:
-          - uuid: Item.HSenm7pDEf54Un1C
-          - uuid: Item.t1IcGjfntuSRa96O
-          - uuid: Item.HoabV7w0aQFmDDeT
-          - uuid: Item.vGUnis1ZHeUhJah1
-          - uuid: Item.O0Zqeut92dk0mlTm
-          - uuid: Item.GaSFnSkzCQcTwfxN
-          - uuid: Item.qo6qRRVQrih2JJPp
-          - uuid: Item.d8dx9ELeh3S4ufTq
-          - uuid: Item.cSD90TkiDXxjGpVt
-          - uuid: Item.j5BKwzUvKXvv7WSB
-          - uuid: Item.K6TRmH9divwRToRj
-          - uuid: Item.rLnZvVh64yH6Koz8
-          - uuid: Item.cKLFjPbJF9qUPJ9T
-          - uuid: Item.wp2TqPLJswCZxP0B
-          - uuid: Item.Gap4uF1z9GkuhyBg
-          - uuid: Item.GcW0tDM9gzcl50sf
-          - uuid: Item.sAcwOjhlblhzxTFc
-          - uuid: Item.p5B57Lm1cDO4VtbI
-          - uuid: Item.DHnRTpNYFviF6ZYQ
-          - uuid: Item.PFLvHwLLrHez86tt
-          - uuid: Item.wKHztxLZpITt4ryG
-          - uuid: Item.Vc1sVO0YnkZEdP1K
-          - uuid: Item.8QMK8Ghv314hjwWV
-          - uuid: Item.pvOauMBzLdroX2mP
-          - uuid: Item.xiqHy7yWqqs140yK
-          - uuid: Item.fRqXuVwDGCVdqQgA
-        spell: null
-        restriction:
-          list: []
-      value:
-        added: {}
-        replaced: {}
-      title: Hexes
-      icon: null
-      flags: {}
-      hint: ''
-    GsGXMlwuF0AjsyyE:
-      _id: GsGXMlwuF0AjsyyE
-      type: ItemChoice
-      configuration:
-        choices:
-          '11':
-            count: 1
-            replacement: false
-          '13':
-            count: 1
-            replacement: false
-          '15':
-            count: 1
-            replacement: false
-          '18':
-            count: 1
-            replacement: false
-        allowDrops: false
-        type: null
-        pool:
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCauldron00000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCoven00000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpDualHex000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpForcefulPerso
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHybrid0000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPoisonApple00
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPossession000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWarHex0000000
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWitchsBroom00
-          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWitchsHut0000
-        spell: null
-        restriction:
-          list: []
-      value:
-        added: {}
-        replaced: {}
-      title: Grand Hex
-      icon: null
-      flags: {}
-      hint: ''
     kmRErMg4M98HH6My:
       type: Trait
       configuration:
@@ -691,7 +528,120 @@ system:
     denomination: d8
     spent: 0
     additional: ''
-  startingEquipment: []
+  startingEquipment:
+    - type: OR
+      requiresProficiency: false
+      _id: nzv6u0JUmJh3jWag
+      group: ''
+      sort: 100000
+    - type: AND
+      requiresProficiency: false
+      _id: rgohM8KcHNVU9e09
+      group: nzv6u0JUmJh3jWag
+      sort: 1200000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.QKTyxoO0YDnAsbYe
+      requiresProficiency: false
+      _id: sEqFxm24dezJGqEo
+      group: rgohM8KcHNVU9e09
+      sort: 1700000
+    - type: AND
+      requiresProficiency: false
+      _id: FRDZCkSYH8bECFwU
+      group: nzv6u0JUmJh3jWag
+      sort: 1300000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.ddWvQRLmnnIS0eLF
+      requiresProficiency: false
+      _id: F0bxfbp0xEex9Riw
+      group: FRDZCkSYH8bECFwU
+      sort: 1500000
+    - type: linked
+      count: 20
+      key: Compendium.dnd5e.items.Item.SItCnYBqhzqBoaWG
+      requiresProficiency: false
+      _id: 6c4HbvXJn3C4bJYq
+      group: FRDZCkSYH8bECFwU
+      sort: 1600000
+    - type: weapon
+      count: null
+      key: sim
+      requiresProficiency: false
+      _id: uP8NrJBYTcISyjua
+      group: nzv6u0JUmJh3jWag
+      sort: 1400000
+    - type: OR
+      requiresProficiency: false
+      _id: azd3lIwR4yUOlkxx
+      group: ''
+      sort: 200000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.eZGmdOhaTWMicXPW
+      requiresProficiency: false
+      _id: WlOWRUbMxMlp5tSt
+      group: azd3lIwR4yUOlkxx
+      sort: 1000000
+    - type: focus
+      count: null
+      key: arcane
+      requiresProficiency: false
+      _id: 4huOU6PT6ehSugcw
+      group: azd3lIwR4yUOlkxx
+      sort: 1100000
+    - type: OR
+      requiresProficiency: false
+      _id: gNKZLKXzh8IGppOQ
+      group: ''
+      sort: 300000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.UOE8RGOpgv2oWIvM
+      requiresProficiency: false
+      _id: 7K4ObLxGrmEoluP7
+      group: gNKZLKXzh8IGppOQ
+      sort: 800000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.XY8b594Dn7plACLL
+      requiresProficiency: false
+      _id: i5wEHKJFMcfjWL65
+      group: gNKZLKXzh8IGppOQ
+      sort: 900000
+    - type: AND
+      requiresProficiency: false
+      _id: pokrXgwlCPluS16b
+      group: ''
+      sort: 400000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.WwdpHLXGX5r8uZu5
+      requiresProficiency: false
+      _id: F1q7erSZ0JBShARY
+      group: pokrXgwlCPluS16b
+      sort: 500000
+    - type: weapon
+      count: null
+      key: sim
+      requiresProficiency: false
+      _id: DWMOZZvFZ6l0X58M
+      group: pokrXgwlCPluS16b
+      sort: 600000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.items.Item.0E565kQUBmndJ1a2
+      requiresProficiency: false
+      _id: sMMo99XU7iff0Rf4
+      group: pokrXgwlCPluS16b
+      sort: 700000
+    - _id: ZUfi2RlZ8Ia6Dt8z
+      group: rgohM8KcHNVU9e09
+      sort: 1800000
+      type: linked
+      key: Compendium.dnd5e.items.Item.wNWK6yJMHG9ANqQV
+      requiresProficiency: false
   primaryAbility:
     value: []
     all: true
@@ -704,7 +654,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1777321171654
-  modifiedTime: 1796071604307
+  modifiedTime: 1796073546144
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

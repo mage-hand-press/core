@@ -7,33 +7,28 @@ system:
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.uKvqCaYoizZ4siMU]{bat},
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.kVClGdhbLomrm1JS]{cat},
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.lhXldTBMu65ltjyi]{crab},
-      @UUID[Compendium.mage-hand-press-core.actors14.Actor.DFwEwaniHVVmgsqX]{frog
-      (toad}),
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.DFwEwaniHVVmgsqX]{frog (toad}),
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.kDQHNXsZnB95edV6]{hawk},
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.XSRvooGF5LSDyaeK]{lizard},
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.57mX2LtXrb46gFMh]{octopus},
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.rdW6oQKK5nNoWEvP]{owl},
-      @UUID[Compendium.mage-hand-press-core.actors14.Actor.k7FO43CbZbWUxhRX]{poisonous
-      snake},
-      @UUID[Compendium.mage-hand-press-core.actors14.Actor.8qvQkeiypjf8WylX]{fish
-      (quipper)},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.k7FO43CbZbWUxhRX]{poisonous snake},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.8qvQkeiypjf8WylX]{fish (quipper)},
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.JToRoDyEWg4LP1I4]{rat},
       @UUID[Compendium.mage-hand-press-core.actors14.Actor.ilYt3gKbqO5mNBjy]{raven},
-      @UUID[Compendium.mage-hand-press-core.actors14.Actor.eJN4OeJZCATCZyrY]{sea
-      horse},
-      @UUID[Compendium.mage-hand-press-core.actors14.Actor.UMt9AY91ooxVCpGB]{spider},
-      or
-      @UUID[Compendium.mage-hand-press-core.actors14.Actor.vo4ZTUTZAfzLgIva]{weasel}.
-      Appearing in an unoccupied space within range, the familiar has the statistics of the chosen
-      form, though it is a celestial, fey, or fiend (your choice) instead of a beast.</p><p>Your
-      familiar acts independently of you, but it always obeys your commands. In combat, it rolls its
-      own initiative and acts on its own turn. A familiar can't attack, but it can take other
-      actions as normal.</p><p>When the familiar drops to 0 hit points, it disappears, leaving
-      behind no physical form. It reappears after you cast this spell again.</p><p>While your
-      familiar is within 100 feet of you, you can communicate with it telepathically. Additionally,
-      as an action, you can see through your familiar's eyes and hear what it hears until the start
-      of your next turn, gaining the benefits of any special senses that the familiar has. During
-      this time, you are deaf and blind with regard to your own senses.</p><p>As an action, you can
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.eJN4OeJZCATCZyrY]{sea horse},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.UMt9AY91ooxVCpGB]{spider}, or
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.vo4ZTUTZAfzLgIva]{weasel}. Appearing in
+      an unoccupied space within range, the familiar has the statistics of the chosen form, though
+      it is a celestial, fey, or fiend (your choice) instead of a beast.</p><p>Your familiar acts
+      independently of you, but it always obeys your commands. In combat, it rolls its own
+      initiative and acts on its own turn. A familiar can't attack, but it can take other actions as
+      normal.</p><p>When the familiar drops to 0 hit points, it disappears, leaving behind no
+      physical form. It reappears after you cast this spell again.</p><p>While your familiar is
+      within 100 feet of you, you can communicate with it telepathically. Additionally, as an
+      action, you can see through your familiar's eyes and hear what it hears until the start of
+      your next turn, gaining the benefits of any special senses that the familiar has. During this
+      time, you are deaf and blind with regard to your own senses.</p><p>As an action, you can
       temporarily dismiss your familiar. It disappears into a pocket dimension where it awaits your
       summons. Alternatively, you can dismiss it forever. As an action while it is temporarily
       dismissed, you can cause it to reappear in any unoccupied space within 30 feet of
@@ -44,15 +39,15 @@ system:
       the spell. Your familiar must be within 100 feet of you, and it must use its reaction to
       deliver the spell when you cast it. If the spell requires an attack roll, you use your action
       modifier for the roll.</p><p></p><h2>Improvement</h2><p>At 2nd level, you learn the
-      <em>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFindFamiliaro]{find
-      familiar}</em> spell and can cast it as a ritual without expending material components. This
-      spell doesn’t count against your number of spells known. The spell is improved in the
-      following ways:</p><ul><li>Your familiar takes its turn immediately before or after your turn
-      each round (your choice).</li><li>Once on each of your turns as an action or a bonus action,
-      you can mentally command your familiar to use its reaction to make one attack.</li><li>You can
-      use the <em>find familiar</em> spell to deliver spells that have ranges other than touch
-      through your familiar.</li><li>When you cast the spell, you can choose one of the normal forms
-      for your familiar or one of the following special forms:
+      <em>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFindFamiliaro]{find familiar}</em>
+      spell and can cast it as a ritual without expending material components. This spell doesn’t
+      count against your number of spells known. The spell is improved in the following
+      ways:</p><ul><li>Your familiar takes its turn immediately before or after your turn each round
+      (your choice).</li><li>Once on each of your turns as an action or a bonus action, you can
+      mentally command your familiar to use its reaction to make one attack.</li><li>You can use the
+      <em>find familiar</em> spell to deliver spells that have ranges other than touch through your
+      familiar.</li><li>When you cast the spell, you can choose one of the normal forms for your
+      familiar or one of the following special forms:
       <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.lZ7QFs3yAMoYIOzx]{death
       snail}</strong>,*
       <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.XcA2sI4sYPxeegtR]{flying
@@ -69,8 +64,8 @@ system:
       <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.Bkw1DUIHaD7UXT4B]{sprite},</strong>
       <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.ApNuKggeSV6pCwKu]{tin
       soldier}</strong>,*
-      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.JQLdChOxpuDNiUIF]{winter
-      wolf pup}</strong>,* and
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.JQLdChOxpuDNiUIF]{winter wolf
+      pup}</strong>,* and
       <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.qFiqrkjjGfc6LbZn]{yarn
       golem}</strong>.* The statistics for creatures marked with an asterisk can also be found in
       Appendix

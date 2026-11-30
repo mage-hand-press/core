@@ -36,7 +36,41 @@ system:
   properties: []
   identifier: grand-hex
   activities: {}
-  advancement: {}
+  advancement:
+    GsGXMlwuF0AjsyyE:
+      _id: GsGXMlwuF0AjsyyE
+      type: ItemChoice
+      configuration:
+        choices:
+          '11':
+            count: 1
+            replacement: false
+          '13':
+            count: 1
+            replacement: false
+          '15':
+            count: 1
+            replacement: false
+          '18':
+            count: 1
+            replacement: false
+        allowDrops: true
+        type: feat
+        pool: []
+        spell: null
+        restriction:
+          list: []
+          school: []
+          type: class
+          subtype: grandHex
+        sorting: a
+      value:
+        added: {}
+        replaced: {}
+      flags: {}
+      hint: <p>By 11th level, you have perfected deeply malevolent forms of magic.</p>
+      name: Choose Grand Hex
+      img: null
   enchant: {}
   prerequisites:
     items: []
@@ -46,10 +80,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
-  coreVersion: '14.360'
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
   createdTime: 1777321171257
-  modifiedTime: 1777330837136
+  modifiedTime: 1796073414561
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

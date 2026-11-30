@@ -30,7 +30,62 @@ system:
   properties: []
   identifier: witchs-curse
   activities: {}
-  advancement: {}
+  advancement:
+    qZtt2ExfDE4MnYkb:
+      _id: qZtt2ExfDE4MnYkb
+      type: ItemChoice
+      configuration:
+        choices:
+          '1':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: feat
+        pool:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpBurned0000000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpDrowned000000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpFeral00000000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHideous000000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHollow0000000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpInfested00000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpLoveless00000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPossessed0000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpStarving00000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpVisions000000
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWhispers00000
+            sort: 0
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        restriction:
+          type: class
+          subtype: witchCurse
+          level: ''
+          list: []
+          school: []
+        sorting: a
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        <p>You are wracked by a terrible curse, which infects your body and soul. At 1st level,
+        choose the form that this curse takes from the options below.</p>
+      flags: {}
+      name: Choose Witch's Curse
   enchant: {}
   prerequisites:
     items: []
@@ -40,10 +95,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
-  coreVersion: '14.360'
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
   createdTime: 1777321163240
-  modifiedTime: 1777330862490
+  modifiedTime: 1796073309915
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
