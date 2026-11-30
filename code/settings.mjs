@@ -99,4 +99,20 @@ export function initialize() {
 		type: SettingsData.WarmageSettingData,
 		requiresReload: true
 	});
+
+	// Witch
+	game.settings.registerMenu("mage-hand-press-core", "witchDialog", {
+		name: "MageHandPress.Setting.Witch.name",
+		label: "MageHandPress.Setting.Witch.label",
+		hint: "MageHandPress.Setting.Witch.hint",
+		type: SettingsConfig.for("witch")
+	});
+
+	game.settings.register("mage-hand-press-core", "witch", {
+		name: "MageHandPress.Setting.Witch.name",
+		scope: "world",
+		config: false,
+		type: SettingsData.WitchSettingData,
+		requiresReload: true
+	});
 }

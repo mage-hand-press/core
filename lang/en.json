@@ -201,6 +201,17 @@
 				},
 				"label": "Warmage Settings",
 				"name": "Warmage"
+			},
+			"Witch": {
+				"hint": "Configure customization related to Witch class.",
+				"FIELDS": {
+					"customization": {
+						"hint": "Add new features types for various class features.",
+						"label": "Witch Customization"
+					}
+				},
+				"label": "Witch Settings",
+				"name": "Witch"
 			}
 		},
 		"Sheet": {
@@ -208,9 +219,18 @@
 		},
 		"Source": {
 			"CompleteAlchemist": "Complete Alchemist",
+			"CompleteBinder": "Complete Binder",
+			"CompleteCaptain": "Complete Captain",
+			"CompleteCraftsman": "Complete Craftsman",
+			"CompleteDancer": "Complete Dancer",
 			"CompleteGunslinger": "Complete Gunslinger",
 			"CompleteInvestigator": "Complete Investigator",
-			"CompleteWarmage": "Complete Warmage"
+			"CompleteMartyr": "Complete Martyr",
+			"CompleteNecromancer": "Complete Necromancer",
+			"CompleteVagabond": "Complete Vagabond",
+			"CompleteWarden": "Complete Warden",
+			"CompleteWarmage": "Complete Warmage",
+			"CompleteWitch": "Complete Witch"
 		},
 		"Warmage": {
 			"ArcaneInitiation": "Arcane Initiation",
@@ -226,6 +246,11 @@
 			"FirearmMartial": "Martial Firearm",
 			"ExoticRanged": "Exotic Ranged",
 			"FirearmSimple": "Simple Firearm"
+		},
+		"Witch": {
+			"GrandHex": "Grand Hex",
+			"Hex": "Hex",
+			"WitchCurse": "Witch’s Curse"
 		}
 	}
 }

@@ -23,6 +23,7 @@ Hooks.once("init", () => {
 	config.Gunslinger.initialize();
 	config.Investigator.initialize();
 	config.Warmage.initialize();
+	config.Witch.initialize();
 
 	customization.AuxiliaryLevels.initialize();
 	customization.Firearms.initialize();
@@ -50,6 +51,7 @@ Hooks.once("i18nInit", () => {
 	foundry.helpers.Localization.localizeDataModel(data.GunslingerSettingData);
 	foundry.helpers.Localization.localizeDataModel(data.InvestigatorSettingData);
 	foundry.helpers.Localization.localizeDataModel(data.WarmageSettingData);
+	foundry.helpers.Localization.localizeDataModel(data.WitchSettingData);
 });
 
 Hooks.on("renderCompendiumDirectory", (application, element, context, options) => {
