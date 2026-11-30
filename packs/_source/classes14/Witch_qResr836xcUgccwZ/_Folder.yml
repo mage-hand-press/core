@@ -1,0 +1,19 @@
+type: Item
+folder: null
+name: Witch
+color: '#578d5b'
+sorting: m
+_id: qResr836xcUgccwZ
+description: ''
+sort: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1796070308485
+  modifiedTime: 1796070372033
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!qResr836xcUgccwZ'

@@ -1,0 +1,78 @@
+folder: J9egYxYs7QdsArC3
+name: Spellcasting
+type: feat
+img: icons/magic/unholy/orb-hands-pink.webp
+system:
+  description:
+    value: >-
+      <p>You have learned to mold and reshape the magic that curses you into
+      spells.</p><p></p><table><thead><tr><td colspan="13">Witch Spellcasting
+      Table</td></tr><tr><td>Level</td><td>Hexes Known</td><td>Cantrips Known</td><td>Spells
+      Known</td><td>1st</td><td>2nd</td><td>3rd</td><td>4th</td><td>5th</td><td>6th</td><td>7th</td><td>8th</td><td>9th</td></tr></thead><tbody><tr><td>1st</td><td>2</td><td>4</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2nd</td><td>3</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>3rd</td><td>3</td><td>4</td><td>4</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4th</td><td>3</td><td>5</td><td>5</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>5th</td><td>4</td><td>5</td><td>6</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>6th</td><td>4</td><td>5</td><td>7</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>7th</td><td>4</td><td>5</td><td>8</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>8th</td><td>4</td><td>5</td><td>9</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>9th</td><td>5</td><td>5</td><td>10</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>10th</td><td>5</td><td>6</td><td>11</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>11th</td><td>5</td><td>6</td><td>12</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr><tr><td>12th</td><td>5</td><td>6</td><td>12</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>—</td><td>—</td><td>—</td></tr><tr><td>13th</td><td>6</td><td>6</td><td>13</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr><tr><td>14th</td><td>6</td><td>6</td><td>13</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>—</td><td>—</td></tr><tr><td>15th</td><td>6</td><td>6</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr><tr><td>16th</td><td>6</td><td>6</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>—</td></tr><tr><td>17th</td><td>7</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>18th</td><td>7</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>19th</td><td>7</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td></tr><tr><td>20th</td><td>7</td><td>6</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td>1</td><td>1</td></tr></tbody></table><p></p><h3>Cantrips</h3><p>You
+      know four cantrips of your choice from the witch spell list. You learn additional witch
+      cantrips of your choice at higher levels, as shown in the Cantrips Known column of the Witch
+      table.</p><h3>Spell Slots</h3><p>The Witch table shows how many spell slots you have to cast
+      your witch spells of 1st level and higher. To cast one of these spells, you must expend a slot
+      of the spell’s level or higher. You regain all expended spell slots when you finish a long
+      rest.</p><p>For example, if you know the 1st-level spell <em>bane</em> and have a 1st-level
+      and a 2nd-level spell slot available, you can cast <em>bane</em> using either
+      slot.</p><h3>Spells Known of 1st Level and Higher</h3><p>You know two 1st-level spells of your
+      choice from the witch spell list. The Spells Known column of the Witch table shows when you
+      learn more witch spells of your choice.</p><p>Each of these spells must be of a level for
+      which you have spell slots, as shown on the table. For instance, when you reach 3rd level in
+      this class, you can learn one new spell of 1st or 2nd level.</p><p>Additionally, when you gain
+      a level in this class, you can choose one of the witch spells you know and replace it with
+      another spell from the witch spell list, which also must be of a level for which you have
+      spell slots.</p><h3>Spellcasting Ability</h3><p>Charisma is your spellcasting ability for your
+      witch spells. Your magic originates deep within yourself, where your insidious curse stirs
+      restlessly. You use your Charisma whenever a spell refers to your spellcasting ability. In
+      addition, you use your Charisma modifier when setting the saving throw DC for a witch spell
+      you cast and when making an attack roll with one.</p><p
+      style="text-align:center"><em><strong>Spell save DC</strong></em> = 8 + your proficiency bonus
+      + your Charisma modifier</p><p style="text-align:center"><em><strong>Spell attack
+      modifier</strong></em> = your proficiency bonus + your Charisma modifier</p><h3>Ritual
+      Casting</h3><p>You can cast any witch spell you know as a ritual if that spell has the ritual
+      tag.</p><h3>Spellcasting Focus</h3><p>You can use an arcane focus as a spellcasting focus for
+      your witch spells.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: spellcasting
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.360'
+  createdTime: 1777321147055
+  modifiedTime: 1777321147055
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpSpellcasting0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpSpellcasting0'

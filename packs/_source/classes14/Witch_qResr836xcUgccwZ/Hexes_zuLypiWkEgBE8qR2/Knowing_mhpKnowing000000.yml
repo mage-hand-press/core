@@ -1,0 +1,120 @@
+folder: zuLypiWkEgBE8qR2
+name: Knowing
+type: spell
+img: icons/magic/perception/hand-eye-fire-blue.webp
+system:
+  description:
+    value: >-
+      <p>As an action, you open your third eye and become intuitively aware of your surroundings.
+      You have advantage on Wisdom (Insight) checks until the end of your next
+      turn.</p><p>Additionally, choose one of the following pieces of information. You learn that
+      piece of information for each creature within 30 feet of you.</p><ul><li>If a creature can
+      speak a language</li><li>If a creature is at or below half of its hit point
+      maximum</li><li>What a creature’s lowest ability score is</li></ul><p>You can only learn one
+      of these things about a creature, even if you cast this hex more than once.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: round
+  target:
+    affects:
+      choice: false
+    template:
+      units: ft
+      contiguous: false
+      stationary: false
+  range:
+    value: '30'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  level: 0
+  school: ''
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - vocal
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: action
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        prompt: true
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  method: spell
+  prepared: 0
+  identifier: knowing
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.360'
+  createdTime: 1777321177491
+  modifiedTime: 1777321177492
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpKnowing000000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpKnowing000000'

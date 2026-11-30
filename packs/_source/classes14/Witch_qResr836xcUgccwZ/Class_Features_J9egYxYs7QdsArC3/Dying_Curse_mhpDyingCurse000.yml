@@ -1,0 +1,129 @@
+folder: J9egYxYs7QdsArC3
+name: Dying Curse
+type: feat
+img: icons/magic/unholy/hand-light-pink.webp
+system:
+  description:
+    value: >-
+      <p>Beginning at 9th level, when a creature reduces you to 0 hit points but doesn’t kill you
+      outright, you can lay a nefarious curse upon it. The creature is cursed for up to 24 hours.
+      While cursed, the creature has disadvantage on attack rolls, ability checks, and saving
+      throws. If you regain consciousness or the creature is targeted by the
+      <em>@UUID[Compendium.dnd5e.spells.XZhdgVK3cLoxNCQl]{remove curse}</em> spell, the curse ends
+      at the end of the creature’s next turn.</p><p>Once you use this feature, you can’t use it
+      again until you finish a long rest.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  cover: null
+  crewed: false
+  uses:
+    max: '1'
+    recovery:
+      - period: lr
+        type: recoverAll
+    spent: 0
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: special
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            target: ''
+            value: '1'
+            scaling:
+              mode: ''
+              formula: ''
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        concentration: false
+        value: ''
+        units: spec
+        special: ''
+        override: false
+        expiry: null
+      effects: []
+      range:
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: '1'
+          type: creature
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+  advancement: {}
+  identifier: dying-curse
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 9
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.0.0
+  coreVersion: '14.367'
+  createdTime: 1788545788571
+  modifiedTime: 1788545788571
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpDyingCurse000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpDyingCurse000'

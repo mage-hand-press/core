@@ -1,0 +1,19 @@
+type: Item
+folder: qResr836xcUgccwZ
+name: Grand Hexes
+color: '#3a6f3f'
+sorting: a
+_id: mz4aWB56C07JXVRx
+description: ''
+sort: 200000
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1796070368540
+  modifiedTime: 1796070376571
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!mz4aWB56C07JXVRx'

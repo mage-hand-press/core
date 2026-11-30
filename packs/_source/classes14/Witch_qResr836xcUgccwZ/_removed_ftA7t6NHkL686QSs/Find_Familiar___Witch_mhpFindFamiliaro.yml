@@ -1,0 +1,190 @@
+name: Find Familiar | Witch
+type: spell
+system:
+  description:
+    value: >-
+      <p>You gain the service of a familiar, a spirit that takes an animal form you choose:
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.uKvqCaYoizZ4siMU]{bat},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.kVClGdhbLomrm1JS]{cat},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.lhXldTBMu65ltjyi]{crab},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.DFwEwaniHVVmgsqX]{frog
+      (toad}),
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.kDQHNXsZnB95edV6]{hawk},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.XSRvooGF5LSDyaeK]{lizard},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.57mX2LtXrb46gFMh]{octopus},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.rdW6oQKK5nNoWEvP]{owl},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.k7FO43CbZbWUxhRX]{poisonous
+      snake},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.8qvQkeiypjf8WylX]{fish
+      (quipper)},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.JToRoDyEWg4LP1I4]{rat},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.ilYt3gKbqO5mNBjy]{raven},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.eJN4OeJZCATCZyrY]{sea
+      horse},
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.UMt9AY91ooxVCpGB]{spider},
+      or
+      @UUID[Compendium.mage-hand-press-core.actors14.Actor.vo4ZTUTZAfzLgIva]{weasel}.
+      Appearing in an unoccupied space within range, the familiar has the statistics of the chosen
+      form, though it is a celestial, fey, or fiend (your choice) instead of a beast.</p><p>Your
+      familiar acts independently of you, but it always obeys your commands. In combat, it rolls its
+      own initiative and acts on its own turn. A familiar can't attack, but it can take other
+      actions as normal.</p><p>When the familiar drops to 0 hit points, it disappears, leaving
+      behind no physical form. It reappears after you cast this spell again.</p><p>While your
+      familiar is within 100 feet of you, you can communicate with it telepathically. Additionally,
+      as an action, you can see through your familiar's eyes and hear what it hears until the start
+      of your next turn, gaining the benefits of any special senses that the familiar has. During
+      this time, you are deaf and blind with regard to your own senses.</p><p>As an action, you can
+      temporarily dismiss your familiar. It disappears into a pocket dimension where it awaits your
+      summons. Alternatively, you can dismiss it forever. As an action while it is temporarily
+      dismissed, you can cause it to reappear in any unoccupied space within 30 feet of
+      you.</p><p>You can't have more than one familiar at a time. If you cast this spell while you
+      already have a familiar, you instead cause it to adopt a new form. Choose one of the forms
+      from the above list. Your familiar transforms into the chosen creature.</p><p>Finally, when
+      you cast a spell with a range of touch, your familiar can deliver the spell as if it had cast
+      the spell. Your familiar must be within 100 feet of you, and it must use its reaction to
+      deliver the spell when you cast it. If the spell requires an attack roll, you use your action
+      modifier for the roll.</p><p></p><h2>Improvement</h2><p>At 2nd level, you learn the
+      <em>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFindFamiliaro]{find
+      familiar}</em> spell and can cast it as a ritual without expending material components. This
+      spell doesn’t count against your number of spells known. The spell is improved in the
+      following ways:</p><ul><li>Your familiar takes its turn immediately before or after your turn
+      each round (your choice).</li><li>Once on each of your turns as an action or a bonus action,
+      you can mentally command your familiar to use its reaction to make one attack.</li><li>You can
+      use the <em>find familiar</em> spell to deliver spells that have ranges other than touch
+      through your familiar.</li><li>When you cast the spell, you can choose one of the normal forms
+      for your familiar or one of the following special forms:
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.lZ7QFs3yAMoYIOzx]{death
+      snail}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.XcA2sI4sYPxeegtR]{flying
+      book}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.RByKniWZtow4WFPl]{homunculus}</strong>,
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.i75c3LyDI1Blx3Op]{mock}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.0dWauzK3hYtbIvkj]{moon
+      jelly}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.hbdjS7EffkjVwQ0M]{pet
+      rock}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.Ste0iCzcnnnWOgG1]{pseudodragon}</strong>,
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.eYgFQPk8t3ccppYs]{rag
+      doll}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.Bkw1DUIHaD7UXT4B]{sprite},</strong>
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.ApNuKggeSV6pCwKu]{tin
+      soldier}</strong>,*
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.JQLdChOxpuDNiUIF]{winter
+      wolf pup}</strong>,* and
+      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.qFiqrkjjGfc6LbZn]{yarn
+      golem}</strong>.* The statistics for creatures marked with an asterisk can also be found in
+      Appendix
+      B.</li></ul><div><p>@UUID[Compendium.mage-hand-press-valdas-spire-of-secrets.journals.JournalEntry.jFdphQJKz1k84Ako.JournalEntryPage.dUlsddbxLtDnpQZh#witch-familiar]{Sidebar:
+      Witch Familiar}</p></div>
+    chat: ''
+  source:
+    custom: SRD 5.1
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  activation:
+    type: hour
+    condition: ''
+    value: 1
+  duration:
+    value: ''
+    units: inst
+  target:
+    affects:
+      type: space
+      choice: false
+    template:
+      units: any
+      contiguous: false
+      stationary: false
+  range:
+    value: '10'
+    units: ft
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  ability: ''
+  level: 1
+  school: con
+  materials:
+    value: ''
+    consumed: true
+    cost: 10
+    supply: 0
+  properties:
+    - vocal
+    - somatic
+    - ritual
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: action
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        prompt: true
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  method: spell
+  prepared: 0
+  identifier: find-familiar-or-witch
+flags: {}
+img: icons/magic/nature/wolf-paw-glow-purple-teal.webp
+effects: []
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.370'
+  createdTime: 1777321136188
+  modifiedTime: 1796071370642
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+folder: ftA7t6NHkL686QSs
+_id: mhpFindFamiliaro
+sort: 100000
+ownership:
+  default: 0
+_key: '!items!mhpFindFamiliaro'

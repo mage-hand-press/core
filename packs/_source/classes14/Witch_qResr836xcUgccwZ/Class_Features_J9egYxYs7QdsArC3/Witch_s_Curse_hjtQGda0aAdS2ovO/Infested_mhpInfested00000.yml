@@ -1,0 +1,97 @@
+folder: hjtQGda0aAdS2ovO
+name: Infested
+type: feat
+img: icons/creatures/mammals/rodent-rat-diseaed-gray.webp
+system:
+  description:
+    value: >-
+      <p>You are constantly followed by vermin, like insects and rats, which crawl on your skin and
+      swarm in your wake. As a result, you are immune to disease.</p><p>Additionally, you can
+      command these pests as your own. Starting at 2nd level, you can choose the form of a
+      @UUID[Compendium.dnd5e.monsters.8ihbbjkaOFTPbI73]{swarm of rats} for your familiar. Starting
+      at 7th level, you can choose a @UUID[Compendium.dnd5e.monsters.S0zDrv6lbnwWaz9E]{swarm of
+      insects}.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: infested
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: false
+    _id: vipcLi27TH2vAGIw
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Infested
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.367'
+      systemId: dnd5e
+      systemVersion: 6.0.0
+      createdTime: 1777321154497
+      modifiedTime: 1788545791729
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/magic/defensive/shield-barrier-flaming-diamond-acid.webp
+    type: base
+    system:
+      changes:
+        - key: system.traits.ci.value
+          value: diseased
+          priority: null
+          type: add
+          phase: initial
+          _id: d9CV40AElaSFjdtQ
+          conditions: '{}'
+          replacement: ''
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpInfested00000.vipcLi27TH2vAGIw'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.367'
+  createdTime: 1777321154497
+  modifiedTime: 1788545791729
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpInfested00000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpInfested00000'

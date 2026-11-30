@@ -1,0 +1,60 @@
+folder: J9egYxYs7QdsArC3
+name: Grand Hex
+type: feat
+img: icons/magic/symbols/star-inverted-yellow.webp
+system:
+  description:
+    value: >-
+      <p>By 11th level, you have perfected deeply malevolent forms of magic. You learn one grand
+      hex, and you learn another at 13th, 15th, and 18th level. Grand hexes are also detailed at the
+      end of the class description.</p><p></p><table><thead><tr><td colspan="2">Grand
+      Hex</td></tr></thead><tbody><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCauldron00000]{Cauldron}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpPoisonApple00]{Poison
+      Apple}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCoven00000000]{Coven}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpPossession000]{Possession}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpDualHex000000]{Dual
+      Hex}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWarHex0000000]{War
+      Hex}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpForcefulPerso]{Forceful
+      Personality}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWitchsBroom00]{Witch’s
+      Broom}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpHybrid0000000]{Hybrid}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWitchsHut0000]{Witch’s
+      Hut}</td></tr></tbody></table>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: grand-hex
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 11
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.360'
+  createdTime: 1777321171257
+  modifiedTime: 1777330837136
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpGrandHex00000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpGrandHex00000'

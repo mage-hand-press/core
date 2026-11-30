@@ -1,0 +1,156 @@
+folder: mz4aWB56C07JXVRx
+name: Witch's Broom
+type: feat
+img: icons/tools/hand/broom-straw-brown.webp
+system:
+  description:
+    value: >-
+      <p>You can use your action to enchant a nonmagical object—such as a broom, cauldron, or rug—to
+      fly for you. You gain a flying speed of 60 feet while holding this item, as long as you aren’t
+      wearing medium or heavy armor, or wielding a shield. This object remains enchanted until you
+      use this grand hex to enchant a different object.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: ''
+          type: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  advancement: {}
+  identifier: witchs-broom
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 11
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: true
+    _id: tBl80qgbPFivzanU
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Witch's Broom
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.367'
+      systemId: dnd5e
+      systemVersion: 6.0.0
+      createdTime: 1777321158006
+      modifiedTime: 1788545799067
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/commodities/cloth/cloth-patterned-orange.webp
+    type: base
+    system:
+      changes:
+        - key: system.attributes.movement.fly
+          value: 60
+          priority: null
+          type: add
+          phase: initial
+          _id: qc8ub9B7hQfwWx4v
+          conditions: '{}'
+          replacement: ''
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpWitchsBroom00.tBl80qgbPFivzanU'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.367'
+  createdTime: 1777321158006
+  modifiedTime: 1788545799067
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitchsBroom00
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitchsBroom00'

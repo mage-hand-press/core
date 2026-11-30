@@ -1,0 +1,137 @@
+folder: mz4aWB56C07JXVRx
+name: Coven
+type: feat
+img: icons/magic/unholy/orb-swirling-teal.webp
+system:
+  description:
+    value: >-
+      <p>You can induct others into your insidious coven. By performing a special ritual over the
+      course of 8 hours, which can be done during a long rest, you can intermingle your cursed magic
+      with a willing creature that has the
+      @UUID[Compendium.dnd5e.classfeatures.u4NLajXETJhJU31v]{Spellcasting} or
+      @UUID[Compendium.dnd5e.classfeatures.x6IJZwr6f0SGral7]{Pact Magic} feature. This creature
+      enters into your coven. You can have up to two creatures other than yourself in your coven at
+      a time.</p><p>While two or more members of your coven are within 30 feet of one another, they
+      gain the ability to cast additional spells, as shown on the Coven Spellcasting table.
+      Additionally, members of your coven gain access to a shared pool of five spell slots—one of
+      each level, from 1st to 5th level—which they can use to cast spells as normal. Expended spell
+      slots are regained when all members of the coven finish a long rest.</p><p>Coven members use
+      their own spellcasting ability to determine spell attack modifiers and spell save DCs. A coven
+      member can’t cast spells of a level for which it doesn’t personally have spell slots, even if
+      using a higher level shared spell slot. A shared spell slot can be used, for instance, to cast
+      a lower level spell at higher levels, but it can’t be used to cast a spell normally too
+      high-level for a spellcaster.</p><p></p><table><thead><tr><td colspan="2">Coven
+      Spellcasting</td></tr><tr><td>Spell
+      Level</td><td>Spells</td></tr></thead><tbody><tr><td>1st</td><td><em>@UUID[Compendium.dnd5e.spells.95K2aUhAGV9qXjnf]{bane},
+      @UUID[Compendium.dnd5e.spells.BQk5Row4NymMnUQl]{hideous
+      laughter}</em></td></tr><tr><td>2nd</td><td><em>@UUID[Compendium.dnd5e.spells.1N8dDMMgZ1h1YJ3B]{invisibility},
+      @UUID[Compendium.dnd5e.spells.ODhLKBxLnvvLOnw1]{ray of
+      enfeeblement}</em></td></tr><tr><td>3rd</td><td><em>@UUID[Compendium.dnd5e.spells.pO4zGe5LmFIYqJiL]{bestow
+      curse},
+      @UUID[Compendium.dnd5e.spells.Ek45cBpVXvJdv1Qy]{counterspell}</em></td></tr><tr><td>4th</td><td><em>@UUID[Compendium.dnd5e.spells.pxpb2eOB6bv4phAf]{banishment},
+      @UUID[Compendium.dnd5e.spells.04nMsTWkIFvkbXlY]{polymorph}</em></td></tr><tr><td>5th</td><td><em>@UUID[Compendium.dnd5e.spells.CjIq8Ed7bu3vVwT1]{contagion},
+      @UUID[Compendium.dnd5e.spells.fVbCxFRaORalHB20]{scrying}</em></td></tr></tbody></table><p></p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: hour
+        value: 8
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+      effects: []
+      range:
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: '1'
+          type: willing
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  advancement: {}
+  identifier: coven
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 11
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.360'
+  createdTime: 1777321175237
+  modifiedTime: 1777330828579
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpCoven00000000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpCoven00000000'

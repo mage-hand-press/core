@@ -1,0 +1,121 @@
+folder: zuLypiWkEgBE8qR2
+name: Dire Familiar
+type: spell
+img: icons/magic/nature/wolf-paw-glow-large-purple-teal.webp
+system:
+  description:
+    value: >-
+      <p>As an action, you can bolster your familiar. For 1 minute, your familiar’s hit point
+      maximum and current hit points are increased by an amount equal to twice your witch level, and
+      it gains a bonus to its damage rolls equal to your Charisma modifier.</p><p>You can cast other
+      hexes while this hex is in effect. Once you cast this hex, you can’t cast it again until your
+      familiar is dismissed, or until its duration expires.</p><p>You must have the
+      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFamiliar00000]{Familiar}
+      feature to choose this hex.</p><p></p><p><em><strong>*Foundry Note:</strong> The user will
+      have to update the hit points and the damage bonus of the familiar manually.</em></p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2014'
+  activation:
+    type: action
+    condition: ''
+    value: 1
+  duration:
+    value: '1'
+    units: minute
+  target:
+    affects:
+      choice: false
+    template:
+      units: ft
+      contiguous: false
+      stationary: false
+  range:
+    units: self
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  ability: ''
+  level: 0
+  school: ''
+  materials:
+    value: ''
+    consumed: false
+    cost: 0
+    supply: 0
+  properties:
+    - vocal
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: action
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+      duration:
+        units: inst
+        concentration: false
+        override: false
+      effects: []
+      range:
+        units: self
+        override: false
+      target:
+        prompt: true
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+        affects:
+          choice: false
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+  method: spell
+  prepared: 0
+  identifier: dire-familiar
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.360'
+  createdTime: 1777321148537
+  modifiedTime: 1777321148537
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpDireFamiliar0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpDireFamiliar0'

@@ -1,0 +1,55 @@
+folder: hjtQGda0aAdS2ovO
+name: Possessed
+type: feat
+img: icons/magic/unholy/strike-hand-glow-pink.webp
+system:
+  description:
+    value: >-
+      <p>Your soul is occupied by a foreign spirit that sometimes tries to wrest away your
+      consciousness. However, while you sleep, the spirit whispers magical secrets to you. You learn
+      an additional witch spell at a level for which you have spell slots at 1st level, and again at
+      4th level, 8th level, and 12th level. These spells don’t count against your number of spells
+      known.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: possessed
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.360'
+  createdTime: 1777321147489
+  modifiedTime: 1777330847870
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpPossessed0000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpPossessed0000'

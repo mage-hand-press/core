@@ -1,0 +1,19 @@
+type: Item
+folder: qResr836xcUgccwZ
+name: Hexes
+color: '#3a6f3f'
+sorting: a
+_id: zuLypiWkEgBE8qR2
+description: ''
+sort: 150000
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  createdTime: 1796070357524
+  modifiedTime: 1796070378559
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!zuLypiWkEgBE8qR2'

@@ -1,0 +1,137 @@
+name: Warmage
+_id: mhpWitch55e00000
+pages:
+  - sort: 100000
+    name: Witch
+    type: class
+    _id: mhpWitch00000000
+    system:
+      item: ''
+      description:
+        value: ''
+        additionalHitPoints: ''
+        additionalTraits: ''
+        additionalEquipment: ''
+        subclass: ''
+      subclassItems: []
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags:
+      dnd5e:
+        title: Class Features
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1796070802551
+      modifiedTime: 1796070802552
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpWitch55e00000.mhpWitch00000000'
+  - sort: 200000
+    name: Grand Hex Options
+    type: text
+    _id: mhpGrandHexOptio
+    system: {}
+    title:
+      show: true
+      level: 2
+    image: {}
+    text:
+      format: 1
+      content: <p>Grand Hex options appear in alphabetical order.</p>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1796070820742
+      modifiedTime: 1796070831423
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpWitch55e00000.mhpGrandHexOptio'
+  - sort: 300000
+    name: Witch Spell List
+    type: spells
+    _id: mhpWitchSpellLis
+    system:
+      type: class
+      grouping: level
+      description:
+        value: >-
+          <p>This section presents the Witch spell list. The spells are organized by spell level and
+          then alphabetized, and each spell’s school of magic is listed. New spells are marked with
+          an asterisk (*). In the Special column, C means the spell requires Concentration, R means
+          it’s a Ritual, and M means it requires a specific Material component.</p>
+      spells: []
+      unlinkedSpells: []
+      identifier: witch
+    title:
+      show: true
+      level: 2
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.1
+      createdTime: 1796070839736
+      modifiedTime: 1796070907076
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpWitch55e00000.mhpWitchSpellLis'
+folder: mhpClasses000000
+sort: 100000
+ownership:
+  default: 0
+flags:
+  dnd5e:
+    type: chapter
+    position: 13
+    title: Witch (5.5e)
+  core:
+    sheetClass: mage-hand-press-core.MageHandPressJournalEntrySheet
+  mage-hand-press-core:
+    casClasses:
+      - accent-yellow
+_stats:
+  duplicateSource: null
+  exportSource: null
+  coreVersion: '14.367'
+  systemId: dnd5e
+  systemVersion: 6.0.0
+  createdTime: 1763856630498
+  modifiedTime: 1788993775296
+  lastModifiedBy: magehandpress000
+categories: []
+_key: '!journal!mhpWitch55e00000'

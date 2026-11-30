@@ -1,0 +1,19 @@
+name: Witch's Curse
+sorting: a
+folder: J9egYxYs7QdsArC3
+type: Item
+description: ''
+sort: 0
+color: '#1c5324'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.370'
+  createdTime: 1777321179536
+  modifiedTime: 1796071357322
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: hjtQGda0aAdS2ovO
+_key: '!folders!hjtQGda0aAdS2ovO'

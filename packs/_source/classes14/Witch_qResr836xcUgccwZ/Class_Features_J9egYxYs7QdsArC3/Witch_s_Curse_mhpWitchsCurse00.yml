@@ -1,0 +1,54 @@
+folder: J9egYxYs7QdsArC3
+name: Witch's Curse
+type: feat
+img: icons/magic/unholy/orb-contained-pink.webp
+system:
+  description:
+    value: >-
+      <p>You are wracked by a terrible curse, which infects your body and soul. At 1st level, choose
+      the form that this curse takes from the options below.</p><p></p><table><thead><tr><td
+      colspan="2">Witch’s
+      Curse</td></tr></thead><tbody><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpBurned0000000]{Burned}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpLoveless00000]{Loveless}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpDrowned000000]{Drowned}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpPossessed0000]{Possessed}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFeral00000000]{Feral}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpStarving00000]{Starving}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpHideous000000]{Hideous}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpVisions000000]{Visions}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpHollow0000000]{Hollow}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWhispers00000]{Whispers}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpInfested00000]{Infested}</td><td></td></tr></tbody></table>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: witchs-curse
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.360'
+  createdTime: 1777321163240
+  modifiedTime: 1777330862490
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitchsCurse00
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitchsCurse00'

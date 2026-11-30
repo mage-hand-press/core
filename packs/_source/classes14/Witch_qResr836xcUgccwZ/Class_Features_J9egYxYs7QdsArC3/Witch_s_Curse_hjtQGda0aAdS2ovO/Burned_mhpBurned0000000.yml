@@ -1,0 +1,95 @@
+folder: hjtQGda0aAdS2ovO
+name: Burned
+type: feat
+img: icons/magic/fire/flame-burning-hand-purple.webp
+system:
+  description:
+    value: >-
+      <p>Almost all of your body has been scorched by arcane flames, leaving you with striking black
+      scars and embers of magic that burn under the skin. As a result, you have resistance to fire
+      damage, and you know the <em>@UUID[Compendium.dnd5e.spells.eCPQuQkIabFKTl9u]{produce
+      flame}</em> cantrip, which doesn’t count against your number of cantrips known.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: burned
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: false
+    _id: 8K949RFwO1kM1rBr
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Burned
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.367'
+      systemId: dnd5e
+      systemVersion: 6.0.0
+      createdTime: 1777321131484
+      modifiedTime: 1788545786968
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/magic/defensive/shield-barrier-flaming-pentagon-teal-purple.webp
+    type: base
+    system:
+      changes:
+        - key: system.traits.dr.value
+          value: fire
+          priority: null
+          type: add
+          phase: initial
+          _id: lLfRgxUKUttJHtav
+          conditions: '{}'
+          replacement: ''
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpBurned0000000.8K949RFwO1kM1rBr'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 5.3.2
+  coreVersion: '14.367'
+  createdTime: 1777321131484
+  modifiedTime: 1788545786968
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpBurned0000000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpBurned0000000'

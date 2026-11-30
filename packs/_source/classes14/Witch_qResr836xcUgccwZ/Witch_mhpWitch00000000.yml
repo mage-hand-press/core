@@ -1,0 +1,715 @@
+folder: qResr836xcUgccwZ
+name: Witch
+type: class
+img: modules/mage-hand-press-valdas-spire-of-secrets/assets/options/witch.webp
+system:
+  description:
+    value: >-
+      <p>Three old crones stoop over a boiling cauldron filled with all manner of bizarre filth,
+      churning and bubbling with noxious fumes. In the smoke and vapor above the pot, the trio can
+      make out shapes and figures of great import, and one cackles loudly at what she sees.</p><p>A
+      young girl sits underneath a tree, far from where the other children play. She glances about
+      to make sure no one is watching, and snaps her fingers once to the empty air. After a moment
+      of silence, a black cat appears around the tree’s bend and locks eyes with the girl, staring
+      with a strange intelligence for a long moment. She gestures at one of the playing children, a
+      heavyset boy with a permanently affixed scowl; the cat understands. It wanders close to the
+      boy, stretches its claws, and gets very low, ready to pounce for the boy’s eyes.</p><p>A young
+      elf intently mutters something under his breath each time he exhales. Visible only to him, a
+      string of the foulest magic winds out from him and seizes a charging orc, which drops to its
+      knees in agony.</p><p>Witches are stricken by magic so dark it imprints a lasting shadow upon
+      their essence. Through force of personality alone, they can spin this darkness outward, hexing
+      creatures, casting manipulative spells, and even commanding a familiar with their
+      thoughts.</p><p
+      class="hide-in-embed">@UUID[Compendium.mage-hand-press-core.journal.JournalEntry.mhpWitch5e000000.JournalEntryPage.mhpWitch00000000]{Continue
+      reading…}</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2014'
+    revision: 1
+  identifier: witch
+  levels: 1
+  advancement:
+    3RNtBmT4V8Sjfnur:
+      _id: 3RNtBmT4V8Sjfnur
+      type: HitPoints
+      configuration: {}
+      value: {}
+      flags: {}
+      hint: ''
+    ZlZOURtTKlfWJGwa:
+      _id: ZlZOURtTKlfWJGwa
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 4
+      title: ''
+      flags: {}
+      hint: ''
+    xVMxfuYDcdWy8ODd:
+      _id: xVMxfuYDcdWy8ODd
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 8
+      title: ''
+      flags: {}
+      hint: ''
+    2BsmGQCwm1cDwmDZ:
+      _id: 2BsmGQCwm1cDwmDZ
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 12
+      title: ''
+      flags: {}
+      hint: ''
+    GNL3wyOmf3JK7U4u:
+      _id: GNL3wyOmf3JK7U4u
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 16
+      title: ''
+      flags: {}
+      hint: ''
+    JHm0wWpjre2LJ3gc:
+      _id: JHm0wWpjre2LJ3gc
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 19
+      title: ''
+      flags: {}
+      hint: ''
+    YbmcFI4jcOIgH2vm:
+      _id: YbmcFI4jcOIgH2vm
+      type: ScaleValue
+      configuration:
+        identifier: hexes-known
+        type: number
+        distance:
+          units: ''
+        scale:
+          '1':
+            value: 2
+          '2':
+            value: 3
+          '5':
+            value: 4
+          '9':
+            value: 5
+          '13':
+            value: 6
+          '17':
+            value: 7
+      value: {}
+      title: Hexes Known
+      flags: {}
+      hint: ''
+      classRestriction: ''
+    YPKzXD5VLmvQesPe:
+      _id: YPKzXD5VLmvQesPe
+      type: ScaleValue
+      configuration:
+        identifier: cantrips-known
+        type: number
+        distance:
+          units: ''
+        scale:
+          '1':
+            value: 4
+          '4':
+            value: 5
+          '10':
+            value: 6
+      value: {}
+      title: Cantrips Known
+      flags: {}
+      hint: ''
+      classRestriction: ''
+    hhRj9Bvo0SLle2x3:
+      _id: hhRj9Bvo0SLle2x3
+      type: ScaleValue
+      configuration:
+        identifier: spells-known
+        type: number
+        distance:
+          units: ''
+        scale:
+          '1':
+            value: 2
+          '2':
+            value: 3
+          '3':
+            value: 4
+          '4':
+            value: 5
+          '5':
+            value: 6
+          '6':
+            value: 7
+          '7':
+            value: 8
+          '8':
+            value: 9
+          '9':
+            value: 10
+          '10':
+            value: 11
+          '11':
+            value: 12
+          '13':
+            value: 13
+          '15':
+            value: 14
+          '17':
+            value: 15
+      value: {}
+      title: Spells Known
+      flags: {}
+      hint: ''
+      classRestriction: ''
+    OLGSC2N8aTB9325P:
+      _id: OLGSC2N8aTB9325P
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpSpellcasting0
+            optional: false
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWitchsCurse00
+            optional: false
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHexes00000000
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 1
+      title: ''
+      flags: {}
+      hint: ''
+      name: ''
+      classRestriction: ''
+    0OFlVtehpEFWYzJn:
+      _id: 0OFlVtehpEFWYzJn
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCackle0000000
+            optional: false
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpFamiliar00000
+            optional: false
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpFindFamiliaro
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 2
+      title: ''
+      flags: {}
+      hint: ''
+    hOxARoPzdf6CG6JN:
+      _id: hOxARoPzdf6CG6JN
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWitchsCraft00
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 3
+      title: ''
+      flags: {}
+      hint: ''
+    GQtXssFtVq2ruJTl:
+      _id: GQtXssFtVq2ruJTl
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: >-
+              Compendium.mage-hand-press-valdas-spire-of-secrets.valdas-classes.Item.DOC5ZSPq42KfvePB
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 4
+      title: ''
+      flags: {}
+      hint: ''
+    I8oWd7Wnm0E44j4u:
+      _id: I8oWd7Wnm0E44j4u
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpInsidiousSpel
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 5
+      title: ''
+      flags: {}
+      hint: ''
+    aw9fWWfLAoFiPTSc:
+      _id: aw9fWWfLAoFiPTSc
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpImprovedFamil
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 7
+      title: ''
+      flags: {}
+      hint: ''
+    MEfI6eaw95jCvvlb:
+      _id: MEfI6eaw95jCvvlb
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpDyingCurse000
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 9
+      title: ''
+      flags: {}
+      hint: ''
+    eXGAAlzJxhD8d04q:
+      _id: eXGAAlzJxhD8d04q
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpGrandHex00000
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 11
+      title: ''
+      flags: {}
+      hint: ''
+    4sIunYsRf99fWX4k:
+      _id: 4sIunYsRf99fWX4k
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHexmaster0000
+            optional: false
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+      value: {}
+      level: 20
+      title: ''
+      flags: {}
+      hint: ''
+    qZtt2ExfDE4MnYkb:
+      _id: qZtt2ExfDE4MnYkb
+      type: ItemChoice
+      configuration:
+        choices:
+          '1':
+            count: 1
+            replacement: false
+        allowDrops: true
+        type: null
+        pool:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpBurned0000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpDrowned000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpFeral00000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHideous000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHollow0000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpInfested00000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpLoveless00000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPossessed0000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpStarving00000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpVisions000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWhispers00000
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        restriction:
+          type: ''
+          subtype: ''
+          level: ''
+          list: []
+      value:
+        added: {}
+        replaced: {}
+      title: Witch's Curse
+      hint: >-
+        You are wracked by a terrible curse, which infects your body and soul. At 1st level, choose
+        the form that this curse takes from the options below.
+      flags: {}
+    VJFIro2PoL4YqT9p:
+      type: Trait
+      level: 1
+      configuration:
+        grants:
+          - saves:wis
+          - saves:cha
+        mode: default
+        allowReplacements: false
+        choices: []
+      value:
+        chosen:
+          - saves:wis
+          - saves:cha
+      _id: VJFIro2PoL4YqT9p
+      title: ''
+      icon: null
+      classRestriction: primary
+      flags: {}
+      hint: ''
+    VNihnlSeLfEiynkb:
+      type: Trait
+      level: 1
+      configuration:
+        choices:
+          - count: 2
+            pool:
+              - skills:arc
+              - skills:dec
+              - skills:ins
+              - skills:itm
+              - skills:nat
+              - skills:per
+              - skills:rel
+        mode: default
+        allowReplacements: false
+        grants: []
+      _id: VNihnlSeLfEiynkb
+      title: ''
+      icon: null
+      classRestriction: primary
+      value: {}
+      flags: {}
+      hint: ''
+    hZhN0RCuDVmBsmLz:
+      _id: hZhN0RCuDVmBsmLz
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+        choices: []
+      level: 1
+      title: ''
+      icon: null
+      classRestriction: ''
+      value: {}
+      flags: {}
+      hint: ''
+      name: ''
+    npiDfdYEzm98HbNa:
+      _id: npiDfdYEzm98HbNa
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:sim
+          - weapon:mar:blowgun
+          - weapon:mar:shortsword
+          - weapon:mar:whip
+        choices: []
+      level: 1
+      title: ''
+      icon: null
+      classRestriction: primary
+      value: {}
+      flags: {}
+      hint: ''
+      name: ''
+    DBUPwonzIzAsBDy2:
+      _id: DBUPwonzIzAsBDy2
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:art:alchemist
+          - tool:pois
+        choices: []
+      level: 1
+      title: ''
+      icon: null
+      classRestriction: primary
+      value: {}
+      flags: {}
+      hint: ''
+      name: ''
+    PCm2ASct2s0DvAoS:
+      _id: PCm2ASct2s0DvAoS
+      type: ItemChoice
+      configuration:
+        choices:
+          '1':
+            count: 2
+            replacement: false
+          '2':
+            count: 1
+            replacement: false
+          '5':
+            count: 1
+            replacement: false
+          '9':
+            count: 1
+            replacement: false
+          '13':
+            count: 1
+            replacement: false
+          '17':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: null
+        pool:
+          - uuid: Item.HSenm7pDEf54Un1C
+          - uuid: Item.t1IcGjfntuSRa96O
+          - uuid: Item.HoabV7w0aQFmDDeT
+          - uuid: Item.vGUnis1ZHeUhJah1
+          - uuid: Item.O0Zqeut92dk0mlTm
+          - uuid: Item.GaSFnSkzCQcTwfxN
+          - uuid: Item.qo6qRRVQrih2JJPp
+          - uuid: Item.d8dx9ELeh3S4ufTq
+          - uuid: Item.cSD90TkiDXxjGpVt
+          - uuid: Item.j5BKwzUvKXvv7WSB
+          - uuid: Item.K6TRmH9divwRToRj
+          - uuid: Item.rLnZvVh64yH6Koz8
+          - uuid: Item.cKLFjPbJF9qUPJ9T
+          - uuid: Item.wp2TqPLJswCZxP0B
+          - uuid: Item.Gap4uF1z9GkuhyBg
+          - uuid: Item.GcW0tDM9gzcl50sf
+          - uuid: Item.sAcwOjhlblhzxTFc
+          - uuid: Item.p5B57Lm1cDO4VtbI
+          - uuid: Item.DHnRTpNYFviF6ZYQ
+          - uuid: Item.PFLvHwLLrHez86tt
+          - uuid: Item.wKHztxLZpITt4ryG
+          - uuid: Item.Vc1sVO0YnkZEdP1K
+          - uuid: Item.8QMK8Ghv314hjwWV
+          - uuid: Item.pvOauMBzLdroX2mP
+          - uuid: Item.xiqHy7yWqqs140yK
+          - uuid: Item.fRqXuVwDGCVdqQgA
+        spell: null
+        restriction:
+          list: []
+      value:
+        added: {}
+        replaced: {}
+      title: Hexes
+      icon: null
+      flags: {}
+      hint: ''
+    GsGXMlwuF0AjsyyE:
+      _id: GsGXMlwuF0AjsyyE
+      type: ItemChoice
+      configuration:
+        choices:
+          '11':
+            count: 1
+            replacement: false
+          '13':
+            count: 1
+            replacement: false
+          '15':
+            count: 1
+            replacement: false
+          '18':
+            count: 1
+            replacement: false
+        allowDrops: false
+        type: null
+        pool:
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCauldron00000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpCoven00000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpDualHex000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpForcefulPerso
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpHybrid0000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPoisonApple00
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpPossession000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWarHex0000000
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWitchsBroom00
+          - uuid: Compendium.mage-hand-press-core.classes14.Item.mhpWitchsHut0000
+        spell: null
+        restriction:
+          list: []
+      value:
+        added: {}
+        replaced: {}
+      title: Grand Hex
+      icon: null
+      flags: {}
+      hint: ''
+    kmRErMg4M98HH6My:
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:sim
+        choices: []
+      level: 1
+      classRestriction: secondary
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+      _id: kmRErMg4M98HH6My
+  spellcasting:
+    progression: full
+    ability: cha
+    preparation:
+      formula: ''
+  hd:
+    denomination: d8
+    spent: 0
+    additional: ''
+  startingEquipment: []
+  primaryAbility:
+    value: []
+    all: true
+  properties: []
+  wealth: ''
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
+  createdTime: 1777321171654
+  modifiedTime: 1796071604307
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitch00000000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitch00000000'
