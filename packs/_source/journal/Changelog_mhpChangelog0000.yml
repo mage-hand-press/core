@@ -303,20 +303,20 @@ pages:
     _id: ggJj0Hyve1dvkLTW
     system: {}
     title:
-      show: true
+      show: false
       level: 1
     image: {}
     text:
       format: 1
       content: >-
-        <ul><li><p>[<a href="https://github.com/mage-hand-press/premium-content/issues/64"
-        title="Implement Warden base class">#64</a>] Implemented Warden base
-        class</p><ul><li><p>Moved Sentinel's Stand, Fighting Style, Sentinel's Step, &amp;
-        Sentinel's Soul advancement into features</p></li><li><p>Added subclass
-        advancement</p></li><li><p>Added advancement to Armor Proficiency &amp; Stalwart
-        Spirit</p></li><li><p>Added activity &amp; effect to Crippling fighting
-        style</p></li><li><p>Combined duplicate Warden's Mark, Warden's Resolve, &amp; Font of
-        Life</p></li><li><p>Added effect for Earthstrength and activity to Thundering
+        <h3 data-no-toc>Version 2.2.0</h3><ul><li><p>[<a
+        href="https://github.com/mage-hand-press/premium-content/issues/64" title="Implement Warden
+        base class">#64</a>] Implemented Warden base class</p><ul><li><p>Moved Sentinel's Stand,
+        Fighting Style, Sentinel's Step, &amp; Sentinel's Soul advancement into
+        features</p></li><li><p>Added subclass advancement</p></li><li><p>Added advancement to Armor
+        Proficiency &amp; Stalwart Spirit</p></li><li><p>Added activity &amp; effect to Crippling
+        fighting style</p></li><li><p>Combined duplicate Warden's Mark, Warden's Resolve, &amp; Font
+        of Life</p></li><li><p>Added effect for Earthstrength and activity to Thundering
         Charged</p></li><li><p>Updated AE for Wildblood to include immunity to
         surprise</p></li><li><p>Updated AEs for Sentinel's Soul to include advantage on various
         saves</p></li><li><p>Updated AE for Ageless Guardian to include dehydration &amp; starvation
@@ -334,7 +334,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1795796317754
-      modifiedTime: 1795797173199
+      modifiedTime: 1796067274127
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
