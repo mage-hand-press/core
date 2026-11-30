@@ -42,7 +42,8 @@ system:
     value: class
     subtype: grandHex
   requirements: Witch
-  properties: []
+  properties:
+    - mgc
   activities:
     dnd5eactivity000:
       _id: dnd5eactivity000
@@ -225,7 +226,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1788545793692
-  modifiedTime: 1796073031410
+  modifiedTime: 1796073971344
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

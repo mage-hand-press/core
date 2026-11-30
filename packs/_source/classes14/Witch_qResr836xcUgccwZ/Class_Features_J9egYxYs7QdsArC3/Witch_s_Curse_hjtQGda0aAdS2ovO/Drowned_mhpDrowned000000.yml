@@ -23,7 +23,7 @@ system:
     recovery: []
   type:
     value: class
-    subtype: ''
+    subtype: witchCurse
   requirements: Witch
   properties: []
   identifier: drowned

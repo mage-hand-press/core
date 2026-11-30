@@ -23,7 +23,8 @@ system:
     value: class
     subtype: grandHex
   requirements: Witch
-  properties: []
+  properties:
+    - mgc
   identifier: forceful-personality
   activities: {}
   advancement: {}
@@ -80,7 +81,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1777321134943
-  modifiedTime: 1796073041069
+  modifiedTime: 1796073964957
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

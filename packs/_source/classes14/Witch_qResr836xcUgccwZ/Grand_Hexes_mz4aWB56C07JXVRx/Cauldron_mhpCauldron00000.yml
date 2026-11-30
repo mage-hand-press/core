@@ -45,7 +45,7 @@ system:
   cover: null
   crewed: false
   uses:
-    max: floor(@classes.witch.levels/2)
+    max: floor(@classes.witch.levels / 2)
     recovery:
       - period: lr
         type: recoverAll
@@ -54,7 +54,8 @@ system:
     value: class
     subtype: grandHex
   requirements: Witch
-  properties: []
+  properties:
+    - mgc
   activities:
     dnd5eactivity000:
       _id: dnd5eactivity000
@@ -140,7 +141,7 @@ _stats:
   systemVersion: 6.1.1
   coreVersion: '14.370'
   createdTime: 1788545787018
-  modifiedTime: 1796072994519
+  modifiedTime: 1796073954438
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

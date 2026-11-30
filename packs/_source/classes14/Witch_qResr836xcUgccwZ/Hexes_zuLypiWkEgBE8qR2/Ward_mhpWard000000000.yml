@@ -1,6 +1,6 @@
 folder: zuLypiWkEgBE8qR2
 name: Ward
-type: spell
+type: feat
 img: icons/magic/defensive/shield-barrier-flaming-pentagon-magenta.webp
 system:
   description:
@@ -48,7 +48,7 @@ system:
     cost: 0
     supply: 0
   properties:
-    - vocal
+    - mgc
   activities:
     dnd5eactivity000:
       _id: dnd5eactivity000
@@ -109,14 +109,20 @@ system:
   method: spell
   prepared: 0
   identifier: ward
+  requirements: Witch
+  prerequisites:
+    level: null
+  type:
+    value: class
+    subtype: hex
 effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
-  coreVersion: '14.360'
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
   createdTime: 1777321168062
-  modifiedTime: 1777321168062
+  modifiedTime: 1796073938892
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

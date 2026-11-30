@@ -1,6 +1,6 @@
 folder: zuLypiWkEgBE8qR2
 name: Obfuscate
-type: spell
+type: feat
 img: icons/magic/air/fog-gas-smoke-purple.webp
 system:
   description:
@@ -47,7 +47,7 @@ system:
     cost: 0
     supply: 0
   properties:
-    - vocal
+    - mgc
   activities:
     dnd5eactivity000:
       _id: dnd5eactivity000
@@ -100,14 +100,20 @@ system:
   method: spell
   prepared: 0
   identifier: obfuscate
+  requirements: Witch
+  prerequisites:
+    level: null
+  type:
+    value: class
+    subtype: hex
 effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 5.3.2
-  coreVersion: '14.360'
+  systemVersion: 6.1.1
+  coreVersion: '14.370'
   createdTime: 1777321174861
-  modifiedTime: 1777321174861
+  modifiedTime: 1796073923389
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
