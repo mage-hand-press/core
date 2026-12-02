@@ -1,0 +1,19 @@
+type: ActiveEffect
+folder: null
+name: Witch (5e)
+color: null
+sorting: a
+_id: bGQsp0FV3L2uoaPt
+description: ''
+sort: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  createdTime: 1796255422547
+  modifiedTime: 1796255422547
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!bGQsp0FV3L2uoaPt'

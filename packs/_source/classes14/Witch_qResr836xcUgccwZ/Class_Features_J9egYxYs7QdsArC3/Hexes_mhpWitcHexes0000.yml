@@ -7,24 +7,16 @@ system:
     value: >-
       <p>You can learn a number of powerful incantations, known as hexes, derived from the same
       insidious magic that cursed you.</p><p>At 1st level, you gain two hexes of your choice. Your
-      hex options are detailed
-      @UUID[Compendium.mage-hand-press-valdas-spire-of-secrets.journals.JournalEntry.jFdphQJKz1k84Ako.JournalEntryPage.LkHTZvD5XnUXwqqI#hexes]{here}.
-      When you reach certain levels in this class, you gain additional hexes of your choice, as
-      shown in the Hexes Known column of the
-      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpSpellcasting0]{Witch} table.
-      Additionally, when you gain a level in this class, you can choose one of the hexes you know
-      and replace it with another hex.</p><p>Unless otherwise stated, if a hex requires an attack
-      roll or saving throw, it uses your spell attack modifier and spell save DC. All hexes require
-      either verbal or somatic components (your choice at the time of casting the hex).</p><p>Unless
-      otherwise noted, if a hex lasts for a duration, you concentrate on it as you would a spell.
-      You lose your concentration on a hex if you cast another hex; however, you can concentrate on
-      a hex and a spell at the same time, making only one Constitution saving throw to maintain your
-      concentration on both.</p><p></p><table><thead><tr><td colspan="3">Witch
-      Hexes</td></tr></thead><tbody><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpAbate00000000]{Abate}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpEvilEye000000]{Evil
-      Eye}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpPox0000000000]{Pox}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpApathy0000000]{Apathy}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFortune000000]{Fortune}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpRuin000000000]{Ruin}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpBeckonFamilia]{Beckon
-      Familiar}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpGoUnseen00000]{Go
-      Unseen}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpScurry0000000]{Scurry}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpBleeding00000]{Bleeding}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpHobble0000000]{Hobble}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpShriek0000000]{Shriek}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCharm00000000]{Charm}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpKnowing000000]{Knowing}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpSlumber000000]{Slumber}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpDireFamiliar0]{Dire
-      Familiar}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpMire000000000]{Mire}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpSlur000000000]{Slur}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpDisorient0000]{Disorient}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpMisfortune000]{Misfortune}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpTremors000000]{Tremors}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpDoomward00000]{Doomward}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpObfuscate0000]{Obfuscate}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWard000000000]{Ward}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpDuplicity0000]{Duplicity}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpPeacebond0000]{Peacebond}</td><td></td></tr></tbody></table>
+      hex options are detailed at the end of the class description. When you reach certain levels in
+      this class, you gain additional hexes of your choice, as shown in the Hexes Known column of
+      the Witch table. Additionally, when you gain a level in this class, you can choose one of the
+      hexes you know and replace it with another hex.</p><p>Unless otherwise stated, if a hex
+      requires an attack roll or saving throw, it uses your spell attack modifier and spell save DC.
+      All hexes require either verbal or somatic components (your choice at the time of casting the
+      hex).</p><p>Unless otherwise noted, if a hex lasts for a duration, you concentrate on it as
+      you would a spell. You lose your concentration on a hex if you cast another hex; however, you
+      can concentrate on a hex and a spell at the same time, making only one Constitution saving
+      throw to maintain your concentration on both.</p>
     chat: ''
   source:
     custom: ''
@@ -98,10 +90,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134479
-  modifiedTime: 1796074134479
+  modifiedTime: 1796253295347
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

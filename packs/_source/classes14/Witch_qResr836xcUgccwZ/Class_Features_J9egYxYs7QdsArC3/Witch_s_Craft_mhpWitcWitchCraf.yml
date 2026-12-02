@@ -9,29 +9,10 @@ system:
       exists apart from the schools of magic. When you reach 3rd level, choose one Witch’s Craft.
       Your choice grants you features at 3rd level, and again at 6th, 10th, and 14th level.</p><p>If
       your craft grants you a hex at any level, it doesn’t count against your number of hexes
-      known.</p><h3>Craft Spells</h3><p>Each craft is associated with a branch of arcana,
+      known.</p><h5>Craft Spells</h5><p>Each craft is associated with a branch of arcana,
       represented by a number of spells that you learn. The levels of these spells are noted in the
       craft description. These spells count as witch spells for you but don’t count against your
-      number of spells
-      known.</p><p></p><table><thead><tr><td>Name</td><td>Description</td></tr></thead><tbody><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpBlackMagic000]{Black
-      Magic}</td><td>Practices the necromantic arts and wields dark spells of
-      suffering</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpBloodMagic000]{Blood
-      Magic}</td><td>Lays terrible curses and draws power from blood
-      sacrifices</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpGreenMagic000]{Green
-      Magic}</td><td>Practices magic associated with plants, animals, and the natural
-      world</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpPurpleMagic00]{Purple
-      Magic}</td><td>Wields illusions and enchantments in equal
-      measure</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpRedMagic00000]{Red
-      Magic}</td><td>A destructive spellcaster wielding magic that ruins and
-      burns</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpSteelMagic000]{Steel
-      Magic}</td><td>Melds swordsmanship with wicked
-      hexes</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpTeaMagic00000]{Tea
-      Magic}</td><td>A peaceful witch that practices tea ceremonies and
-      divination</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpTechnicolorMa]{Technicolor
-      Magic}</td><td>Makes friends with just about everyone they
-      meet</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWhiteMagic000]{White
-      Magic}</td><td>A natural healer and practitioner of restorative
-      magic</td></tr></tbody></table><p></p>
+      number of spells known.</p>
     chat: ''
   source:
     custom: ''
@@ -63,10 +44,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134591
-  modifiedTime: 1796074134591
+  modifiedTime: 1796255248687
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

@@ -6,10 +6,10 @@ pages:
     type: class
     _id: mhpWitch00000000
     system:
-      item: Compendium.mage-hand-press-core.classes14.Item.mhpWitch00000000
+      item: Compendium.mage-hand-press-core.classes14.Item.mhpClasWitch0000
       description:
         value: >-
-          <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWitch00000000 caption=false
+          <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpClasWitch0000 caption=false
           nameStyle=h1 no-toc]</p><h2>Cursed</h2><p>While others are blessed with magic, witches are
           cursed by it. Afflicted by some hateful arcana, whether accidentally or intentionally,
           witches are twisted inside and out by its daily tortures. With grueling effort, they can
@@ -82,7 +82,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1796070960837
-      modifiedTime: 1796071300963
+      modifiedTime: 1796075222963
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
@@ -98,6 +98,66 @@ pages:
     image: {}
     text:
       format: 1
+      content: >-
+        <p>The Hexes below are presented in alphabetical
+        order.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexAbate00000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexApathy0000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexBeckonFami
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexBleeding00
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexCharm00000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexDireFamili
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexDisorient0
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexDoomward00
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexDuplicity0
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexEvilEye000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexFortune000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexGoUnseen00
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexHobble0000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexKnowing000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexMire000000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexMisfortune
+        caption=false nameStyle=h3]</p><aside class="notable"><h4 data-no-toc>Hexes and
+        Magic</h4><p>A witch casts their terrible hexes as an extension of their curse. As their
+        curses are magical in nature, their hexes are considered 0th-level spells for the purposes
+        of feature and spells, such as
+        <em>@UUID[Compendium.dnd5e.spells.Item.Ek45cBpVXvJdv1Qy]{counterspell}</em> or
+        <em>@UUID[Compendium.dnd5e.spells.Item.15Fa6q1nH27XfbR8]{dispel magic}</em>, which interact
+        with magic. Furthermore, all hexes cease while in the area of an antimagic field or similar
+        effect.</p></aside><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexObfuscate0
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexPeacebond0
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexPox0000000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexRuin000000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexScurry0000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexShriek0000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexSlumber000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexSlur000000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexTremors000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexWard000000
+        caption=false nameStyle=h3]</p>
     video:
       controls: true
       volume: 0.5
@@ -111,7 +171,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1796070966517
-      modifiedTime: 1796070966518
+      modifiedTime: 1796075164440
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
@@ -127,6 +187,30 @@ pages:
     image: {}
     text:
       format: 1
+      content: >-
+        <p>The grand hexes below are presented in alphabetical order. Unless otherwise stated, if a
+        grand hex requires an attack roll or saving throw, it uses your spell attack modifier and
+        spell save DC. Grand hex features don’t count as
+        hexes.</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexCauldron00
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexCoven00000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexDualHex000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexForcefuPer
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexHybrid0000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexPoisonAppl
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexPossession
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexWarHex0000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexWitchsBroo
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpHexWitchsHut0
+        caption=false nameStyle=h3]</p>
     video:
       controls: true
       volume: 0.5
@@ -140,7 +224,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1796070971572
-      modifiedTime: 1796070971573
+      modifiedTime: 1796075195632
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null

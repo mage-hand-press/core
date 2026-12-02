@@ -8,14 +8,12 @@ system:
       <p>At 7th level, your familiar’s attacks count as magical for the purpose of overcoming damage
       resistance and immunity to nonmagical attacks and damage. Additionally, you can choose the
       following forms for your familiar:
-      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.Hp7suLzBYlyjEEbF]{brass dragon
-      wyrmling}</strong> (can’t use its breath weapon),
-      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.iOwrzpmgsXswW0qh]{fright}</strong>,*
-      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.tuhUIaPaPjTnCTo5]{grep}</strong>,*
-      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.CqLmtKC2LZtIEgbo]{imp}</strong>,
-      or
-      <strong>@UUID[Compendium.mage-hand-press-core.actors14.Actor.v1TucKlYYfkrhoey]{quasit}</strong>.
-      The statistics for creatures marked with an asterisk can also be found in Appendix B.</p>
+      @UUID[Compendium.dnd5e.monsters.Actor.azCbLQt5LAYwTI7U]{brass dragon wyrmling} (can’t use its
+      breath weapon),
+      @UUID[Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpFright0000000]{fright},
+      @UUID[Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpGrep000000000]{grep},
+      @UUID[Compendium.dnd5e.monsters.Actor.dLQiESMsfsXijD5c]{imp}, or
+      @UUID[Compendium.dnd5e.monsters.Actor.bwtkdzavdNHISgp4]{quasit}.</p>
     chat: ''
   source:
     custom: ''
@@ -47,10 +45,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134676
-  modifiedTime: 1796074134676
+  modifiedTime: 1796255530627
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

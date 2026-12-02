@@ -16,7 +16,7 @@ system:
     page: ''
     license: ''
     rules: '2014'
-    revision: 1
+    revision: 2
   cover: null
   crewed: false
   uses:
@@ -30,7 +30,20 @@ system:
   properties: []
   identifier: feral
   activities: {}
-  advancement: {}
+  advancement:
+    8OsxURqPJ5bdhgSq:
+      name: ''
+      type: Trait
+      _id: 8OsxURqPJ5bdhgSq
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - skills:sur
+        mode: default
+      flags: {}
+      level: 1
+      hint: ''
   enchant: {}
   prerequisites:
     items: []
@@ -46,7 +59,7 @@ effects:
     disabled: false
     _id: igFrUzzfvJ661cwS
     tint: '#ffffff'
-    transfer: false
+    transfer: true
     flags: {}
     name: Feral
     description: ''
@@ -54,27 +67,22 @@ effects:
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.1.1
+      systemVersion: 6.1.2
       createdTime: 1796074176465
-      modifiedTime: 1796074176465
+      modifiedTime: 1796252764483
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    img: icons/magic/defensive/shield-barrier-blue.webp
+    img: icons/magic/nature/wolf-paw-glow-small-purple-teal.webp
     type: base
     system:
       changes:
-        - key: system.attributes.ac.calc
-          value: custom
-          priority: null
-          type: override
-          phase: initial
-          _id: Ys6eyE34gEA9hgvA
-          conditions: '{}'
-          replacement: ''
-        - key: system.attributes.ac.formula
-          value: 12 + @abilities.dex.mod
+        - key: system.attributes.ac.formulas
+          value:
+            formula: 12 + @abilities.dex.mod
+            armored: false
+            shielded: false
           priority: null
           type: add
           phase: initial
@@ -105,10 +113,10 @@ effects:
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176465
-  modifiedTime: 1796074176466
+  modifiedTime: 1796252748076
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

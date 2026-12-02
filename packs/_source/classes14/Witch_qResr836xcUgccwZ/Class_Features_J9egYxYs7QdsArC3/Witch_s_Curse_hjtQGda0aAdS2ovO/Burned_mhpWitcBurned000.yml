@@ -16,7 +16,7 @@ system:
     page: ''
     license: ''
     rules: '2014'
-    revision: 1
+    revision: 2
   cover: null
   crewed: false
   uses:
@@ -30,71 +30,56 @@ system:
   properties: []
   identifier: burned
   activities: {}
-  advancement: {}
+  advancement:
+    QrGF4SGMo26ebFGv:
+      name: ''
+      type: Trait
+      _id: QrGF4SGMo26ebFGv
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - dr:fire
+        mode: default
+      flags: {}
+      level: 1
+      hint: ''
+    0rPk2AmoAI4uvoZw:
+      name: ''
+      type: ItemGrant
+      _id: 0rPk2AmoAI4uvoZw
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.spells.Item.eCPQuQkIabFKTl9u
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      flags: {}
+      value: {}
+      level: 1
+      hint: ''
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
     level: 1
-effects:
-  - origin: null
-    duration:
-      value: null
-      units: seconds
-      expiry: null
-      expired: false
-    disabled: false
-    _id: 8K949RFwO1kM1rBr
-    tint: '#ffffff'
-    transfer: true
-    flags: {}
-    name: Burned
-    description: ''
-    statuses: []
-    _stats:
-      coreVersion: '14.370'
-      systemId: dnd5e
-      systemVersion: 6.1.1
-      createdTime: 1796074176429
-      modifiedTime: 1796074176429
-      lastModifiedBy: magehandpress000
-      compendiumSource: null
-      duplicateSource: null
-      exportSource: null
-    img: icons/magic/defensive/shield-barrier-flaming-pentagon-teal-purple.webp
-    type: base
-    system:
-      changes:
-        - key: system.traits.dr.value
-          value: fire
-          priority: null
-          type: add
-          phase: initial
-          _id: lLfRgxUKUttJHtav
-          conditions: '{}'
-          replacement: ''
-      origin:
-        actor: null
-        behavior: null
-        effect: null
-        item: null
-        message: null
-      conditions: '{}'
-      magical: false
-      rider:
-        statuses: []
-    sort: 0
-    start: null
-    showIcon: 1
-    folder: null
-    _key: '!items.effects!mhpWitcBurned000.8K949RFwO1kM1rBr'
+effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176429
-  modifiedTime: 1796074176429
+  modifiedTime: 1796252631612
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

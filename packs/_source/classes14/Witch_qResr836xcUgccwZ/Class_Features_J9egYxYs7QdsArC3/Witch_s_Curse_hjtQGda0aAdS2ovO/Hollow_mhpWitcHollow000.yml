@@ -35,7 +35,7 @@ system:
       activation:
         type: ''
         value: null
-        condition: ''
+        condition: when you or your familiar reduces a hostile creature to 0 hit points
         override: false
       consumption:
         targets: []
@@ -69,10 +69,10 @@ system:
           units: ft
           stationary: false
         affects:
-          count: ''
-          type: ''
+          count: '1'
+          type: creature
           choice: false
-          special: ''
+          special: you or your familiar
         prompt: true
         override: false
       uses:
@@ -87,21 +87,25 @@ system:
           - temphp
         custom:
           enabled: true
-          formula: '@abilities.cha.mod + @classes.witch.levels'
+          formula: max(1, @abilities.cha.mod + @classes.witch.levels)
         scaling:
           mode: whole
           number: null
           formula: ''
         modifiers: []
-      img: null
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   advancement: {}
   identifier: hollow
   enchant: {}
@@ -113,10 +117,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176504
-  modifiedTime: 1796074176504
+  modifiedTime: 1796253027117
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

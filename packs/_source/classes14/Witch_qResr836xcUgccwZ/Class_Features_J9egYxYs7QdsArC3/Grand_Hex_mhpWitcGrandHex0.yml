@@ -6,15 +6,8 @@ system:
   description:
     value: >-
       <p>By 11th level, you have perfected deeply malevolent forms of magic. You learn one grand
-      hex, and you learn another at 13th, 15th, and 18th level. Grand hexes are also detailed at the
-      end of the class description.</p><p></p><table><thead><tr><td colspan="2">Grand
-      Hex</td></tr></thead><tbody><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCauldron00000]{Cauldron}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpPoisonApple00]{Poison
-      Apple}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpCoven00000000]{Coven}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpPossession000]{Possession}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpDualHex000000]{Dual
-      Hex}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWarHex0000000]{War
-      Hex}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpForcefulPerso]{Forceful
-      Personality}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWitchsBroom00]{Witch’s
-      Broom}</td></tr><tr><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpHybrid0000000]{Hybrid}</td><td>@UUID[Compendium.mage-hand-press-core.classes14.Item.mhpWitchsHut0000]{Witch’s
-      Hut}</td></tr></tbody></table>
+      hex, and you learn another at 13th, 15th, and 18th level. Grand hexes are detailed at the end
+      of the class description.</p>
     chat: ''
   source:
     custom: ''
@@ -80,10 +73,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134762
-  modifiedTime: 1796074134763
+  modifiedTime: 1796255624822
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

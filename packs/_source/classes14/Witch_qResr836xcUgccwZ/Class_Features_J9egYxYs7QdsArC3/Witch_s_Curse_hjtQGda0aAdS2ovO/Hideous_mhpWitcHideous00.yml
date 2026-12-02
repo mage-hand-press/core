@@ -7,15 +7,15 @@ system:
     value: >-
       <p>Your appearance is ghastly to behold. You have proficiency in the Intimidation skill. When
       you roll initiative, you can choose one Humanoid you can see to scare. That creature must make
-      a Wisdom saving throw against your spell save DC or be frightened of you until the end of your
-      next turn.</p>
+      a Wisdom saving throw against your spell save DC or be &amp;Reference[frightened
+      apply=false]{frightened} of you until the end of your next turn.</p>
     chat: ''
   source:
     custom: ''
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   cover: null
   crewed: false
@@ -33,7 +33,7 @@ system:
       _id: dnd5eactivity000
       type: save
       activation:
-        type: special
+        type: encounter
         value: null
         condition: ''
         override: false
@@ -52,10 +52,14 @@ system:
         units: round
         special: ''
         override: false
-        expiry: null
-      effects: []
+        expiry: sourceEnd
+      effects:
+        - _id: MDOmkuHfYQREMOTE
+          uuid: Compendium.dnd5e.effects.ActiveEffect.OpCz3oGBfDZfxAlt
+          level: {}
+          onSave: false
       range:
-        units: self
+        units: any
         special: ''
         override: false
       target:
@@ -72,7 +76,7 @@ system:
           count: '1'
           type: creature
           choice: false
-          special: ''
+          special: Humanoid
         prompt: true
         override: false
       uses:
@@ -89,16 +93,34 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
-  advancement: {}
+      name: ''
+  advancement:
+    Hh3ZMdTVJEKX1ygC:
+      name: ''
+      type: Trait
+      _id: Hh3ZMdTVJEKX1ygC
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - skills:itm
+        mode: default
+      flags: {}
+      level: 1
+      hint: ''
   identifier: hideous
   enchant: {}
   prerequisites:
@@ -109,10 +131,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176486
-  modifiedTime: 1796074176486
+  modifiedTime: 1796253032469
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

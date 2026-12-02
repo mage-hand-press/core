@@ -1,0 +1,58 @@
+name: Witch Familiar
+img: icons/creatures/mammals/cat-hunched-glowing-red.webp
+system:
+  origin:
+    item: Compendium.mage-hand-press-core.classes14.Item.mhpWitcFamiliar0
+    actor: null
+    behavior: null
+    effect: null
+    message: null
+  changes:
+    - key: save
+      type: dnd5e.bonus
+      value: '@prof'
+      phase: initial
+      _id: ZJECZsD6ir0XajQ5
+      conditions: '{}'
+      replacement: ''
+      priority: null
+    - key: damage
+      type: dnd5e.bonus
+      value: '@prof'
+      phase: initial
+      conditions: '{}'
+      replacement: ''
+      priority: null
+      _id: RB6ARFReuu7IYf3p
+  conditions: '{}'
+  magical: false
+  rider:
+    statuses: []
+transfer: false
+_id: qU00UGl86sAJFW0V
+type: base
+disabled: false
+start: null
+duration:
+  value: null
+  units: seconds
+  expiry: null
+  expired: false
+description: ''
+origin: null
+tint: '#ffffff'
+statuses: []
+showIcon: 1
+folder: bGQsp0FV3L2uoaPt
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  createdTime: 1796255425171
+  modifiedTime: 1796255425171
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+sort: 0
+_key: '!effects!qU00UGl86sAJFW0V'

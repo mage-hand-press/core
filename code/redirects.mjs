@@ -4,18 +4,21 @@
 export function initialize() {
 	Object.assign(CONFIG.compendium.uuidRedirects, base);
 
-// 	const alchemist = game.modules.get("mage-hand-press-complete-alchemist")?.active;
-// 	const gunslinger = game.modules.get("mage-hand-press-complete-gunslinger")?.active;
-// 	const valdas = game.modules.get("mage-hand-press-valdas-spire-of-secrets")?.active;
-// 	const warmage = game.modules.get("mage-hand-press-complete-warmage")?.active;
-//
-// 	if ( alchemist ) Object.assign(CONFIG.compendium.uuidRedirects, alchemistBomb);
-// 	else if ( valdas ) Object.assign(CONFIG.compendium.uuidRedirects, valdasBomb);
-//
-// 	if ( gunslinger ) Object.assign(CONFIG.compendium.uuidRedirects, gunslingerFirearms);
-// 	else if ( valdas ) Object.assign(CONFIG.compendium.uuidRedirects, valdasFirearms);
-//
-// 	if ( !warmage && valdas ) Object.assign(CONFIG.compendium.uuidRedirects, valdasCantrips);
+	const alchemist = game.modules.get("mage-hand-press-complete-alchemist")?.active;
+	const gunslinger = game.modules.get("mage-hand-press-complete-gunslinger")?.active;
+	const valdas = game.modules.get("mage-hand-press-valdas-spire-of-secrets")?.active;
+	const warmage = game.modules.get("mage-hand-press-complete-warmage")?.active;
+	const witch = game.modules.get("mage-hand-press-complete-witch")?.active;
+
+	if ( alchemist ) Object.assign(CONFIG.compendium.uuidRedirects, alchemistBomb);
+	else if ( valdas ) Object.assign(CONFIG.compendium.uuidRedirects, valdasBomb);
+
+	if ( gunslinger ) Object.assign(CONFIG.compendium.uuidRedirects, gunslingerFirearms);
+	else if ( valdas ) Object.assign(CONFIG.compendium.uuidRedirects, valdasFirearms);
+
+	if ( !warmage && valdas ) Object.assign(CONFIG.compendium.uuidRedirects, valdasCantrips);
+
+	if ( !witch && valdas ) Object.assign(CONFIG.compendium.uuidRedirects, valdasFamiliars);
 }
 
 const base = {
@@ -397,6 +400,20 @@ const valdasBomb = {
 
 const valdasCantrips = {
 	"Compendium.mage-hand-press-complete-warmage.spells14": "Compendium.mage-hand-press-valdas-spire-of-secrets.spells14"
+};
+
+const valdasFamiliars = {
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpDeathSnail000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpDeathSnail000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpFlyingBook000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpFlyingBook000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpFright0000000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpFright0000000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpGrep000000000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpGrep000000000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpMock000000000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpMock000000000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpMoonJelly0000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpMoonJelly0000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpPetRock000000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpPetRock000000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpRagDoll000000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpRagDoll000000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpTinSoldier000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpTinSoldier000",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpWinterWolfPup": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpWinterWolfPup",
+	"Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpYarnGolem0000": "Compendium.mage-hand-press-valdas-spire-of-secrets.bestiary14.Actor.mhpYarnGolem0000"
 };
 
 const valdasFirearms = {

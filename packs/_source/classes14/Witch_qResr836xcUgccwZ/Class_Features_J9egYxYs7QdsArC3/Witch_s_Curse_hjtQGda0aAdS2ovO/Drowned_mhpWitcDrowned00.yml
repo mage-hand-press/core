@@ -14,7 +14,7 @@ system:
     page: ''
     license: ''
     rules: '2014'
-    revision: 1
+    revision: 2
   cover: null
   crewed: false
   uses:
@@ -52,21 +52,21 @@ effects:
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.1.1
+      systemVersion: 6.1.2
       createdTime: 1796074176444
-      modifiedTime: 1796074176444
+      modifiedTime: 1796252682933
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    img: icons/magic/nature/wolf-paw-glow-large-green.webp
+    img: icons/magic/water/bubbles-air-water-pink.webp
     type: base
     system:
       changes:
-        - key: system.attributes.movement.swim
-          value: 30
+        - key: system.attributes.movement.speeds.swim
+          value: '@attributes.movement.speed'
           priority: null
-          type: add
+          type: upgrade
           phase: initial
           _id: 5nCWI7pzL87JyWJ7
           conditions: '{}'
@@ -89,10 +89,10 @@ effects:
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176444
-  modifiedTime: 1796074176444
+  modifiedTime: 1796252689374
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
