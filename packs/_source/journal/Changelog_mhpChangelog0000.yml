@@ -339,6 +339,68 @@ pages:
       duplicateSource: null
       exportSource: null
     _key: '!journal.pages!mhpChangelog0000.ggJj0Hyve1dvkLTW'
+  - sort: -600000
+    name: Version 2.3.0
+    type: text
+    _id: mhpVersion230000
+    system: {}
+    title:
+      show: false
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: >-
+        <h3 data-no-toc>Version 2.3.0</h3><ul><li><p>[<a
+        href="https://github.com/mage-hand-press/premium-content/issues/65" title="Implement Witch
+        base class">#65</a>] Implemented Witch base class</p><ul><li><p>Added starting
+        equipment</p></li><li><p>Moved Hexes, Witch's Curse, &amp; Grand Hex advancement into
+        feature</p></li><li><p>Converted hexes to features rather than spells</p></li><li><p>Updated
+        Witch's Curses</p><ul><li><p>Added advancement to Witch's Curses when possible rather than
+        AEs</p></li><li><p>Changed Drowned AE to set Swim speed equal to
+        walking</p></li><li><p>Adjusted AC formula in Feral to not allow armor or
+        shield</p></li><li><p>Added AE and End of Next Turn expiry to Hideous
+        activity</p></li><li><p>Added Modify Item advancement to Infested to modify
+        Familiar</p></li><li><p>Added immunity to Dehydration &amp; Malnutrition to
+        Starving</p></li><li><p>Added initiative bonus to Visions</p></li><li><p>Added AE with
+        telepathy range to Whispers</p></li></ul></li><li><p>Modified Familiar to grant &amp; modify
+        Find Familiar</p></li><li><p>Added AE to Dying Curse to handle
+        disadvantage</p></li><li><p>Updated Hexes</p><ul><li><p>Added missing range &amp; targeting
+        information to various Hexes</p></li><li><p>Added duration, expiry event, &amp;
+        concentration where needed on Hexes</p></li><li><p>Added No Reactions AE to
+        Abate</p></li><li><p>Added Indifferent AE to Apathy</p></li><li><p>Added Charmed AE to
+        Charm</p></li><li><p>Added Heal activity &amp; AE to Dire Familiar</p></li><li><p>Added
+        Frightened AE to Evil Eye</p></li><li><p>Added Advantage on Saves AE to
+        Fortune</p></li><li><p>Added Invisible AE to Go Unseen</p></li><li><p>Added speed AE to
+        Hobble</p></li><li><p>Added Insight Advantage AE to Knowing</p></li><li><p>Added Difficult
+        Terrain region behavior to Mire</p></li><li><p>Added Check activity to
+        Peacebond</p></li><li><p>Added Poisoned AE to Pox</p></li><li><p>Added AC AE to
+        Ruin</p></li><li><p>Fixed activation cost of Shriek</p></li><li><p>Added Unconscious AE to
+        Slumber</p></li><li><p>Added Slurred AE to Slur</p></li><li><p>Added Prone AE to
+        Tremors</p></li><li><p>Added Warded AE to Ward</p></li></ul></li><li><p>Updated Grand
+        Hexes</p><ul><li><p>Added ASI Advancement to Forceful Personality, effect to increase max
+        Charisma score</p></li><li><p>Changed Hybrid to use Transform activity</p></li><li><p>Added
+        self-Enchant activity to Poison Apple &amp; special Poisoned AE</p></li><li><p>Added Enchant
+        activity to Witch's Broom, condition to flying AE</p></li><li><p>Added Summon activity to
+        Witch's Hut</p></li></ul></li></ul></li></ul>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    category: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796259668205
+      modifiedTime: 1796259846682
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpChangelog0000.mhpVersion230000'
 folder: null
 categories: []
 sort: 0
