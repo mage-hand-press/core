@@ -16,7 +16,7 @@ system:
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -31,6 +31,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -41,22 +42,35 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
-      effects: []
+        expiry: sourceEnd
+        value: '1'
+      effects:
+        - _id: w4Epj6YLxPQw1KCA
+          uuid: null
+          onSave: false
+          level:
+            min: null
+            max: null
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '60'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '1'
+          special: ''
         override: false
       uses:
         spent: 0
@@ -72,15 +86,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: apathy
   requirements: Witch
   prerequisites:
@@ -93,14 +112,60 @@ system:
   advancement: {}
   crewed: false
   enchant: {}
-effects: []
+effects:
+  - name: Indifferent
+    img: icons/magic/control/energy-stream-link-large-teal.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpHexApathy0000
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: w4Epj6YLxPQw1KCA
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>You are indifferent toward one creature of the Witch’s choice that you are hostile toward.
+      This indifference ends if you are attacked or harmed by he creature to which you are
+      indifferent.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796256131039
+      modifiedTime: 1796256177738
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexApathy0000.w4Epj6YLxPQw1KCA'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167667
-  modifiedTime: 1796074167668
+  modifiedTime: 1796256656034
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

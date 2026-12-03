@@ -8,8 +8,7 @@ system:
       <p>As an action, you can create an illusory duplicate of yourself composed of shadowstuff to
       confuse your enemies. When a creature attacks you, roll any die. On an odd number, the attack
       strikes the duplicate and misses, regardless of its roll, and the hex ends. On an even number,
-      the attack targets you as normal. This effect lasts until the end of your next
-      turn.</p><p></p><p>[[/r 1d20]] [[/r 1d12]] [[/r 1d10]] [[/r 1d8]] [[/r 1d6]] [[/r 1d4]]</p>
+      the attack targets you as normal. This effect lasts until the end of your next turn.</p>
     chat: ''
   source:
     custom: ''
@@ -31,6 +30,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -41,41 +41,49 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
+        expiry: sourceEnd
+        value: '1'
       effects: []
       range:
         units: self
         override: false
+        special: ''
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: ''
         override: false
       uses:
         spent: 0
         max: ''
         recovery: []
       roll:
-        formula: ''
+        formula: 1d20
         name: ''
         prompt: false
         visible: false
-      img: null
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: duplicity
   type:
     value: class
@@ -92,10 +100,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167791
-  modifiedTime: 1796074167792
+  modifiedTime: 1796256719951
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

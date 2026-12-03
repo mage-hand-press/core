@@ -30,70 +30,78 @@ system:
   properties:
     - mgc
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
-      type: utility
+    LWbrlJbrXNNCyMMk:
+      type: enchant
+      name: ''
+      _id: LWbrlJbrXNNCyMMk
+      img: ''
+      sort: 100000
       activation:
         type: action
-        value: 1
-        condition: ''
         override: false
+        condition: ''
+      behaviors: []
       consumption:
-        targets: []
         scaling:
           allowed: false
-          max: ''
         spellSlot: true
+        targets: []
       description:
+        value: ''
         chatFlavor: ''
-        value: ''
       duration:
-        concentration: false
-        value: ''
         units: inst
-        special: ''
-        override: false
         expiry: null
-      effects: []
-      range:
-        units: self
-        special: ''
+        concentration: false
         override: false
+      effects:
+        - _id: RunmTqRCZyCTfUOF
+          uuid: null
+          level:
+            min: null
+            max: null
+          riders:
+            activity: []
+            effect:
+              - tBl80qgbPFivzanU
+            item: []
+      flags: {}
+      range:
+        units: touch
+        override: false
+        special: ''
       target:
         template:
-          count: ''
           contiguous: false
-          type: ''
-          size: ''
-          width: ''
-          height: ''
-          units: ft
           stationary: false
-        affects:
-          count: ''
+          units: ft
           type: ''
+        affects:
           choice: false
+          type: object
+          count: '1'
           special: ''
-        prompt: true
         override: false
+        prompt: true
       uses:
         spent: 0
-        max: ''
         recovery: []
-      roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
-      img: null
-      sort: 0
-      flags: {}
+        max: ''
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
-        requireMagic: false
-      behaviors: []
+        requireMagic: true
+        identifier: ''
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories: []
+        properties: []
+        type: ''
   advancement: {}
   identifier: witchs-broom
   enchant: {}
@@ -108,7 +116,7 @@ effects:
       units: seconds
       expiry: null
       expired: false
-    disabled: true
+    disabled: false
     _id: tBl80qgbPFivzanU
     tint: '#ffffff'
     transfer: true
@@ -119,9 +127,9 @@ effects:
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.1.1
+      systemVersion: 6.1.2
       createdTime: 1796074160024
-      modifiedTime: 1796074160024
+      modifiedTime: 1796259053945
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -130,10 +138,10 @@ effects:
     type: base
     system:
       changes:
-        - key: system.attributes.movement.fly
+        - key: system.attributes.movement.speeds.fly
           value: 60
           priority: null
-          type: add
+          type: upgrade
           phase: initial
           _id: qc8ub9B7hQfwWx4v
           conditions: '{}'
@@ -144,7 +152,18 @@ effects:
         effect: null
         item: null
         message: null
-      conditions: '{}'
+      conditions: |-
+        [{
+          "o": "NOT",
+          "v": {
+            "k": "attributes.ac.equippedArmor.system.type.value",
+            "o": "in",
+            "v": ["medium", "heavy"]
+          }
+        }, {
+          "k": "attributes.ac.equippedShield",
+          "o": "empty"
+        }]
       magical: false
       rider:
         statuses: []
@@ -153,13 +172,61 @@ effects:
     showIcon: 1
     folder: null
     _key: '!items.effects!mhpHexWitchsBroo.tBl80qgbPFivzanU'
-flags: {}
+  - type: enchantment
+    name: Witch's Broom
+    img: icons/tools/hand/broom-straw-brown.webp
+    disabled: true
+    transfer: false
+    _id: RunmTqRCZyCTfUOF
+    system:
+      changes: []
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      magical: true
+      rider:
+        activities: []
+        effects: []
+        items: []
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796258941548
+      modifiedTime: 1796258941548
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexWitchsBroo.RunmTqRCZyCTfUOF'
+flags:
+  dnd5e:
+    riders:
+      effect:
+        - tBl80qgbPFivzanU
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074160024
-  modifiedTime: 1796074160025
+  modifiedTime: 1796258954549
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

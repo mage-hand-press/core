@@ -13,7 +13,7 @@ system:
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -26,8 +26,9 @@ system:
       _id: dnd5eactivity000
       type: utility
       activation:
-        type: action
+        type: bonus
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -46,14 +47,21 @@ system:
       range:
         units: self
         override: false
+        special: ''
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: radius
+          size: '5'
+          count: ''
         affects:
           choice: false
+          type: creature
+          count: ''
+          special: Large or smaller
         override: false
       uses:
         spent: 0
@@ -64,15 +72,19 @@ system:
         name: ''
         prompt: false
         visible: false
-      img: null
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: shriek
   requirements: Witch
   prerequisites:
@@ -89,10 +101,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074168004
-  modifiedTime: 1796074168004
+  modifiedTime: 1796257831567
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

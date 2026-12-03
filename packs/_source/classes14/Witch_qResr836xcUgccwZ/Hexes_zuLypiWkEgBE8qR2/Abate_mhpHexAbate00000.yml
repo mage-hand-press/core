@@ -14,7 +14,7 @@ system:
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -29,6 +29,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -39,22 +40,35 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
-      effects: []
+        expiry: sourceEnd
+        value: '1'
+      effects:
+        - _id: oBKejcUTFRREMOTE
+          uuid: Compendium.dnd5e.effects.ActiveEffect.tZuPpkTWg8lVjxhL
+          onSave: false
+          level:
+            min: null
+            max: null
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '60'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: ''
+          special: ''
         override: false
       uses:
         spent: 0
@@ -70,15 +84,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: abate
   requirements: Witch
   prerequisites:
@@ -95,10 +114,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167654
-  modifiedTime: 1796074167654
+  modifiedTime: 1796256648147
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

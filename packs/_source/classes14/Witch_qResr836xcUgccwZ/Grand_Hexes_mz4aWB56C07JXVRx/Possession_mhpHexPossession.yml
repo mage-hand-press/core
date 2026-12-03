@@ -9,25 +9,25 @@ system:
       creature you can see within 10 feet of you in an attempt to possess it. This target must make
       a Charisma saving throw. A creature with a challenge rating greater than your witch level
       automatically succeeds on this save. On a failed save, you disappear along with your equipment
-      and the target becomes incapacitated and possessed; you gain control of its body but don’t
-      deprive the target of its awareness. While possessing the creature, you can’t be targeted by
-      any attack, spell, or other effect. You maintain your Intelligence, Wisdom, and Charisma and
-      your alignment, but otherwise use the creature’s statistics. You don’t gain access to the
-      target’s knowledge, class features, or proficiencies.</p><p>For the purposes of spells and
-      effects which can end possession, such as the spell
-      <em>@UUID[Compendium.dnd5e.spells.TkJ8Wtg1L7TZtspm]{dispel evil and good}</em>, you are
-      treated as an Undead spirit and can be banished from the target, returning to your own body,
-      which rematerializes within 5 feet of the target.</p><p>This possession lasts for 1 hour, or
-      until the body drops to 0 hit points or you are forced out by a spell or other magical effect
-      that ends possession.</p><p>Once you use this grand hex, you can’t use it again until you
-      finish a long rest.</p>
+      and the target becomes &amp;Reference[incapacitated apply=false]{incapacitated} and possessed;
+      you gain control of its body but don’t deprive the target of its awareness. While possessing
+      the creature, you can’t be targeted by any attack, spell, or other effect. You maintain your
+      Intelligence, Wisdom, and Charisma and your alignment, but otherwise use the creature’s
+      statistics. You don’t gain access to the target’s knowledge, class features, or
+      proficiencies.</p><p>For the purposes of spells and effects which can end possession, such as
+      the spell <em>@UUID[Compendium.dnd5e.spells.TkJ8Wtg1L7TZtspm]{dispel evil and good}</em>, you
+      are treated as an Undead spirit and can be banished from the target, returning to your own
+      body, which rematerializes within 5 feet of the target.</p><p>This possession lasts for 1
+      hour, or until the body drops to 0 hit points or you are forced out by a spell or other
+      magical effect that ends possession.</p><p>Once you use this grand hex, you can’t use it again
+      until you finish a long rest.</p>
     chat: ''
   source:
     custom: ''
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   cover: null
   crewed: false
@@ -55,11 +55,9 @@ system:
       consumption:
         targets:
           - type: itemUses
-            target: ''
             value: '1'
-            scaling:
-              mode: ''
-              formula: ''
+            target: ''
+            scaling: {}
         scaling:
           allowed: false
           max: ''
@@ -74,7 +72,11 @@ system:
         special: ''
         override: false
         expiry: null
-      effects: []
+      effects:
+        - _id: 13ozMYeZxkJTsovZ
+          uuid: null
+          level: {}
+          onSave: false
       range:
         value: '10'
         units: ft
@@ -94,7 +96,7 @@ system:
           count: '1'
           type: creature
           choice: false
-          special: ''
+          special: Large or smaller
         prompt: true
         override: false
       uses:
@@ -111,15 +113,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   advancement: {}
   identifier: possession
   enchant: {}
@@ -127,14 +134,58 @@ system:
     items: []
     repeatable: false
     level: null
-effects: []
+effects:
+  - name: Possessed
+    img: icons/magic/unholy/strike-body-life-soul-purple.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpHexPossession
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: 13ozMYeZxkJTsovZ
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses:
+      - incapacitated
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796258759830
+      modifiedTime: 1796258770271
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexPossession.13ozMYeZxkJTsovZ'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074159989
-  modifiedTime: 1796074159989
+  modifiedTime: 1796258777858
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

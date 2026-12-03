@@ -6,14 +6,15 @@ system:
   description:
     value: >-
       <p>As an action, choose one creature you can see within 5 feet of you to make a Constitution
-      saving throw. On a failed save, the target is poisoned until the end of your next turn.</p>
+      saving throw. On a failed save, the target is &amp;Reference[poisoned apply=false]{poisoned}
+      until the end of your next turn.</p>
     chat: ''
   source:
     custom: ''
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -28,6 +29,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -38,22 +40,33 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
-      effects: []
+        expiry: sourceEnd
+        value: '1'
+      effects:
+        - _id: prE9RjmGsjREMOTE
+          uuid: Compendium.dnd5e.effects.ActiveEffect.wAnw5y4atBxNJHUP
+          level: {}
+          onSave: false
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '5'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '1'
+          special: ''
         override: false
       uses:
         spent: 0
@@ -69,15 +82,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: pox
   requirements: Witch
   prerequisites:
@@ -94,10 +112,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167955
-  modifiedTime: 1796074167955
+  modifiedTime: 1796257825618
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

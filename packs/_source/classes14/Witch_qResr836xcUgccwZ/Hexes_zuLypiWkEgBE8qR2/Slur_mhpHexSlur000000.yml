@@ -8,14 +8,14 @@ system:
       <p>As an action, choose one creature you can see within 60 feet of you to make a Charisma
       saving throw. On a failed save, the target can’t speak coherently until the end of your next
       turn. If the creature attempts to cast a spell that requires a verbal component, it must roll
-      [[/r 1d20]]. On an odd roll, the casting fails.</p>
+      1d20. On an odd roll, the casting fails.</p>
     chat: ''
   source:
     custom: ''
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -30,6 +30,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -40,22 +41,33 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
-      effects: []
+        expiry: sourceEnd
+        value: '1'
+      effects:
+        - _id: LNEDu2E4HNIWInbC
+          uuid: null
+          level: {}
+          onSave: false
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '60'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '1'
+          special: ''
         override: false
       uses:
         spent: 0
@@ -71,15 +83,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: slur
   requirements: Witch
   prerequisites:
@@ -92,14 +109,59 @@ system:
   advancement: {}
   crewed: false
   enchant: {}
-effects: []
+effects:
+  - name: Slurred
+    img: icons/magic/air/wind-vortex-swirl-purple.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpHexSlur000000
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: LNEDu2E4HNIWInbC
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>You can’t speak coherently. If you attempt to cast a spell that requires a verbal
+      component, you must roll [[/r 1d20]]. On an odd roll, the casting fails.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796257684003
+      modifiedTime: 1796257725804
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexSlur000000.LNEDu2E4HNIWInbC'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074168038
-  modifiedTime: 1796074168039
+  modifiedTime: 1796257837585
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

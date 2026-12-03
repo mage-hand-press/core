@@ -6,16 +6,16 @@ system:
   description:
     value: >-
       <p>As an action, choose one creature you can see within 60 feet of you to make a Strength
-      saving throw. On a failed save, the target’s speed is reduced to 10 feet until the end of your
-      next turn. If the creature is flying, it falls, unless it has the ability to hover or it is
-      being held aloft by magic.</p>
+      saving throw. On a failed save, the target’s &amp;Reference[speed]{speed} is reduced to 10
+      feet until the end of your next turn. If the creature is flying, it falls, unless it has the
+      ability to hover or it is being held aloft by magic.</p>
     chat: ''
   source:
     custom: ''
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -30,6 +30,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -40,22 +41,33 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
-      effects: []
+        expiry: sourceEnd
+        value: '1'
+      effects:
+        - _id: SZyIzW1HtGel4Kvb
+          uuid: null
+          level: {}
+          onSave: false
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '60'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '1'
+          special: ''
         override: false
       uses:
         spent: 0
@@ -71,15 +83,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: hobble
   requirements: Witch
   prerequisites:
@@ -92,14 +109,65 @@ system:
   advancement: {}
   crewed: false
   enchant: {}
-effects: []
+effects:
+  - name: Hobbled
+    img: icons/skills/melee/blade-tips-triple-bent-white.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpHexHobble0000
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.movement.speeds.walk
+          type: downgrade
+          value: 10
+          phase: initial
+          _id: Tsku6Rs1PV7PNNIZ
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: SZyIzW1HtGel4Kvb
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796256891858
+      modifiedTime: 1796256904187
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexHobble0000.SZyIzW1HtGel4Kvb'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167856
-  modifiedTime: 1796074167856
+  modifiedTime: 1796257813468
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

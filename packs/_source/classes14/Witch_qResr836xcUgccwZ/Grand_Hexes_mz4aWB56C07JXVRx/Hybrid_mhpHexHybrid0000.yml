@@ -7,19 +7,19 @@ system:
     value: >-
       <p>As a bonus action, if your familiar is within 5 feet of you, you can meld with it,
       transforming into a magical hybrid. For the next minute, you gain the following
-      benefits:</p><ul><li>You gain temporary hit points equal to your familiar’s hit
-      points.</li><li>Your AC equals 10 + your Dexterity modifier + your Charisma modifier, as long
-      as you aren’t wielding a shield. You can use this calculation to determine your AC if the
-      armor you wear would leave you with a lower AC.</li><li>You gain two
-      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpHybridorMelee]{natural melee weapons},
-      corresponding to your familiar’s attacks. You are proficient with these weapons, and use
-      Charisma for their attack and damage rolls. On a hit, these natural weapons deal 1d10
-      bludgeoning, piercing, or slashing damage (your choice).</li><li>You can attack twice, instead
-      of once, when you take the Attack action on your turn. You ignore this benefit if you already
-      have a feature, like Extra Attack, that gives you extra attacks.</li><li>You can use any
-      action or movement your familiar possesses.</li></ul><p>This transformation lasts for 1 minute
-      or until you dismiss it on your turn (no action required). When it ends, your familiar is
-      dismissed, and you can’t summon it again until you finish a short or long rest.</p>
+      benefits:</p><ul><li><p>You gain temporary hit points equal to your familiar’s hit
+      points.</p></li><li><p>Your AC equals 10 + your Dexterity modifier + your Charisma modifier,
+      as long as you aren’t wielding a shield. You can use this calculation to determine your AC if
+      the armor you wear would leave you with a lower AC.</p></li><li><p>You gain two natural melee
+      weapons, corresponding to your familiar’s attacks. You are proficient with these weapons, and
+      use Charisma for their attack and damage rolls. On a hit, these natural weapons deal 1d10
+      bludgeoning, piercing, or slashing damage (your choice).</p></li><li><p>You can attack twice,
+      instead of once, when you take the &amp;Reference[Attack] action on your turn. You ignore this
+      benefit if you already have a feature, like Extra Attack, that gives you extra
+      attacks.</p></li><li><p>You can use any action or movement your familiar
+      possesses.</p></li></ul><p>This transformation lasts for 1 minute or until you dismiss it on
+      your turn (no action required). When it ends, your familiar is dismissed, and you can’t summon
+      it again until you finish a short or long rest.</p>
     chat: ''
   source:
     custom: ''
@@ -43,77 +43,158 @@ system:
   properties:
     - mgc
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
-      type: utility
+    Mn9zPAnEkcSUnMog:
+      type: transform
+      name: Meld
+      _id: Mn9zPAnEkcSUnMog
+      img: ''
+      sort: 100000
       activation:
         type: bonus
-        value: 1
-        condition: ''
         override: false
+        condition: ''
+      behaviors: []
       consumption:
-        targets:
-          - type: itemUses
-            target: ''
-            value: '1'
-            scaling:
-              mode: ''
-              formula: ''
         scaling:
           allowed: false
-          max: ''
         spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
       description:
-        chatFlavor: ''
         value: ''
+        chatFlavor: ''
       duration:
-        concentration: false
-        value: '1'
         units: minute
-        special: ''
-        override: false
         expiry: null
-      effects: []
-      range:
-        value: '5'
-        units: ft
-        special: ''
+        concentration: false
         override: false
+        value: '1'
+      effects:
+        - _id: JzV8plunTVXWxWjn
+          uuid: null
+          level: {}
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
       target:
         template:
-          count: ''
           contiguous: false
-          type: ''
-          size: ''
-          width: ''
-          height: ''
-          units: ft
           stationary: false
-        affects:
-          count: ''
+          units: ft
           type: ''
+        affects:
           choice: false
+          type: self
           special: ''
-        prompt: true
         override: false
+        prompt: true
       uses:
         spent: 0
-        max: ''
         recovery: []
-      roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
-      img: null
-      sort: 0
-      flags: {}
+        max: ''
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
+      profiles: []
+      settings: null
+      transform:
+        customize: false
+        formless: true
+        mode: form
+        preset: ''
+    H7c2WS0XQcKi4JW3:
+      type: attack
+      name: ''
+      _id: H7c2WS0XQcKi4JW3
+      img: ''
+      sort: 200000
+      activation:
+        type: action
+        override: false
+        condition: ''
       behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '5'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      attack:
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+        ability: cha
+        bonus: ''
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - custom:
+              enabled: false
+              formula: ''
+            number: 1
+            denomination: 10
+            bonus: '@mod'
+            modifiers: []
+            types:
+              - bludgeoning
+              - piercing
+              - slashing
+            scaling:
+              number: 1
   advancement: {}
   identifier: hybrid
   enchant: {}
@@ -122,72 +203,66 @@ system:
     repeatable: false
     level: null
 effects:
-  - origin: null
-    duration:
-      value: 10
-      units: rounds
-      expiry: turnStart
-      expired: false
-    disabled: true
-    _id: pufz8mTxYd8B3mgY
-    tint: '#ffffff'
-    transfer: true
-    flags: {}
-    name: Hybrid
-    description: ''
-    statuses: []
-    _stats:
-      coreVersion: '14.370'
-      systemId: dnd5e
-      systemVersion: 6.1.1
-      createdTime: 1796074159944
-      modifiedTime: 1796074159944
-      lastModifiedBy: magehandpress000
-      compendiumSource: null
-      duplicateSource: null
-      exportSource: null
-    img: icons/magic/defensive/shield-barrier-blue.webp
-    type: base
+  - name: Hybrid Form
+    img: icons/creatures/abilities/wolf-heads-swirl-purple.webp
     system:
-      changes:
-        - key: system.attributes.ac.calc
-          value: custom
-          priority: null
-          type: override
-          phase: initial
-          _id: RoFPeq6BmlqY4Ats
-          conditions: '{}'
-          replacement: ''
-        - key: system.attributes.ac.formula
-          value: 10 + @abilities.dex.mod + @abilities.cha.mod
-          priority: null
-          type: add
-          phase: initial
-          _id: TSiN94cJwI3ufSvD
-          conditions: '{}'
-          replacement: ''
       origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpHexHybrid0000
         actor: null
         behavior: null
         effect: null
-        item: null
         message: null
+      changes:
+        - key: system.attributes.ac.formulas
+          type: add
+          value:
+            formula: 10 + @abilities.dex.mod + @abilities.cha.mod
+            shielded: false
+          phase: initial
+          _id: bmxpogmhzT7NZAKK
+          conditions: '{}'
+          replacement: ''
+          priority: null
       conditions: '{}'
       magical: false
       rider:
         statuses: []
-    sort: 0
+    transfer: false
+    _id: JzV8plunTVXWxWjn
+    type: base
+    disabled: false
     start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
     showIcon: 1
     folder: null
-    _key: '!items.effects!mhpHexHybrid0000.pufz8mTxYd8B3mgY'
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796258334898
+      modifiedTime: 1796258371051
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexHybrid0000.JzV8plunTVXWxWjn'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074159944
-  modifiedTime: 1796074159945
+  modifiedTime: 1796258424140
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

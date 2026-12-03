@@ -9,17 +9,15 @@ system:
       maximum and current hit points are increased by an amount equal to twice your witch level, and
       it gains a bonus to its damage rolls equal to your Charisma modifier.</p><p>You can cast other
       hexes while this hex is in effect. Once you cast this hex, you can’t cast it again until your
-      familiar is dismissed, or until its duration expires.</p><p>You must have the
-      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFamiliar00000]{Familiar} feature to
-      choose this hex.</p><p></p><p><em><strong>*Foundry Note:</strong> The user will have to update
-      the hit points and the damage bonus of the familiar manually.</em></p>
+      familiar is dismissed, or until its duration expires.</p><p>You must have the Familiar feature
+      to choose this hex.</p>
     chat: ''
   source:
     custom: ''
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -28,62 +26,85 @@ system:
   properties:
     - mgc
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
-      type: utility
+    QwUE7lu0JpbTmVk8:
+      type: heal
+      name: ''
+      _id: QwUE7lu0JpbTmVk8
+      img: ''
+      sort: 0
       activation:
         type: action
         override: false
+        condition: ''
+      behaviors: []
       consumption:
-        targets: []
         scaling:
           allowed: false
-          max: ''
         spellSlot: true
+        targets: []
       description:
-        chatFlavor: ''
         value: ''
+        chatFlavor: ''
       duration:
-        units: inst
-        concentration: false
-        override: false
+        units: minute
         expiry: null
-      effects: []
+        concentration: true
+        override: false
+        value: '1'
+      effects:
+        - _id: EOcnG4cLRER7JEH7
+          uuid: null
+          level:
+            min: null
+            max: null
+      flags: {}
       range:
         units: self
         override: false
+        special: ''
       target:
-        prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '1'
+          special: your familiar
         override: false
+        prompt: true
       uses:
         spent: 0
-        max: ''
         recovery: []
-      roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
-      img: null
-      sort: 0
-      flags: {}
+        max: ''
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
-      behaviors: []
+        identifier: ''
+      healing:
+        types:
+          - maximum
+        custom:
+          enabled: true
+          formula: 2 * @classes.witch.levels
+        modifiers: []
+        scaling:
+          number: 1
+        number: null
+        denomination: null
+        bonus: ''
   identifier: dire-familiar
   requirements: Witch
   prerequisites:
     level: null
-    items: []
+    items:
+      - feat:familiar
     repeatable: false
   type:
     value: class
@@ -91,14 +112,65 @@ system:
   advancement: {}
   crewed: false
   enchant: {}
-effects: []
+effects:
+  - name: Dire Familiar
+    img: icons/magic/nature/wolf-paw-glow-large-purple-teal.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpHexDireFamili
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: damage
+          type: dnd5e.bonus
+          value: '@abilities.cha.mod'
+          phase: initial
+          _id: Nuj4vb6WLp05isNd
+          conditions: '{}'
+          replacement: origin
+          priority: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: EOcnG4cLRER7JEH7
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796256396721
+      modifiedTime: 1796256418839
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexDireFamili.EOcnG4cLRER7JEH7'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167740
-  modifiedTime: 1796074167740
+  modifiedTime: 1796256436969
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

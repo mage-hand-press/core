@@ -6,16 +6,17 @@ system:
   description:
     value: >-
       <p>As an action, choose one creature you can see within 60 feet of you to make a Wisdom saving
-      throw. On a failed save, the target falls unconscious until it takes damage, or until the end
-      of your next turn. Undead, creatures that are immune to being charmed, and creatures whose
-      current hit points are greater than five times your witch level are immune to this effect.</p>
+      throw. On a failed save, the target falls &amp;Reference[unconscious apply=false]{unconscious}
+      until it takes damage, or until the end of your next turn. Undead, creatures that are immune
+      to being &amp;Reference[charmed apply=false]{charmed}, and creatures whose current hit points
+      are greater than five times your witch level are immune to this effect.</p>
     chat: ''
   source:
     custom: ''
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -30,6 +31,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -40,22 +42,33 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
-      effects: []
+        expiry: sourceEnd
+        value: '1'
+      effects:
+        - _id: V2PFJeOxGYREMOTE
+          uuid: Compendium.dnd5e.effects.ActiveEffect.HjLkxDzLNBogspf9
+          level: {}
+          onSave: false
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '60'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '1'
+          special: ''
         override: false
       uses:
         spent: 0
@@ -71,66 +84,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
-    dnd5eactivity300:
-      _id: dnd5eactivity300
-      type: utility
-      activation:
-        type: action
-        override: false
-      consumption:
-        targets: []
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: true
-      description:
-        chatFlavor: ''
-        value: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-        expiry: null
-      effects: []
-      range:
-        units: self
-        override: false
-      target:
-        prompt: true
-        template:
-          contiguous: false
-          stationary: false
-          units: ft
-        affects:
-          choice: false
-        override: false
-      uses:
-        spent: 0
-        max: ''
-        recovery: []
-      roll:
-        formula: 5*@classes.witch.levels
-        name: ''
-        prompt: false
-        visible: false
-      img: null
-      sort: 0
-      flags: {}
-      visibility:
-        level: {}
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
+      name: ''
   identifier: slumber
   requirements: Witch
   prerequisites:
@@ -147,10 +114,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074168021
-  modifiedTime: 1796074168022
+  modifiedTime: 1796257834619
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

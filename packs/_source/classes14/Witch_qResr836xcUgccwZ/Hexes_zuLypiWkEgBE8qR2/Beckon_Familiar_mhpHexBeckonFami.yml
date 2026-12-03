@@ -7,9 +7,8 @@ system:
     value: >-
       <p>You can cast the <em>@UUID[Compendium.dnd5e.spells.JGT5bNqu9REL7Fuz]{find familiar}</em>
       spell as an action without expending a spell slot or material components. Once you cast this
-      spell in this way, you can’t do so again for 1 minute.</p><p>You must have the
-      @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpFamiliar00000]{Familiar} feature to
-      choose this hex.</p>
+      spell in this way, you can’t do so again for 1 minute.</p><p>You must have the Familiar
+      feature to choose this hex.</p>
     chat: ''
   source:
     custom: ''
@@ -24,63 +23,13 @@ system:
     spent: 0
   properties:
     - mgc
-  activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
-      type: utility
-      activation:
-        type: action
-        override: false
-      consumption:
-        targets: []
-        scaling:
-          allowed: false
-          max: ''
-        spellSlot: true
-      description:
-        chatFlavor: ''
-        value: ''
-      duration:
-        units: inst
-        concentration: false
-        override: false
-        expiry: null
-      effects: []
-      range:
-        units: self
-        override: false
-      target:
-        prompt: true
-        template:
-          contiguous: false
-          stationary: false
-          units: ft
-        affects:
-          choice: false
-        override: false
-      uses:
-        spent: 0
-        max: ''
-        recovery: []
-      roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
-      img: null
-      sort: 0
-      flags: {}
-      visibility:
-        level: {}
-        requireAttunement: false
-        requireIdentification: false
-        requireMagic: false
-      behaviors: []
+  activities: {}
   identifier: beckon-familiar
   requirements: Witch
   prerequisites:
     level: null
-    items: []
+    items:
+      - feat:familiar
     repeatable: false
   type:
     value: class
@@ -92,10 +41,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167687
-  modifiedTime: 1796075063424
+  modifiedTime: 1796256229591
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

@@ -113,6 +113,40 @@
 			}
 		},
 		{
+			"name": "actors24",
+			"label": "Actors (5.5e)",
+			"banner": "modules/mage-hand-press-core/assets/interface/banners/actors24.webp",
+			"type": "Actor",
+			"ownership": {
+				"PLAYER": "OBSERVER",
+				"ASSISTANT": "OWNER"
+			},
+			"system": "dnd5e",
+			"flags": {
+				"dnd5e": {
+					"rulesVersion": "modern",
+					"types": ["npc"]
+				}
+			}
+		},
+		{
+			"name": "actors14",
+			"label": "Actors (5e)",
+			"banner": "modules/mage-hand-press-core/assets/interface/banners/actors14.webp",
+			"type": "Actor",
+			"ownership": {
+				"PLAYER": "OBSERVER",
+				"ASSISTANT": "OWNER"
+			},
+			"system": "dnd5e",
+			"flags": {
+				"dnd5e": {
+					"rulesVersion": "legacy",
+					"types": ["npc"]
+				}
+			}
+		},
+		{
 			"name": "tables",
 			"label": "Roll Tables",
 			"banner": "modules/mage-hand-press-core/assets/interface/banners/tables.webp",
@@ -144,6 +178,8 @@
 				"classes14",
 				"equipment24",
 				"equipment14",
+				"actors24",
+				"actors14",
 				"tables",
 				"effects"
 			],

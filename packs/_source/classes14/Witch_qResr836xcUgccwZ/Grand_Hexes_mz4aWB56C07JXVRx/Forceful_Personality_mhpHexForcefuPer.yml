@@ -12,7 +12,7 @@ system:
     page: ''
     license: ''
     rules: '2014'
-    revision: 1
+    revision: 2
   cover: null
   crewed: false
   uses:
@@ -27,71 +27,91 @@ system:
     - mgc
   identifier: forceful-personality
   activities: {}
-  advancement: {}
+  advancement:
+    HJM89LBMKcb9dBZD:
+      name: ''
+      type: AbilityScoreImprovement
+      _id: HJM89LBMKcb9dBZD
+      configuration:
+        cap: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 2
+        locked: []
+        points: 0
+        recommendation: null
+        max: 22
+      flags: {}
+      level: 0
+      hint: ''
   enchant: {}
   prerequisites:
     items: []
     repeatable: false
     level: null
 effects:
-  - origin: null
+  - name: Forceful Personality
+    img: icons/magic/control/mouth-smile-deception-purple.webp
+    system:
+      magical: true
+      origin:
+        item: Compendium.mage-hand-press-core.classes14.Item.mhpHexForcefuPer
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.abilities.cha.max
+          type: upgrade
+          value: 22
+          phase: initial
+          _id: CGZ61lOZ5jo2iaRq
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: Al3HDiup0Typb1fx
+    disabled: false
+    start: null
     duration:
       value: null
       units: seconds
       expiry: null
       expired: false
-    disabled: false
-    _id: MFuDbdwOdEmtWJ4F
+    description: ''
+    origin: null
     tint: '#ffffff'
     transfer: true
-    flags: {}
-    name: Forceful Personality
-    description: ''
     statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.1.1
-      createdTime: 1796074159925
-      modifiedTime: 1796074159925
+      systemVersion: 6.1.2
+      createdTime: 1796258181314
+      modifiedTime: 1796258192318
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
       exportSource: null
-    img: icons/magic/control/mouth-smile-deception-purple.webp
-    type: base
-    system:
-      changes:
-        - key: system.abilities.cha.value
-          value: 2
-          priority: null
-          type: add
-          phase: initial
-          _id: B66QWNs4XEVKt50v
-          conditions: '{}'
-          replacement: ''
-      origin:
-        actor: null
-        behavior: null
-        effect: null
-        item: null
-        message: null
-      conditions: '{}'
-      magical: false
-      rider:
-        statuses: []
-    sort: 0
-    start: null
-    showIcon: 1
-    folder: null
-    _key: '!items.effects!mhpHexForcefuPer.MFuDbdwOdEmtWJ4F'
+    _key: '!items.effects!mhpHexForcefuPer.Al3HDiup0Typb1fx'
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074159925
-  modifiedTime: 1796074159925
+  modifiedTime: 1796258217634
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

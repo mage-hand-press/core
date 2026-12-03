@@ -23,7 +23,7 @@ system:
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   cover: null
   crewed: false
@@ -40,77 +40,153 @@ system:
   properties:
     - mgc
   activities:
-    dnd5eactivity000:
-      _id: dnd5eactivity000
-      type: utility
+    3yWMOv5OH9o3Snkz:
+      type: summon
+      name: ''
+      _id: 3yWMOv5OH9o3Snkz
+      img: ''
+      sort: 0
       activation:
-        type: action
-        value: 1
-        condition: ''
+        type: hour
         override: false
+        condition: ''
+        value: 24
+      behaviors: []
       consumption:
-        targets:
-          - type: itemUses
-            target: ''
-            value: '1'
-            scaling:
-              mode: ''
-              formula: ''
         scaling:
           allowed: false
-          max: ''
         spellSlot: true
+        targets: []
       description:
+        value: ''
         chatFlavor: ''
-        value: ''
       duration:
-        concentration: false
-        value: ''
-        units: inst
-        special: ''
-        override: false
+        units: disp
         expiry: null
-      effects: []
-      range:
-        value: '60'
-        units: ft
-        special: ''
+        concentration: false
         override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
       target:
         template:
-          count: ''
           contiguous: false
-          type: cube
-          size: '15'
-          width: ''
-          height: ''
-          units: ft
           stationary: false
-        affects:
-          count: ''
+          units: ft
           type: ''
+        affects:
           choice: false
-          special: ''
-        prompt: true
+          type: object
+          count: '1'
+          special: that can fit within a 15-foot cube
         override: false
+        prompt: true
       uses:
         spent: 0
-        max: ''
         recovery: []
-      roll:
-        formula: ''
-        name: ''
-        prompt: false
-        visible: false
-      img: null
-      sort: 0
-      flags: {}
+        max: ''
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
+      bonuses:
+        ac: ''
+        hd: ''
+        hp: ''
+        attackDamage: ''
+        saveDamage: ''
+        healing: ''
+      creatureSizes: []
+      creatureTypes: []
+      match:
+        attacks: false
+        disposition: true
+        proficiency: false
+        saves: false
+        ability: ''
+      profiles:
+        - count: ''
+          name: ''
+          _id: 4v4jWF1KZR57l7NU
+          uuid: Compendium.mage-hand-press-core.actors14.Actor.mhpWitchsHut0000
+          level:
+            min: null
+            max: null
+          types: []
+      summon:
+        prompt: true
+        mode: ''
+      tempHP: ''
+    ZNb8B12rh7WH114a:
+      type: teleport
+      name: ''
+      _id: ZNb8B12rh7WH114a
+      img: ''
+      sort: 100000
+      activation:
+        type: action
+        override: false
+        condition: ''
       behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '60'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: object
+          count: '1'
+          special: the structure
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      teleport:
+        override: true
+        units: ft
   advancement: {}
   identifier: witchs-hut
   enchant: {}
@@ -122,10 +198,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074160041
-  modifiedTime: 1796074160042
+  modifiedTime: 1796259413475
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

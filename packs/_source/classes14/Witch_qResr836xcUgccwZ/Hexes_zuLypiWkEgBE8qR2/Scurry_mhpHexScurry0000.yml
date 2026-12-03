@@ -36,6 +36,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -46,22 +47,30 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
+        expiry: sourceEnd
+        special: ''
+        value: '1'
       effects: []
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '30'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: object
+          count: '1'
+          special: less than 10 pounds that isn’t being worn as clothing or armor
         override: false
       uses:
         spent: 0
@@ -72,15 +81,19 @@ system:
         name: ''
         prompt: false
         visible: false
-      img: null
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: scurry
   requirements: Witch
   prerequisites:
@@ -97,10 +110,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167988
-  modifiedTime: 1796074167988
+  modifiedTime: 1796257467652
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

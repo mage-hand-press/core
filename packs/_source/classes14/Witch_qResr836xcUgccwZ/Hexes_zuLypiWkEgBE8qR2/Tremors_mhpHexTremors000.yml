@@ -6,14 +6,15 @@ system:
   description:
     value: >-
       <p>As an action, you can create a miniature earthquake. Each creature on the ground within 10
-      feet of you must succeed on a Dexterity saving throw or be knocked prone.</p>
+      feet of you must succeed on a Dexterity saving throw or be knocked &amp;Reference[prone
+      apply=false]{prone}.</p>
     chat: ''
   source:
     custom: ''
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -28,6 +29,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -42,18 +44,29 @@ system:
         concentration: false
         override: false
         expiry: null
-      effects: []
+      effects:
+        - _id: 1rGuKhNkh7REMOTE
+          uuid: Compendium.dnd5e.effects.ActiveEffect.UVtVRNlaslbMIsuH
+          level: {}
+          onSave: false
       range:
         units: self
         override: false
+        special: ''
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: radius
+          size: '10'
+          count: ''
         affects:
           choice: false
+          type: creature
+          count: ''
+          special: ''
         override: false
       uses:
         spent: 0
@@ -69,15 +82,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: tremors
   requirements: Witch
   prerequisites:
@@ -94,10 +112,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074168055
-  modifiedTime: 1796074168055
+  modifiedTime: 1796257772174
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

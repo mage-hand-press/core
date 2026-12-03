@@ -7,8 +7,7 @@ system:
     value: >-
       <p>When you cast a hex that targets one creature other than yourself, you can target two
       creatures instead. While both targets are under the effect of your hex, you gain the benefits
-      of your @UUID[Compendium.mage-hand-press-core.classes14.Item.mhpInsidiousSpel]{Insidious
-      Spell} feature against each of them.</p>
+      of your Insidious Spell feature against each of them.</p>
     chat: ''
   source:
     custom: ''
@@ -41,10 +40,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074159906
-  modifiedTime: 1796074159906
+  modifiedTime: 1796258152731
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

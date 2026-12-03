@@ -7,8 +7,7 @@ system:
     value: >-
       <p>As an action, choose one creature you can see within 60 feet of you to make a Constitution
       saving throw. On a failed save, whenever the target makes an attack roll before the end of
-      your next turn, it must roll [[/r 1d6]] and subtract the number rolled from the attack
-      roll.</p>
+      your next turn, it must roll 1d6 and subtract the number rolled from the attack roll.</p>
     chat: ''
   source:
     custom: ''
@@ -30,6 +29,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -46,16 +46,20 @@ system:
         expiry: null
       effects: []
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '60'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
         override: false
       uses:
         spent: 0
@@ -71,21 +75,27 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
     dnd5eactivity300:
       _id: dnd5eactivity300
       type: utility
       activation:
-        type: action
+        type: ''
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -104,14 +114,19 @@ system:
       range:
         units: self
         override: false
+        special: ''
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '1'
+          special: ''
         override: false
       uses:
         spent: 0
@@ -119,18 +134,22 @@ system:
         recovery: []
       roll:
         formula: 1d6
-        name: ''
+        name: Attack Roll Penalty
         prompt: false
         visible: false
-      img: null
+      img: systems/dnd5e/icons/svg/action/roll-penalty.svg
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: Penalize Roll
   identifier: disorient
   requirements: Witch
   prerequisites:
@@ -147,10 +166,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167757
-  modifiedTime: 1796074167757
+  modifiedTime: 1796256509813
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

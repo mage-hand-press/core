@@ -6,8 +6,8 @@ system:
   description:
     value: >-
       <p>As an action, choose one creature you can see within 60 feet of you to make a Constitution
-      saving throw. On a failed save, each time this target takes damage, it loses an extra [[/r
-      1d4]] hit points. This effect lasts until the end of your next turn.</p>
+      saving throw. On a failed save, each time this target takes damage, it loses an extra 1d4 hit
+      points. This effect lasts until the end of your next turn.</p>
     chat: ''
   source:
     custom: ''
@@ -29,6 +29,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -39,22 +40,29 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
+        expiry: sourceEnd
+        value: '1'
       effects: []
       range:
-        units: self
+        units: ft
         override: false
+        special: ''
+        value: '60'
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '1'
+          special: ''
         override: false
       uses:
         spent: 0
@@ -63,18 +71,16 @@ system:
       damage:
         onSave: none
         parts:
-          - number: 1
-            denomination: 4
-            bonus: ''
-            types: []
-            custom:
+          - custom:
               enabled: false
               formula: ''
-            scaling:
-              mode: ''
-              number: null
-              formula: ''
+            number: 1
+            denomination: 4
+            bonus: ''
             modifiers: []
+            types: []
+            scaling:
+              number: 1
       save:
         ability:
           - con
@@ -82,15 +88,20 @@ system:
           calculation: spellcasting
           formula: ''
         visible: true
-      img: null
+        bonus: ''
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: bleeding
   requirements: Witch
   prerequisites:
@@ -107,10 +118,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167705
-  modifiedTime: 1796074167705
+  modifiedTime: 1796256666353
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

@@ -15,7 +15,7 @@ system:
     book: ''
     page: ''
     license: ''
-    revision: 1
+    revision: 2
     rules: '2014'
   uses:
     max: ''
@@ -30,6 +30,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -40,22 +41,31 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
-      effects: []
+        expiry: sourceEnd
+        value: '1'
+      effects:
+        - _id: QgpmcpKjyqREMOTE
+          uuid: Compendium.dnd5e.effects.ActiveEffect.QUmDKA6mnK7HoASC
+          level: {}
       range:
         units: self
         override: false
+        special: ''
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: ''
         affects:
           choice: false
+          type: creature
+          count: '2'
+          special: you and your familiar
         override: false
       uses:
         spent: 0
@@ -66,15 +76,19 @@ system:
         name: ''
         prompt: false
         visible: false
-      img: null
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: go-unseen
   requirements: Witch
   prerequisites:
@@ -91,10 +105,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167840
-  modifiedTime: 1796074167840
+  modifiedTime: 1796257810835
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

@@ -6,9 +6,9 @@ system:
   description:
     value: >-
       <p>As an action, you create a 20-foot-radius sphere of fog centered on yourself. The sphere
-      spreads around corners, and its area is heavily obscured. This effect lasts until the end of
-      your next turn or until a wind of moderate or greater speed (at least 10 miles per hour)
-      disperses it.</p>
+      spreads around corners, and its area is &amp;Reference[heavily obscured]{heavily obscured}.
+      This effect lasts until the end of your next turn or until a wind of moderate or greater speed
+      (at least 10 miles per hour) disperses it.</p>
     chat: ''
   source:
     custom: ''
@@ -30,6 +30,7 @@ system:
       activation:
         type: action
         override: false
+        condition: ''
       consumption:
         targets: []
         scaling:
@@ -40,22 +41,28 @@ system:
         chatFlavor: ''
         value: ''
       duration:
-        units: inst
-        concentration: false
+        units: round
+        concentration: true
         override: false
-        expiry: null
+        expiry: sourceEnd
+        value: '1'
       effects: []
       range:
         units: self
         override: false
+        special: ''
       target:
         prompt: true
         template:
           contiguous: false
           stationary: false
           units: ft
+          type: sphere
+          size: '20'
+          count: ''
         affects:
           choice: false
+          type: ''
         override: false
       uses:
         spent: 0
@@ -66,15 +73,19 @@ system:
         name: ''
         prompt: false
         visible: false
-      img: null
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   identifier: obfuscate
   requirements: Witch
   prerequisites:
@@ -91,10 +102,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167923
-  modifiedTime: 1796074167923
+  modifiedTime: 1796257156257
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
