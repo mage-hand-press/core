@@ -345,6 +345,14 @@ effects:
           replacement: ''
           priority: null
           _id: 9rB8vyWfPb8qiDz9
+        - key: activities[summon].bonuses.hp
+          type: add
+          value: '@classes.witch.levels * 2'
+          phase: initial
+          _id: YYRe6U40M82SJsvp
+          conditions: '{}'
+          replacement: ''
+          priority: null
       origin:
         actor: null
         behavior: null
@@ -377,7 +385,7 @@ effects:
       systemId: dnd5e
       systemVersion: 6.1.2
       createdTime: 1796253563150
-      modifiedTime: 1796255185840
+      modifiedTime: 1796410574387
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null

@@ -533,6 +533,17 @@ system:
       img: null
       _id: kmRErMg4M98HH6My
       value: {}
+    5Z8urHEG9aIp3ADC:
+      name: Witch's Craft
+      type: Subclass
+      _id: 5Z8urHEG9aIp3ADC
+      flags: {}
+      value:
+        document: null
+        uuid: null
+      level: 3
+      hint: <p>@Embed[Compendium.mage-hand-press-core.classes14.Item.mhpWitcWitchCraf inline]</p>
+      classRestriction: ''
   spellcasting:
     progression: full
     ability: cha
@@ -665,10 +676,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134375
-  modifiedTime: 1796074134823
+  modifiedTime: 1796409907457
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
