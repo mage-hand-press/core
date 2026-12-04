@@ -1,0 +1,99 @@
+folder: J9egYxYs7QdsArC3
+name: Hexes
+type: feat
+img: icons/magic/symbols/star-yellow.webp
+system:
+  description:
+    value: >-
+      <p>You learn a number of powerful cantrips, known as Hexes, derived from the same insidious
+      magic that cursed you.</p><p>You know two Hexes of your choice from the Witch spell list,
+      which don’t count against your number of cantrips known. <em>Hex: Misfortune</em> and <em>Hex:
+      Ruin</em> are recommended. Whenever you gain a Witch level, you can replace one of your Hexes
+      with another Hex of your choice from the Witch spell list. When you gain certain Witch levels,
+      you gain more Hexes of your choice, as shown in the Hexes column of the Witch Features
+      table.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: hexes
+  activities: {}
+  advancement:
+    PCm2ASct2s0DvAoS:
+      _id: PCm2ASct2s0DvAoS
+      type: ItemChoice
+      configuration:
+        choices:
+          '1':
+            count: 2
+            replacement: false
+          '2':
+            count: 1
+            replacement: false
+          '5':
+            count: 1
+            replacement: false
+          '9':
+            count: 1
+            replacement: false
+          '13':
+            count: 1
+            replacement: false
+          '17':
+            count: 1
+            replacement: false
+        allowDrops: true
+        type: feat
+        pool: []
+        spell: null
+        restriction:
+          list: []
+          school: []
+          type: class
+          subtype: hex
+        sorting: a
+      value:
+        added: {}
+        replaced: {}
+      flags: {}
+      hint: >-
+        <p>You can learn a number of powerful incantations, known as hexes, derived from the same
+        insidious magic that cursed you.</p>
+      name: Choose Hexes
+      img: null
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134479
+  modifiedTime: 1796420157157
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcHexes0000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcHexes0000'

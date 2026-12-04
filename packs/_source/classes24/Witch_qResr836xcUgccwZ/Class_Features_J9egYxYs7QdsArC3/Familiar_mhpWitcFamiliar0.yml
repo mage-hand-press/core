@@ -1,0 +1,409 @@
+folder: J9egYxYs7QdsArC3
+name: Familiar
+type: feat
+img: icons/creatures/mammals/cat-hunched-glowing-red.webp
+system:
+  description:
+    value: >-
+      <p>You always have the Find Familiar spell prepared, and you can cast it in 10 minutes without
+      a spell slot or components. The spell is improved in the following ways when you cast
+      it.</p><p><em><strong>Expanded Options.</strong></em> You can choose one of the normal forms
+      for your familiar or one of the following special forms: <strong>Death Snail</strong>,*
+      <strong>Flying Book</strong>,*
+      <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmHomunculus0000]{Homunculus}</strong>,
+      <strong>Mock</strong>,* <strong>Moon Jelly</strong>,* <strong>Pet Rock</strong>,*
+      <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmPseudodragon00]{Pseudodragon}</strong> (can’t
+      use its Sting), <strong>Rag Doll</strong>,* <strong>Tin Soldier</strong>,* and <strong>Winter
+      Wolf Pup</strong>.* The statistics for creatures marked with an asterisk can be found in the
+      Familiars section later in the class description.</p><p><em><strong>Witch
+      Familiar.</strong></em> The familiar’s stat block is improved, as detailed in the Witch
+      Familiar sidebar.</p><p><em><strong>Synchronized Turns.</strong></em> Your familiar takes its
+      turn immediately before or after your turn each round (your choice).</p><p><em><strong>Quick
+      Attack.</strong></em> Once per turn as an action or Bonus Action, you can command your
+      familiar to take the Attack action (one attack only) on its turn.</p><p><em><strong>Spell
+      Channeling.</strong></em> When you cast a spell with a range other than Self on your turn, you
+      can cast it as if you were in your familiar’s space. The familiar must be within 100 feet of
+      you, and it must take a Reaction to deliver the spell when you cast the spell as
+      normal.</p><aside class="notable"><h4>Witch Familiar</h4><p>As a Witch, the stat block of a
+      familiar you summon is improved in the following ways.</p><p><strong>Hit Points.</strong> You
+      add twice your Witch level to your familiar’s Hit Point maximum.</p><p><strong>Your Spell
+      Attack Modifier.</strong> Your familiar can use your spell attack modifier for its attack
+      rolls.</p><p><strong>Your Saving Throw.</strong> If your familiar forces a creature to make a
+      saving throw, it uses your spell save DC.</p><p><strong>Your Proficiency Bonus.</strong> Your
+      familiar adds your Proficiency Bonus to its AC, saving throws, and damage rolls.</p></aside>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 2
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: familiar
+  activities:
+    Ci1nALIk1d8xjosp:
+      type: summon
+      name: Summon Witch’s Familiar
+      _id: Ci1nALIk1d8xjosp
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects:
+        - _id: y73A0hpFK1REMOTE
+          uuid: Compendium.mage-hand-press-core.effects.ActiveEffect.qU00UGl86sAJFW0V
+          level:
+            min: null
+            max: null
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: witch
+      bonuses:
+        ac: ''
+        hd: ''
+        hp: ''
+        attackDamage: ''
+        saveDamage: ''
+        healing: ''
+      creatureSizes: []
+      creatureTypes: []
+      match:
+        attacks: true
+        disposition: true
+        proficiency: false
+        saves: false
+        ability: ''
+      profiles:
+        - count: ''
+          name: ''
+          _id: XtN14CVkKqGakzc3
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpDeathSnail000
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: 57sQq6TjiT9AOOc5
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpFlyingBook000
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: TCkLG638MUgTnEQY
+          uuid: Compendium.dnd5e.monsters.Actor.ZQTCZfTV9ZoTjNCU
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: tImKxYJDPhTdJmmX
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpMock000000000
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: 9gti5TcKuN6gPVMV
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpMoonJelly0000
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: tpHnenraUWiblEEA
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpPetRock000000
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: nan0Sze9by9JtM5w
+          uuid: Compendium.dnd5e.monsters.Actor.fkCNtbvPOMd7mipF
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: 7ShdrSDCZHLvIcNO
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpRagDoll000000
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: UWNKzxRq2pzPwVGm
+          uuid: Compendium.dnd5e.monsters.Actor.MUpBNDoJEr09bLaO
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: fO3FmPStlVoBq4iC
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpTinSoldier000
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: MkxV17Ip9RhvRDoT
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpWinterWolfPup
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: Xx1Bw4nsHDWmQ3wk
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpYarnGolem0000
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: Nu3zd7EUDAwF0mNi
+          uuid: Compendium.dnd5e.monsters.Actor.azCbLQt5LAYwTI7U
+          level:
+            min: 7
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: 24frdInQQrfQ1Bgy
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpFright0000000
+          level:
+            min: 7
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: B8VUlbCQa9uTWKsN
+          uuid: Compendium.dnd5e.monsters.Actor.dLQiESMsfsXijD5c
+          level:
+            min: 7
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: igko6zkQxwDRqa8I
+          uuid: Compendium.dnd5e.monsters.Actor.bwtkdzavdNHISgp4
+          level:
+            min: 7
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: ESLmYiPvY1KcNqrN
+          uuid: Compendium.mage-hand-press-complete-witch.actors14.Actor.mhpGrep000000000
+          level:
+            min: 7
+            max: null
+          types: []
+      summon:
+        prompt: true
+        mode: ''
+      tempHP: ''
+  advancement:
+    fr8mV9cfL5fmNCON:
+      name: Find Familiar
+      type: ItemGrant
+      _id: fr8mV9cfL5fmNCON
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.spells.Item.JGT5bNqu9REL7Fuz
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      flags: {}
+      value: {}
+      level: 2
+      hint: ''
+    7wMYqPtGzhrMCGD5:
+      name: Modify Find Familiar
+      type: ModifyItem
+      _id: 7wMYqPtGzhrMCGD5
+      configuration:
+        changes:
+          - _id: fOk0PFOkcC0WW3uq
+            uuid: null
+            identifiers:
+              - spell:find-familiar
+      flags: {}
+      value:
+        modified: []
+      level: 2
+      hint: ''
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 2
+effects:
+  - name: Familiar
+    img: icons/creatures/mammals/cat-hunched-glowing-red.webp
+    type: enchantment
+    transfer: false
+    system:
+      magical: false
+      changes:
+        - key: system.properties
+          type: add
+          value: ritual
+          phase: initial
+          _id: m8GKhlJP7wfCrSkG
+          conditions: '{}'
+          replacement: ''
+          priority: null
+        - key: activities[summon].bonuses.ac
+          type: add
+          value: '@prof'
+          phase: initial
+          _id: JalAfdA3GHWL9MS0
+          conditions: '{}'
+          replacement: ''
+          priority: null
+        - key: activities[summon].match.attacks
+          type: override
+          value: true
+          phase: initial
+          conditions: '{}'
+          replacement: ''
+          priority: null
+          _id: 9rB8vyWfPb8qiDz9
+        - key: activities[summon].bonuses.hp
+          type: add
+          value: '@classes.witch.levels * 2'
+          phase: initial
+          _id: YYRe6U40M82SJsvp
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      rider:
+        activities:
+          - Ci1nALIk1d8xjosp
+        effects: []
+        items: []
+    _id: fOk0PFOkcC0WW3uq
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796253563150
+      modifiedTime: 1796410574387
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpWitcFamiliar0.fOk0PFOkcC0WW3uq'
+flags:
+  dnd5e:
+    riders:
+      activity:
+        - Ci1nALIk1d8xjosp
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134549
+  modifiedTime: 1796420083921
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcFamiliar0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcFamiliar0'

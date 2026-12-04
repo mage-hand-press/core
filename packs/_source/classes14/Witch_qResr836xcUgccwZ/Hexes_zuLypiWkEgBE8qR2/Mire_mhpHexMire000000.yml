@@ -98,7 +98,7 @@ system:
             min: null
             max: null
       name: ''
-  identifier: mire
+  identifier: hex-mire
   requirements: Witch
   prerequisites:
     level: null
@@ -117,7 +117,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167889
-  modifiedTime: 1796409224541
+  modifiedTime: 1796420428574
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

@@ -2348,6 +2348,110 @@ pages:
       duplicateSource: null
       exportSource: null
     _key: '!journal.pages!mhpEmbeds55e0000.mhpPrismaticBomb'
+  - sort: 1600000
+    name: Coven Spells
+    type: spells
+    category: JWCNauHlLV3YkaXt
+    _id: mhpCovenSpells00
+    system:
+      type: other
+      grouping: level
+      description:
+        value: ''
+      spells:
+        - Compendium.dnd5e.spells24.Item.phbsplBane000000
+        - Compendium.dnd5e.spells24.Item.phbsplTashasHide
+        - Compendium.dnd5e.spells24.Item.phbsplInvisibili
+        - Compendium.dnd5e.spells24.Item.phbsplRayofEnfee
+        - Compendium.dnd5e.spells24.Item.phbsplBestowCurs
+        - Compendium.dnd5e.spells24.Item.phbsplCounterspe
+        - Compendium.dnd5e.spells24.Item.phbsplBanishment
+        - Compendium.dnd5e.spells24.Item.phbsplPolymorph0
+        - Compendium.dnd5e.spells24.Item.phbsplContagion0
+        - Compendium.dnd5e.spells24.Item.phbsplScrying000
+      unlinkedSpells: []
+      identifier: coven-spells
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796421372042
+      modifiedTime: 1796421418293
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpEmbeds55e0000.mhpCovenSpells00'
+  - sort: 1700000
+    name: Cauldron Potions
+    type: text
+    category: JWCNauHlLV3YkaXt
+    _id: mhpCauldronPotio
+    system: {}
+    title:
+      show: true
+      level: 1
+    image: {}
+    text:
+      format: 1
+      content: >-
+        <table><caption><p>Cauldron
+        Potions</p></caption><thead><tr><th><p>Potion</p></th><th><p>Alchemy
+        Points</p></th></tr></thead><tbody><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPhilterOfLove]{Philter
+        of
+        Love}</em></p></td><td><p>1</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfAnima]{Potion
+        of Animal
+        Friendship}</em></p></td><td><p>1</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfClair]{Potion
+        of
+        Clairvoyance}</em></p></td><td><p>2</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfClimb]{Potion
+        of
+        Climbing}</em></p></td><td><p>1</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfDimin]{Potion
+        of
+        Diminution}</em></p></td><td><p>1</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfGaseo]{Potion
+        of Gaseous
+        Form}</em></p></td><td><p>2</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgGreaterPotion]{Potion
+        of Greater
+        Healing}</em></p></td><td><p>2</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfGrowt]{Potion
+        of
+        Growth}</em></p></td><td><p>2</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfHeali]{Potion
+        of
+        Healing}</em></p></td><td><p>1</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfInvis]{Potion
+        of
+        Invisibility}</em></p></td><td><p>2</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfMindR]{Potion
+        of Mind
+        Reading}</em></p></td><td><p>1</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfResis]{Potion
+        of
+        Resistance}</em></p></td><td><p>1</p></td></tr><tr><td><p><em>@UUID[Compendium.dnd5e.equipment24.Item.dmgPotionOfWater]{Potion
+        of Water Breathing}</em></p></td><td><p>1</p></td></tr></tbody></table>
+    video:
+      controls: true
+      volume: 0.5
+    src: null
+    ownership:
+      default: -1
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796421686485
+      modifiedTime: 1796421688551
+      lastModifiedBy: magehandpress000
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.pages!mhpEmbeds55e0000.mhpCauldronPotio'
 folder: null
 categories:
   - name: Warmage
@@ -2395,6 +2499,21 @@ categories:
       duplicateSource: null
       exportSource: null
     _key: '!journal.categories!mhpEmbeds55e0000.A7SSNNM3XZUI2VxI'
+  - name: Witch
+    sort: 400000
+    _id: JWCNauHlLV3YkaXt
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796421362427
+      modifiedTime: 1796421364118
+      lastModifiedBy: qL1eQRhAznAPLJmo
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!journal.categories!mhpEmbeds55e0000.JWCNauHlLV3YkaXt'
 sort: 0
 ownership:
   default: 0
@@ -2402,9 +2521,9 @@ flags: {}
 _stats:
   coreVersion: '14.370'
   systemId: dnd5e
-  systemVersion: 6.1.0
+  systemVersion: 6.1.2
   createdTime: 1782430563289
-  modifiedTime: 1794336817697
+  modifiedTime: 1796421703177
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

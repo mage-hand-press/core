@@ -85,7 +85,7 @@ system:
         identifier: ''
       behaviors: []
       name: ''
-  identifier: misfortune
+  identifier: hex-misfortune
   requirements: Witch
   prerequisites:
     level: null
@@ -104,7 +104,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167905
-  modifiedTime: 1796409220643
+  modifiedTime: 1796420426208
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

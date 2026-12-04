@@ -1,0 +1,129 @@
+folder: J9egYxYs7QdsArC3
+name: Witch's Curse
+type: feat
+img: icons/magic/unholy/orb-contained-pink.webp
+system:
+  description:
+    value: >-
+      <p>You are wracked by a terrible curse which infects your body and soul. Choose the form that
+      this curse takes from the following
+      options.</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcBurned000
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcDrowned00
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcFeral0000
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcHideous00
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcHollow000
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcInfested0
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcLoveless0
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcPossessed
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcStarving0
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcVisions00
+      caption=false cite=false
+      nameStyle=inline]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpWitcWhispers0
+      caption=false cite=false nameStyle=inline]</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: witchs-curse
+  activities: {}
+  advancement:
+    qZtt2ExfDE4MnYkb:
+      _id: qZtt2ExfDE4MnYkb
+      type: ItemChoice
+      configuration:
+        choices:
+          '1':
+            count: 1
+            replacement: false
+        allowDrops: true
+        type: feat
+        pool:
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcBurned000
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcDrowned00
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcFeral0000
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcHideous00
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcHollow000
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcInfested0
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcLoveless0
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcPossessed
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcStarving0
+          - sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcVisions00
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcWhispers0
+            sort: 0
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        restriction:
+          type: class
+          subtype: witchCurse
+          level: ''
+          list: []
+          school: []
+        sorting: a
+      value:
+        added: {}
+        replaced: {}
+      hint: >-
+        <p>You are wracked by a terrible curse which infects your body and soul. Choose the form
+        that this curse takes from the following options.</p>
+      flags: {}
+      name: Choose Witch's Curse
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134454
+  modifiedTime: 1796420815988
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcWitchCurs
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcWitchCurs'

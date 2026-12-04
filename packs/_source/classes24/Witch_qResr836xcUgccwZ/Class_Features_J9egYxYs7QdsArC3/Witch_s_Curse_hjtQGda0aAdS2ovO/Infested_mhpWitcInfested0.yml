@@ -1,0 +1,222 @@
+folder: hjtQGda0aAdS2ovO
+name: Infested
+type: feat
+img: icons/creatures/mammals/rodent-rat-diseaed-gray.webp
+system:
+  description:
+    value: >-
+      <p>You are constantly followed by vermin, like insects and rats, which crawl on your skin and
+      swarm in your wake. Beasts have Disadvantage on attacks against you. Additionally, you can
+      command these pests as your own. At Witch level 2, you can choose the form of a
+      <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSwarmOfInsects]{Swarm of Insects}</strong> or
+      a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSwarmOfRats000]{Swarm of Rats}</strong> for
+      your familiar.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 2
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: witchCurse
+  requirements: Witch
+  properties: []
+  identifier: infested
+  activities:
+    pTqAFiDUe3309Xj8:
+      type: summon
+      name: Summon Swarm
+      _id: pTqAFiDUe3309Xj8
+      img: ''
+      sort: 0
+      activation:
+        type: action
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: witch
+      bonuses:
+        ac: ''
+        hd: ''
+        hp: ''
+        attackDamage: ''
+        saveDamage: ''
+        healing: ''
+      creatureSizes: []
+      creatureTypes: []
+      match:
+        attacks: true
+        disposition: true
+        proficiency: false
+        saves: false
+        ability: ''
+      profiles:
+        - count: ''
+          name: ''
+          _id: xl08e8zlJDDwdetl
+          uuid: Compendium.dnd5e.monsters.Actor.8ihbbjkaOFTPbI73
+          level:
+            min: null
+            max: null
+          types: []
+        - count: ''
+          name: ''
+          _id: dmczAtvrvfrSb3Tj
+          uuid: Compendium.dnd5e.monsters.Actor.S0zDrv6lbnwWaz9E
+          level:
+            min: 7
+            max: null
+          types: []
+      summon:
+        prompt: true
+        mode: ''
+      tempHP: ''
+  advancement:
+    kYDx0D2xEVCEonsC:
+      name: ''
+      type: Trait
+      _id: kYDx0D2xEVCEonsC
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - ci:diseased
+        mode: default
+      flags: {}
+      level: 1
+      hint: ''
+    xYBgHMUkKiChM8yk:
+      name: ''
+      type: ModifyItem
+      _id: xYBgHMUkKiChM8yk
+      configuration:
+        changes:
+          - _id: miA3pdmChR1nNyeg
+            uuid: null
+            identifiers:
+              - spell:find-familiar
+      flags: {}
+      value:
+        modified: []
+      level: 2
+      hint: ''
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects:
+  - name: Infested Familiar
+    img: icons/creatures/mammals/rodent-rat-diseaed-gray.webp
+    type: enchantment
+    transfer: false
+    system:
+      magical: false
+      changes: []
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      rider:
+        activities:
+          - pTqAFiDUe3309Xj8
+        effects: []
+        items: []
+    _id: miA3pdmChR1nNyeg
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796255341965
+      modifiedTime: 1796255367771
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpWitcInfested0.miA3pdmChR1nNyeg'
+flags:
+  dnd5e:
+    riders:
+      activity:
+        - pTqAFiDUe3309Xj8
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074176521
+  modifiedTime: 1796420699037
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcInfested0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcInfested0'

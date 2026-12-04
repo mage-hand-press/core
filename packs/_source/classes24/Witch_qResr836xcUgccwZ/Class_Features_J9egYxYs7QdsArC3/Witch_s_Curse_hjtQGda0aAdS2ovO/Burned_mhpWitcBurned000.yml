@@ -1,0 +1,90 @@
+folder: hjtQGda0aAdS2ovO
+name: Burned
+type: feat
+img: icons/magic/fire/flame-burning-hand-purple.webp
+system:
+  description:
+    value: >-
+      <p>Your body has been scorched by arcane flames, leaving you with striking scars and embers
+      burning under your skin. You have &amp;Reference[Resistance] to Fire damage, and you know the
+      <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplProduceFla]{Produce Flame}</em> cantrip, which
+      doesn’t count against your number of cantrips known.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 2
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: witchCurse
+  requirements: Witch
+  properties: []
+  identifier: burned
+  activities: {}
+  advancement:
+    QrGF4SGMo26ebFGv:
+      name: ''
+      type: Trait
+      _id: QrGF4SGMo26ebFGv
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - dr:fire
+        mode: default
+      flags: {}
+      level: 1
+      hint: ''
+    0rPk2AmoAI4uvoZw:
+      name: ''
+      type: ItemGrant
+      _id: 0rPk2AmoAI4uvoZw
+      configuration:
+        items:
+          - uuid: Compendium.dnd5e.spells.Item.eCPQuQkIabFKTl9u
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
+      flags: {}
+      value: {}
+      level: 1
+      hint: ''
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074176429
+  modifiedTime: 1796420646534
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcBurned000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcBurned000'

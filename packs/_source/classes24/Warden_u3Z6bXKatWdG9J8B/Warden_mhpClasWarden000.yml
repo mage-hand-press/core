@@ -15,10 +15,10 @@ system:
       tolerance for punishment. Once they have adopted a group of creatures as their charge, a
       Warden might also reflect those particular strengths: a Beastblood Guardian learns to hunt and
       roar with Beasts, and a Verdant Protector commands plants as a treant does.</p><p
-      class="hide-in-embed">@UUID[Compendium.mage-hand-press-core.journal.JournalEntry.mhpWarden55e0000.JournalEntryPage.mhpWarden0000000]{Continue
-      reading…}</p><h3>Becoming a Warden…</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all of
-      the traits in the Core Warden Traits table.</p></li><li><p>Gain the Warden’s level 1 features,
-      which are listed in the Warden Features table.</p></li></ul><h4>As a Multiclass
+      class="hide-in-embed"><em>@UUID[Compendium.mage-hand-press-core.journal.JournalEntry.mhpWarden55e0000.JournalEntryPage.mhpWarden0000000]{Class
+      Details}</em></p><h3>Becoming a Warden…</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all
+      of the traits in the Core Warden Traits table.</p></li><li><p>Gain the Warden’s level 1
+      features, which are listed in the Warden Features table.</p></li></ul><h4>As a Multiclass
       Character</h4><ul><li><p>Gain the following traits from the Core Warden Traits table: Hit
       Point Die, proficiency with Martial weapons, and training with Light and Medium armor and
       Shields.</p></li><li><p>Gain the Warden’s level 1 features, which are listed in the Warden
@@ -624,10 +624,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1795649407961
-  modifiedTime: 1795802231685
+  modifiedTime: 1796419081826
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

@@ -1,0 +1,60 @@
+folder: J9egYxYs7QdsArC3
+name: Improved Familiar
+type: feat
+img: icons/magic/nature/wolf-paw-glow-large-purple-teal.webp
+system:
+  description:
+    value: >-
+      <p>Your <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplFindFamili]{Find Familiar}</em> spell
+      improves in the following ways.</p><p><em><strong>Force Damage.</strong></em> Whenever your
+      familiar deals damage with an attack, it can deal your choice of Force or its normal damage
+      type.</p><p><em><strong>Expanded Options.</strong></em> You can choose one of the following
+      forms for your familiar: <strong>Fright</strong>,* <strong>Grep</strong>,*
+      <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmImp00000000000]{Imp}</strong>,
+      <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmQuasit00000000]{Quasit}</strong>,
+      <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSprite00000000]{Sprite}</strong>, or
+      <strong>Yarn Golem</strong>.* The statistics for creatures marked with an asterisk can be
+      found in the Familiars section later in the class description.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: improved-familiar
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 7
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134676
+  modifiedTime: 1796421879105
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcImprovFam
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcImprovFam'

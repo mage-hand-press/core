@@ -1,0 +1,624 @@
+folder: qResr836xcUgccwZ
+name: Witch
+type: class
+img: modules/mage-hand-press-valdas-spire-of-secrets/assets/options/witch.webp
+system:
+  description:
+    value: >-
+      <p>Three old crones stoop over a boiling cauldron filled with all manner of bizarre filth,
+      churning and bubbling with a noxious fume. In the smoke and vapor above the pot, the trio can
+      make out shapes and figures of great import, and one cackles loudly at what she
+      sees.</p><p>Witches are stricken by magic so dark it imprints a lasting shadow upon their
+      essence. Through force of personality alone, they can spin this darkness outward, hexing
+      creatures, casting manipulative spells, and even commanding a familiar with their
+      thoughts.</p><h3>Cursed</h3><p>While others are blessed with magic, Witches are cursed by it.
+      Afflicted by some hateful arcana, whether accidentally or intentionally, Witches are twisted
+      inside and out by its daily tortures. With grueling effort, they can warp this power into
+      spells to wrack others with the same magic that plagues them.</p><h3>Pariahs and
+      Outcasts</h3><p>Almost without exception, Witches are feared and hated. They are victims of a
+      number of misconceptions relating them to hags and other evil creatures of the night. As a
+      result, known Witches are in great personal danger and can usually be found dwelling on the
+      outskirts of civilization where townsfolk seldom tread. This does little to stop Witch hunting
+      and burnings, but provides some measure of safety from them.</p><p>In reality, very few choose
+      to become Witches, and many of them can hide adeptly in society, using their magic to fill a
+      number of roles, from seer, to healer, to apothecary. Being accused as a Witch carries grave
+      consequences, no matter the validity of the claim, so wise Witches relocate frequently, never
+      residing in one place for too long.</p><h3>Familiar Masters</h3><p>It is rare to find a Witch
+      without their constant companion, the familiar. Though familiars might be conjured by other
+      spellcasters as well, a Witch’s familiar is ubiquitous to common folk for good reason. Witches
+      command intuitive magic, and have a deep link to their familiars. As a result, they can
+      conjure more exotic familiars and command them more swiftly than other spellcasters.</p><p
+      class="hide-in-embed"><em>@UUID[Compendium.mage-hand-press-core.journal.JournalEntry.mhpWitch55e00000.JournalEntryPage.mhpWitch00000000]{Class
+      Details}</em></p><h3>Becoming a Witch…</h3><h4>As a Level 1 Character</h4><ul><li><p>Gain all
+      of the traits in the Core Witch Traits table.</p></li><li><p>Gain the Witch’s level 1
+      features, which are listed in the Witch Features table.</p></li></ul><h4>As a Multiclass
+      Character</h4><ul><li><p>Gain the following traits from the Core Witch Traits table: Hit Point
+      Die, proficiency with the Herbalism Kit, and training with Light armor.</p></li><li><p>Gain
+      the Witch’s level 1 features, which are listed in the Witch Features table. See the
+      multiclassing rules to determine your available spell slots.</p></li></ul>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  identifier: witch
+  levels: 1
+  advancement:
+    3RNtBmT4V8Sjfnur:
+      _id: 3RNtBmT4V8Sjfnur
+      type: HitPoints
+      configuration: {}
+      value: {}
+      flags: {}
+      hint: ''
+    ZlZOURtTKlfWJGwa:
+      _id: ZlZOURtTKlfWJGwa
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 4
+      flags: {}
+      hint: ''
+      name: ''
+    xVMxfuYDcdWy8ODd:
+      _id: xVMxfuYDcdWy8ODd
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 8
+      flags: {}
+      hint: ''
+      name: ''
+    2BsmGQCwm1cDwmDZ:
+      _id: 2BsmGQCwm1cDwmDZ
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 12
+      flags: {}
+      hint: ''
+      name: ''
+    GNL3wyOmf3JK7U4u:
+      _id: GNL3wyOmf3JK7U4u
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 16
+      flags: {}
+      hint: ''
+      name: ''
+    JHm0wWpjre2LJ3gc:
+      _id: JHm0wWpjre2LJ3gc
+      type: AbilityScoreImprovement
+      configuration:
+        points: 2
+        fixed:
+          str: 0
+          dex: 0
+          con: 0
+          int: 0
+          wis: 0
+          cha: 0
+        cap: 2
+        locked: []
+        recommendation: null
+      value:
+        type: asi
+      level: 19
+      flags: {}
+      hint: ''
+      name: ''
+    OLGSC2N8aTB9325P:
+      _id: OLGSC2N8aTB9325P
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcSpellcast
+            optional: false
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcWitchCurs
+            optional: false
+            sort: 0
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcHexes0000
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 1
+      flags: {}
+      hint: ''
+      name: ''
+      classRestriction: ''
+    0OFlVtehpEFWYzJn:
+      _id: 0OFlVtehpEFWYzJn
+      type: ItemGrant
+      configuration:
+        items:
+          - optional: false
+            sort: 0
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcCackle000
+          - optional: false
+            sort: 100000
+            uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcFamiliar0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+          method: ''
+        sorting: m
+      value: {}
+      level: 2
+      flags: {}
+      hint: ''
+      classRestriction: ''
+      name: ''
+    I8oWd7Wnm0E44j4u:
+      _id: I8oWd7Wnm0E44j4u
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcInsidiSpe
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 5
+      flags: {}
+      hint: ''
+      name: ''
+    aw9fWWfLAoFiPTSc:
+      _id: aw9fWWfLAoFiPTSc
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcImprovFam
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 7
+      flags: {}
+      hint: ''
+      name: ''
+    MEfI6eaw95jCvvlb:
+      _id: MEfI6eaw95jCvvlb
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcDyingCurs
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 9
+      flags: {}
+      hint: ''
+      name: ''
+    eXGAAlzJxhD8d04q:
+      _id: eXGAAlzJxhD8d04q
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcGrandHex0
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 11
+      flags: {}
+      hint: ''
+      name: ''
+    4sIunYsRf99fWX4k:
+      _id: 4sIunYsRf99fWX4k
+      type: ItemGrant
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpWitcHexmaster
+            optional: false
+            sort: 0
+        optional: false
+        spell:
+          ability: []
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 0
+        sorting: m
+      value: {}
+      level: 20
+      flags: {}
+      hint: ''
+      name: ''
+    VJFIro2PoL4YqT9p:
+      type: Trait
+      level: 1
+      configuration:
+        grants:
+          - saves:wis
+          - saves:cha
+        mode: default
+        allowReplacements: false
+        choices: []
+      value:
+        chosen:
+          - saves:wis
+          - saves:cha
+      _id: VJFIro2PoL4YqT9p
+      classRestriction: primary
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+    VNihnlSeLfEiynkb:
+      type: Trait
+      level: 1
+      configuration:
+        choices:
+          - count: 2
+            pool:
+              - skills:arc
+              - skills:dec
+              - skills:ins
+              - skills:itm
+              - skills:nat
+              - skills:per
+              - skills:rel
+              - skills:sur
+        mode: default
+        allowReplacements: false
+        grants: []
+      _id: VNihnlSeLfEiynkb
+      classRestriction: primary
+      value: {}
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+    hZhN0RCuDVmBsmLz:
+      _id: hZhN0RCuDVmBsmLz
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - armor:lgt
+        choices: []
+      level: 1
+      classRestriction: ''
+      value: {}
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+    npiDfdYEzm98HbNa:
+      _id: npiDfdYEzm98HbNa
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - weapon:sim
+        choices: []
+      level: 1
+      classRestriction: primary
+      value: {}
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+    DBUPwonzIzAsBDy2:
+      _id: DBUPwonzIzAsBDy2
+      type: Trait
+      configuration:
+        mode: default
+        allowReplacements: false
+        grants:
+          - tool:herb
+        choices: []
+      level: 1
+      classRestriction: ''
+      value: {}
+      flags: {}
+      hint: ''
+      name: ''
+      img: null
+    5Z8urHEG9aIp3ADC:
+      name: ''
+      type: Subclass
+      _id: 5Z8urHEG9aIp3ADC
+      flags: {}
+      value:
+        document: null
+        uuid: null
+      level: 3
+      hint: >-
+        <p>You gain a Witch subclass of your choice. A subclass is a specialization that grants you
+        features at certain Witch levels. For the rest of your career, you gain each of your
+        subclass’s features that are of your Witch level or lower.</p>
+      classRestriction: ''
+    wQfeUt8DpTsOY8i6:
+      name: Hexes
+      type: ScaleValue
+      _id: wQfeUt8DpTsOY8i6
+      configuration:
+        identifier: hexes-known
+        type: number
+        distance:
+          units: ''
+        scale:
+          '1':
+            value: 2
+          '2':
+            value: 3
+          '5':
+            value: 4
+          '9':
+            value: 5
+          '13':
+            value: 6
+          '17':
+            value: 7
+      flags: {}
+      value: {}
+      hint: ''
+      classRestriction: ''
+    1Pgh0vPcVELdMDQ0:
+      name: Cantrips
+      type: ScaleValue
+      _id: 1Pgh0vPcVELdMDQ0
+      configuration:
+        identifier: cantrips-known
+        type: number
+        distance:
+          units: ''
+        scale:
+          '1':
+            value: 2
+          '4':
+            value: 3
+          '10':
+            value: 4
+      flags: {}
+      value: {}
+      hint: ''
+      classRestriction: ''
+    sxOWDFfvnZkqhrjs:
+      name: Prepared Spells
+      type: ScaleValue
+      _id: sxOWDFfvnZkqhrjs
+      configuration:
+        identifier: max-prepared
+        type: number
+        distance:
+          units: ''
+        scale:
+          '1':
+            value: 2
+          '2':
+            value: 4
+          '3':
+            value: 6
+          '4':
+            value: 7
+          '5':
+            value: 9
+          '6':
+            value: 10
+          '7':
+            value: 11
+          '8':
+            value: 12
+          '9':
+            value: 14
+          '10':
+            value: 15
+          '11':
+            value: 16
+          '13':
+            value: 17
+          '15':
+            value: 18
+          '17':
+            value: 19
+          '18':
+            value: 20
+          '19':
+            value: 21
+          '20':
+            value: 22
+      flags: {}
+      value: {}
+      hint: ''
+      classRestriction: ''
+    RhTomDBZQHceJKFS:
+      name: ''
+      type: ItemGrant
+      _id: RhTomDBZQHceJKFS
+      configuration:
+        items:
+          - uuid: Compendium.mage-hand-press-core.classes24.Item.mhpVengefulCurse
+            optional: false
+            sort: 0
+        optional: false
+        sorting: m
+        spell: null
+      flags: {}
+      value: {}
+      level: 18
+      hint: ''
+      classRestriction: ''
+  spellcasting:
+    progression: full
+    ability: cha
+    preparation:
+      formula: '@scale.witch.max-prepared'
+  hd:
+    denomination: d8
+    spent: 0
+    additional: ''
+  startingEquipment:
+    - type: AND
+      requiresProficiency: false
+      _id: pokrXgwlCPluS16b
+      group: ''
+      sort: 400000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.equipment24.Item.phbarmLeatherArm
+      requiresProficiency: false
+      _id: UFiejxDHav7NEdmH
+      group: pokrXgwlCPluS16b
+      sort: 500000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.equipment24.Item.phbwepSickle0000
+      requiresProficiency: false
+      _id: jl6oFLT8lRN3N2Ev
+      group: pokrXgwlCPluS16b
+      sort: 600000
+    - type: linked
+      count: 2
+      key: Compendium.dnd5e.equipment24.Item.phbwepDagger0000
+      requiresProficiency: false
+      _id: KuRrCoFguYpGfKMC
+      group: pokrXgwlCPluS16b
+      sort: 700000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.equipment24.Item.phbafcOrb0000000
+      requiresProficiency: false
+      _id: pOPV3r1UlasaYVla
+      group: pokrXgwlCPluS16b
+      sort: 800000
+    - type: linked
+      count: null
+      key: Compendium.dnd5e.equipment24.Item.phbagExplorersPa
+      requiresProficiency: false
+      _id: 4V6S9bzXI3MMYL1z
+      group: pokrXgwlCPluS16b
+      sort: 900000
+    - type: currency
+      count: 5
+      key: gp
+      requiresProficiency: false
+      _id: LQK6eWtONw5v75he
+      group: pokrXgwlCPluS16b
+      sort: 1000000
+  primaryAbility:
+    value:
+      - cha
+    all: true
+  properties: []
+  wealth: '50'
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134375
+  modifiedTime: 1796419744442
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpClasWitch0000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpClasWitch0000'

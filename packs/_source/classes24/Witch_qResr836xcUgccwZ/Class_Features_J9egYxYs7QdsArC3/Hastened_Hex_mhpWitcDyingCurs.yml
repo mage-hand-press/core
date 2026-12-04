@@ -1,0 +1,52 @@
+folder: J9egYxYs7QdsArC3
+name: Hastened Hex
+type: feat
+img: icons/magic/unholy/hand-light-pink.webp
+system:
+  description:
+    value: >-
+      <p>Once per turn when you cast a Hex as a &amp;Reference[Magic] action, you can cast a Witch
+      cantrip that isn’t a Hex and has a casting time of an action as a part of that casting.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2024'
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  activities: {}
+  advancement: {}
+  identifier: hastened-hex
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 9
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134720
+  modifiedTime: 1796419701754
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcDyingCurs
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcDyingCurs'

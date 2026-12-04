@@ -1,0 +1,274 @@
+folder: mz4aWB56C07JXVRx
+name: Hybrid
+type: feat
+img: icons/creatures/abilities/wolf-heads-swirl-purple.webp
+system:
+  description:
+    value: >-
+      <p>While your familiar is within 5 feet of yourself, you can meld with it as a Bonus Action,
+      shape-shifting into a magical hybrid and gaining the following benefits. You remain
+      shape-shifted for 1 minute or until you dismiss the transformation (no action required). When
+      your transformation ends, your familiar reappears within 5 feet of yourself or in the nearest
+      unoccupied space if that space is occupied. Once you use this Grand Hex, you can’t use it
+      again until you finish a Long Rest. You can also restore your use of it by expending a level
+      5+ spell slot (no action required).</p><p><em><strong>Temporary Hit Points.</strong></em> You
+      gain Temporary Hit Points equal to your familiar’s current Hit Points.</p><p><em><strong>Armor
+      Class.</strong></em> Your AC equals 10 plus your Dexterity and Charisma
+      modifiers.</p><p><em><strong>Natural Weapons.</strong></em> You can use your Charisma modifier
+      instead of your Strength modifier for the attack and damage rolls of your Unarmed Strikes.
+      When you deal damage with an Unarmed Strike, it deals 1d10 Force damage instead of the normal
+      damage for your Unarmed Strike.</p><p><em><strong>Extra Attack.</strong></em> You can attack
+      twice instead of once when you take the &amp;Reference[Attack] action on your
+      turn.</p><p><em><strong>Movement.</strong></em> You can use any &amp;Reference[Speed] your
+      familiar possesses.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2024'
+  cover: null
+  crewed: false
+  uses:
+    max: '1'
+    recovery:
+      - period: sr
+        type: recoverAll
+    spent: 0
+  type:
+    value: class
+    subtype: grandHex
+  requirements: Witch
+  properties:
+    - mgc
+  activities:
+    Mn9zPAnEkcSUnMog:
+      type: transform
+      name: Meld
+      _id: Mn9zPAnEkcSUnMog
+      img: ''
+      sort: 100000
+      activation:
+        type: bonus
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: minute
+        expiry: null
+        concentration: false
+        override: false
+        value: '1'
+      effects:
+        - _id: JzV8plunTVXWxWjn
+          uuid: null
+          level: {}
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: self
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      profiles: []
+      settings: null
+      transform:
+        customize: false
+        formless: true
+        mode: form
+        preset: ''
+    H7c2WS0XQcKi4JW3:
+      type: attack
+      name: ''
+      _id: H7c2WS0XQcKi4JW3
+      img: ''
+      sort: 200000
+      activation:
+        type: action
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '5'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      attack:
+        critical:
+          threshold: null
+        flat: false
+        type:
+          value: melee
+          classification: weapon
+        ability: cha
+        bonus: ''
+      damage:
+        critical:
+          bonus: ''
+        includeBase: true
+        parts:
+          - custom:
+              enabled: false
+              formula: ''
+            number: 1
+            denomination: 10
+            bonus: '@mod'
+            modifiers: []
+            types:
+              - bludgeoning
+              - piercing
+              - slashing
+            scaling:
+              number: 1
+  advancement: {}
+  identifier: hybrid
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+effects:
+  - name: Hybrid Form
+    img: icons/creatures/abilities/wolf-heads-swirl-purple.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpHexHybrid0000
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.attributes.ac.formulas
+          type: add
+          value:
+            formula: 10 + @abilities.dex.mod + @abilities.cha.mod
+            shielded: false
+          phase: initial
+          _id: bmxpogmhzT7NZAKK
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    transfer: false
+    _id: JzV8plunTVXWxWjn
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796258334898
+      modifiedTime: 1796258371051
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexHybrid0000.JzV8plunTVXWxWjn'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074159944
+  modifiedTime: 1796421176995
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexHybrid0000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexHybrid0000'

@@ -1,0 +1,168 @@
+folder: hjtQGda0aAdS2ovO
+name: Whispers
+type: feat
+img: icons/magic/unholy/silhouette-light-fire-blue.webp
+system:
+  description:
+    value: >-
+      <p>Unseen voices murmur in your ears at all times. You have &amp;Reference[Telepathy] with a
+      range of 60 feet.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2024'
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  type:
+    value: class
+    subtype: witchCurse
+  requirements: Witch
+  properties: []
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: special
+        value: null
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+        expiry: null
+      effects: []
+      range:
+        value: '30'
+        units: ft
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: ''
+          type: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: null
+      sort: 0
+      flags: {}
+      visibility:
+        level: {}
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+      behaviors: []
+  advancement: {}
+  identifier: whispers
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects:
+  - name: Whispers
+    img: icons/magic/unholy/silhouette-light-fire-blue.webp
+    system:
+      magical: false
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpWitcWhispers0
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes:
+        - key: system.traits.languages.communication.telepathy.value
+          type: upgrade
+          value: 30
+          phase: initial
+          _id: pwTFP0lhN35aaSWy
+          conditions: '{}'
+          replacement: ''
+          priority: null
+      conditions: '{}'
+      rider:
+        statuses: []
+    type: base
+    _id: V89CZsGjcmIeiyRh
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796253169831
+      modifiedTime: 1796253182117
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpWitcWhispers0.V89CZsGjcmIeiyRh'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074176607
+  modifiedTime: 1796420759721
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcWhispers0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcWhispers0'

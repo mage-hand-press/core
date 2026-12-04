@@ -1,0 +1,89 @@
+folder: J9egYxYs7QdsArC3
+name: Grand Hex
+type: feat
+img: icons/magic/symbols/star-inverted-yellow.webp
+system:
+  description:
+    value: >-
+      <p>You have perfected deeply malevolent forms of magic. You gain one Grand Hex of your choice.
+      You gain another Grand Hex when you reach Witch levels 13 (2 Grand Hexes), 15 (3 Grand Hexes),
+      and 17 (4 Grand Hexes). Whenever you gain a Witch level, you can replace one of your Grand
+      Hexes with another one. Grand Hexes are described in the “Grand Hex Options” section later on
+      in the class’s description.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: grand-hex
+  activities: {}
+  advancement:
+    GsGXMlwuF0AjsyyE:
+      _id: GsGXMlwuF0AjsyyE
+      type: ItemChoice
+      configuration:
+        choices:
+          '11':
+            count: 1
+            replacement: false
+          '13':
+            count: 1
+            replacement: false
+          '15':
+            count: 1
+            replacement: false
+          '18':
+            count: 1
+            replacement: false
+        allowDrops: true
+        type: feat
+        pool: []
+        spell: null
+        restriction:
+          list: []
+          school: []
+          type: class
+          subtype: grandHex
+        sorting: a
+      value:
+        added: {}
+        replaced: {}
+      flags: {}
+      hint: <p>By 11th level, you have perfected deeply malevolent forms of magic.</p>
+      name: Choose Grand Hex
+      img: null
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 11
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134762
+  modifiedTime: 1796419873114
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcGrandHex0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcGrandHex0'

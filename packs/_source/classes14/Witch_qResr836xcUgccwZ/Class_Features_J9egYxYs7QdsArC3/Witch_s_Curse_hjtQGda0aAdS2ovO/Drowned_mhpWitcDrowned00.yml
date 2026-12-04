@@ -5,8 +5,8 @@ img: icons/magic/water/bubbles-air-water-pink.webp
 system:
   description:
     value: >-
-      <p>Water fills your lungs, and yet you do not die. You can breathe air and water.
-      Additionally, you have a swimming speed equal to your walking speed.</p>
+      <p>Water fills your lungs, and yet you live. You can breathe underwater and have a Swim Speed
+      equal to your &amp;Reference[Speed].</p>
     chat: ''
   source:
     custom: ''
@@ -92,7 +92,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176444
-  modifiedTime: 1796252689374
+  modifiedTime: 1796420502693
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

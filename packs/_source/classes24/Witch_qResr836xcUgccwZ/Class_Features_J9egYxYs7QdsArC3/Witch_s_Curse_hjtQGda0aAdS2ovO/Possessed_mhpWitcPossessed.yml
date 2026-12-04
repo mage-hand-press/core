@@ -1,0 +1,54 @@
+folder: hjtQGda0aAdS2ovO
+name: Possessed
+type: feat
+img: icons/magic/unholy/strike-hand-glow-pink.webp
+system:
+  description:
+    value: >-
+      <p>Your soul is occupied by a foreign spirit that whispers magical secrets to you and
+      sometimes tries to wrest away your consciousness. You can prepare an extra Witch spell. You
+      can prepare another extra Witch spell when you reach Witch levels 3 (2 spells) and 5 (3
+      spells).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: witchCurse
+  requirements: Witch
+  properties: []
+  identifier: possessed
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074176555
+  modifiedTime: 1796420724438
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcPossessed
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcPossessed'

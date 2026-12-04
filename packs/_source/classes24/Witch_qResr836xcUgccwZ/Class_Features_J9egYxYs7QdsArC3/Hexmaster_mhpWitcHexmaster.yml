@@ -1,0 +1,55 @@
+folder: J9egYxYs7QdsArC3
+name: Hexmaster
+type: feat
+img: icons/magic/symbols/rune-sigil-hook-white-red.webp
+system:
+  description:
+    value: >-
+      <p>You have mastered your foul magic. When you cast a Hex that requires a saving throw, you
+      can cause one target to automatically fail.</p><p>You can use this feature a number of times
+      equal to your Charisma modifier (minimum of once), and you regain all expended uses when you
+      finish a Long Rest. You can also restore one use of it by expending a spell slot (no action
+      required).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: hexmaster
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 20
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134804
+  modifiedTime: 1796419801793
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcHexmaster
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcHexmaster'

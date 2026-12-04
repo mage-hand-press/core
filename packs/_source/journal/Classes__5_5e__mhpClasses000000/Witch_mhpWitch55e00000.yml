@@ -6,14 +6,18 @@ pages:
     type: class
     _id: mhpWitch00000000
     system:
-      item: ''
+      item: Compendium.mage-hand-press-core.classes24.Item.mhpClasWitch0000
       description:
-        value: ''
+        value: >-
+          <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpClasWitch0000
+          caption=false]</p>
         additionalHitPoints: ''
         additionalTraits: ''
         additionalEquipment: ''
         subclass: ''
       subclassItems: []
+      style: ''
+      subclassHeader: ''
     title:
       show: true
       level: 1
@@ -33,9 +37,9 @@ pages:
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.1.1
+      systemVersion: 6.1.2
       createdTime: 1796070802551
-      modifiedTime: 1796070802552
+      modifiedTime: 1796421838109
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
@@ -51,7 +55,28 @@ pages:
     image: {}
     text:
       format: 1
-      content: <p>Grand Hex options appear in alphabetical order.</p>
+      content: >-
+        <p>Grand Hex options appear in alphabetical
+        order.</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpAbominableFam
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexCauldron00
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexCoven00000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexDualHex000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexForcefuPer
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexHybrid0000
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexPoisonAppl
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexPossession
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexWitchsBroo
+        caption=false
+        nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexWitchsHut0
+        caption=false nameStyle=h3]</p>
     video:
       controls: true
       volume: 0.5
@@ -65,7 +90,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1796070820742
-      modifiedTime: 1796070831423
+      modifiedTime: 1796421912780
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null

@@ -5,10 +5,9 @@ img: icons/magic/nature/wolf-paw-glow-small-purple-teal.webp
 system:
   description:
     value: >-
-      <p>Through your curse, you have forgotten the manners and customs of civilized men and gone to
-      live among beasts in the wild. You have proficiency in the Survival skill. Additionally, while
-      you aren’t wearing armor or wielding a shield, your AC equals 12 + your Dexterity
-      modifier.</p>
+      <p>Through your curse, you have forgotten the manners and customs of civilization. You have
+      proficiency in the Survival skill. Additionally, while you aren’t wearing armor, your base
+      Armor Class equals 13 plus your Dexterity modifier.</p>
     chat: ''
   source:
     custom: ''
@@ -116,7 +115,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176465
-  modifiedTime: 1796252748076
+  modifiedTime: 1796420511774
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

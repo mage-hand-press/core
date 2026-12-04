@@ -1,0 +1,138 @@
+folder: mz4aWB56C07JXVRx
+name: Coven
+type: feat
+img: icons/magic/unholy/orb-swirling-teal.webp
+system:
+  description:
+    value: >-
+      <p>You can induct others into your insidious coven.</p><p><em><strong>Forming a
+      Coven.</strong></em> By performing a special ritual over the course of 8 hours, which can be
+      done during a Long Rest, you can intermingle your cursed magic with a willing creature which
+      then enters into your coven. Your coven can have up to three members, including
+      yourself.</p><p><em><strong>Coven Range.</strong></em> A member of your coven only gains
+      access to this feature’s benefits if it is within 30 feet of another coven
+      member.</p><p><em><strong>Prepared Coven Spells.</strong></em> Coven members temporarily
+      prepare the spells of the Coven Spells table, which don’t count against the number of spells
+      they can prepare. These spells must be a level for which a coven member has spell slots. A
+      coven member that lacks the Spellcasting and Pact Magic features only prepares level 1
+      spells.</p><p><em><strong>Shared Spell Slots.</strong></em> Coven members gain access to a
+      shared pool of five spell slots—one of each level, from 1 to 5—which they can use to cast
+      spells as normal. Expended spell slots are regained when all members of the coven finish a
+      Long Rest.</p><p><em><strong>Spellcasting Ability.</strong></em> A coven member uses its own
+      spellcasting ability for Coven Spells. A coven member that lacks the Spellcasting and Pact
+      Magic features chooses Intelligence, Wisdom, or Charisma for its spellcasting ability when it
+      enters the
+      coven.</p><p>@Embed[Compendium.mage-hand-press-core.journal.JournalEntry.mhpEmbeds55e0000.JournalEntryPage.mhpCovenSpells00
+      cite=false table]</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2024'
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  type:
+    value: class
+    subtype: grandHex
+  requirements: Witch
+  properties:
+    - mgc
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: utility
+      activation:
+        type: hour
+        value: 8
+        condition: ''
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+        expiry: null
+      effects: []
+      range:
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: '1'
+          type: willing
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      roll:
+        formula: ''
+        name: ''
+        prompt: false
+        visible: false
+      img: ''
+      sort: 0
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      behaviors: []
+      name: Perform Ritual
+  advancement: {}
+  identifier: coven
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074159888
+  modifiedTime: 1796421441963
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexCoven00000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexCoven00000'

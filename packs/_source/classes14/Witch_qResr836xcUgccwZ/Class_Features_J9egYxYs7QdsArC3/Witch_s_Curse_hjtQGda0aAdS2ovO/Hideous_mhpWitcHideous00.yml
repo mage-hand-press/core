@@ -6,9 +6,9 @@ system:
   description:
     value: >-
       <p>Your appearance is ghastly to behold. You have proficiency in the Intimidation skill. When
-      you roll initiative, you can choose one Humanoid you can see to scare. That creature must make
-      a Wisdom saving throw against your spell save DC or be &amp;Reference[frightened
-      apply=false]{frightened} of you until the end of your next turn.</p>
+      you roll Initiative, you can choose one creature you can see within 30 feet of yourself to
+      scare. That creature must succeed on a Wisdom saving throw against your spell save DC or have
+      the &amp;Reference[Frightened apply=false] condition until the end of its turn.</p>
     chat: ''
   source:
     custom: ''
@@ -134,7 +134,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176486
-  modifiedTime: 1796253032469
+  modifiedTime: 1796420522997
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

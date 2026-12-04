@@ -86,7 +86,7 @@ system:
         identifier: ''
       behaviors: []
       name: ''
-  identifier: obfuscate
+  identifier: hex-obfuscate
   requirements: Witch
   prerequisites:
     level: null
@@ -105,7 +105,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167923
-  modifiedTime: 1796409217118
+  modifiedTime: 1796420423590
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

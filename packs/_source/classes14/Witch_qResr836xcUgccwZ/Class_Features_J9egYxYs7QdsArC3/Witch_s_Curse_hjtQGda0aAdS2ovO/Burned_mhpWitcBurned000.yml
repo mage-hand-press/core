@@ -5,10 +5,10 @@ img: icons/magic/fire/flame-burning-hand-purple.webp
 system:
   description:
     value: >-
-      <p>Almost all of your body has been scorched by arcane flames, leaving you with striking black
-      scars and embers of magic that burn under the skin. As a result, you have resistance to fire
-      damage, and you know the <em>@UUID[Compendium.dnd5e.spells.eCPQuQkIabFKTl9u]{produce
-      flame}</em> cantrip, which doesn’t count against your number of cantrips known.</p>
+      <p>Your body has been scorched by arcane flames, leaving you with striking scars and embers
+      burning under your skin. You have Resistance to Fire damage, and you know the
+      <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplProduceFla]{Produce Flame}</em> cantrip, which
+      doesn’t count against your number of cantrips known.</p>
     chat: ''
   source:
     custom: ''
@@ -79,7 +79,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176429
-  modifiedTime: 1796252631612
+  modifiedTime: 1796420486960
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

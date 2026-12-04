@@ -5,11 +5,10 @@ img: icons/magic/unholy/strike-hand-glow-pink.webp
 system:
   description:
     value: >-
-      <p>Your soul is occupied by a foreign spirit that sometimes tries to wrest away your
-      consciousness. However, while you sleep, the spirit whispers magical secrets to you. You learn
-      an additional witch spell at a level for which you have spell slots at 1st level, and again at
-      4th level, 8th level, and 12th level. These spells don’t count against your number of spells
-      known.</p>
+      <p>Your soul is occupied by a foreign spirit that whispers magical secrets to you and
+      sometimes tries to wrest away your consciousness. You can prepare an extra Witch spell. You
+      can prepare another extra Witch spell when you reach Witch levels 3 (2 spells) and 5 (3
+      spells).</p>
     chat: ''
   source:
     custom: ''
@@ -41,10 +40,10 @@ effects: []
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176555
-  modifiedTime: 1796074176556
+  modifiedTime: 1796420572070
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

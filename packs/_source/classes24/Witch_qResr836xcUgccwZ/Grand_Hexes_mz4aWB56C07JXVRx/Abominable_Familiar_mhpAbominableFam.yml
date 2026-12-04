@@ -1,0 +1,55 @@
+folder: mz4aWB56C07JXVRx
+name: Abominable Familiar
+type: feat
+_id: mhpAbominableFam
+img: systems/dnd5e/icons/svg/items/feature.svg
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <p>As a Magic action, you can shape-shift your familiar into an abominable monster. This
+      transformation lasts for 1 hour or until your Concentration ends. Your familiar uses the
+      <strong>@UUID[Compendium.mage-hand-press-core.actors24.Actor.mhpAbominableFam]{Abominable
+      Familiar}</strong> stat block and retains none of the benefits of the Familiar feature, except
+      for Spell Channeling and Synchronized Turns. On its turn, the familiar can use
+      Multiattack.</p><p>Once you use this Grand Hex, you can’t use it again until you finish a Long
+      Rest. You can also restore your use of it by expending a level 5+ spell slot (no action
+      required).</p><p>@Embed[Compendium.mage-hand-press-core.actors24.Actor.mhpAbominableFam
+      caption=false statblock]</p>
+    chat: ''
+  identifier: abominable-familiar
+  source:
+    revision: 1
+    rules: '2024'
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+  properties:
+    - mgc
+  requirements: Witch
+  type:
+    value: class
+    subtype: grandHex
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  createdTime: 1796420834029
+  modifiedTime: 1796421801915
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!mhpAbominableFam'

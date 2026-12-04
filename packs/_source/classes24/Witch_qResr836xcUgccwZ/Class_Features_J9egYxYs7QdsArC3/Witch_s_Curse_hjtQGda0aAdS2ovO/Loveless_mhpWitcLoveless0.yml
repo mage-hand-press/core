@@ -1,0 +1,65 @@
+folder: hjtQGda0aAdS2ovO
+name: Loveless
+type: feat
+img: icons/magic/life/heart-hand-gold-green.webp
+system:
+  description:
+    value: >-
+      <p>You are cursed to never find true love. You have &amp;Reference[Immunity] to the
+      &amp;Reference[Charmed apply=false] condition.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 2
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: witchCurse
+  requirements: Witch
+  properties: []
+  identifier: loveless
+  activities: {}
+  advancement:
+    Mz5RENiebGlSsYIx:
+      name: ''
+      type: Trait
+      _id: Mz5RENiebGlSsYIx
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - ci:charmed
+        mode: default
+      flags: {}
+      level: 1
+      hint: ''
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074176539
+  modifiedTime: 1796420715310
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcLoveless0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcLoveless0'

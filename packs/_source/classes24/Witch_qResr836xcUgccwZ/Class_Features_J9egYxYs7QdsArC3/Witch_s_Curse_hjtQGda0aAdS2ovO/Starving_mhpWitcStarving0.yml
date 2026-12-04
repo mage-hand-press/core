@@ -1,0 +1,70 @@
+folder: hjtQGda0aAdS2ovO
+name: Starving
+type: feat
+img: icons/creatures/abilities/mouth-teeth-human.webp
+system:
+  description:
+    value: >-
+      <p>No matter how much you eat, food turns to ash in your mouth. Your curse nourishes you at
+      the edge of starvation, and you are constantly wracked by pangs of hunger. Forgoing food and
+      drink doesn’t give you levels of &amp;Reference[Exhaustion apply=false]. Additionally, you
+      have &amp;Reference[Resistance] to Poison damage and you have Advantage on saving throws you
+      make to avoid or end the &amp;Reference[Poisoned apply=false] condition.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 2
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: witchCurse
+  requirements: Witch
+  properties: []
+  identifier: starving
+  activities: {}
+  advancement:
+    z9mzz2iWwY0Iayh0:
+      name: ''
+      type: Trait
+      _id: z9mzz2iWwY0Iayh0
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - ci:dehydration
+          - ci:malnutrition
+          - ci:poisoned
+        mode: default
+      flags: {}
+      level: 1
+      hint: ''
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074176573
+  modifiedTime: 1796420743622
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcStarving0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcStarving0'

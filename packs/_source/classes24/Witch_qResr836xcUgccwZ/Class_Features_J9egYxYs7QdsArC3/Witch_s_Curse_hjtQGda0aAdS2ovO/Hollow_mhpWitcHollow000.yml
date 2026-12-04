@@ -1,0 +1,130 @@
+folder: hjtQGda0aAdS2ovO
+name: Hollow
+type: feat
+img: icons/magic/death/skull-energy-light-purple.webp
+system:
+  description:
+    value: >-
+      <p>Your soul has been divorced from your body, trapping you in a limbo between life and death.
+      Whenever you or your familiar reduces an enemy to 0 Hit Points, you gain Temporary Hit Points
+      equal to your Charisma modifier + your Witch level (minimum of 1).</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2024'
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  type:
+    value: class
+    subtype: witchCurse
+  requirements: Witch
+  properties: []
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: heal
+      activation:
+        type: ''
+        value: null
+        condition: when you or your familiar reduces a hostile creature to 0 hit points
+        override: false
+      consumption:
+        targets: []
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+        expiry: null
+      effects: []
+      range:
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: '1'
+          type: creature
+          choice: false
+          special: you or your familiar
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      healing:
+        number: null
+        denomination: null
+        bonus: ''
+        types:
+          - temphp
+        custom:
+          enabled: true
+          formula: max(1, @abilities.cha.mod + @classes.witch.levels)
+        scaling:
+          mode: whole
+          number: null
+          formula: ''
+        modifiers: []
+      img: ''
+      sort: 0
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      behaviors: []
+      name: ''
+  advancement: {}
+  identifier: hollow
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074176504
+  modifiedTime: 1796420685734
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcHollow000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcHollow000'

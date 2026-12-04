@@ -1,0 +1,126 @@
+folder: hjtQGda0aAdS2ovO
+name: Feral
+type: feat
+img: icons/magic/nature/wolf-paw-glow-small-purple-teal.webp
+system:
+  description:
+    value: >-
+      <p>Through your curse, you have forgotten the manners and customs of civilization. You have
+      proficiency in the Survival skill. Additionally, while you aren’t wearing armor, your base
+      Armor Class equals 13 plus your Dexterity modifier.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 2
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: witchCurse
+  requirements: Witch
+  properties: []
+  identifier: feral
+  activities: {}
+  advancement:
+    8OsxURqPJ5bdhgSq:
+      name: ''
+      type: Trait
+      _id: 8OsxURqPJ5bdhgSq
+      configuration:
+        allowReplacements: false
+        choices: []
+        grants:
+          - skills:sur
+        mode: default
+      flags: {}
+      level: 1
+      hint: ''
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: false
+    _id: igFrUzzfvJ661cwS
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Feral
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796074176465
+      modifiedTime: 1796252764483
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/magic/nature/wolf-paw-glow-small-purple-teal.webp
+    type: base
+    system:
+      changes:
+        - key: system.attributes.ac.formulas
+          value:
+            formula: 12 + @abilities.dex.mod
+            armored: false
+            shielded: false
+          priority: null
+          type: add
+          phase: initial
+          _id: hPLCexu31BbZlU5h
+          conditions: '{}'
+          replacement: ''
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: '{}'
+      magical: false
+      rider:
+        statuses: []
+    sort: 0
+    start:
+      combat: null
+      round: null
+      time: 0
+      turn: null
+      combatant: null
+      initiative: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpWitcFeral0000.igFrUzzfvJ661cwS'
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074176465
+  modifiedTime: 1796420663575
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcFeral0000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcFeral0000'

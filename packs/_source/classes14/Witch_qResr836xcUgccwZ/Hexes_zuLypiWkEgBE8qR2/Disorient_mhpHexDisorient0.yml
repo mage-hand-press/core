@@ -152,7 +152,7 @@ system:
         identifier: ''
       behaviors: []
       name: Penalize Roll
-  identifier: disorient
+  identifier: hex-disorient
   requirements: Witch
   prerequisites:
     level: null
@@ -171,7 +171,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167757
-  modifiedTime: 1796409262091
+  modifiedTime: 1796420448292
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

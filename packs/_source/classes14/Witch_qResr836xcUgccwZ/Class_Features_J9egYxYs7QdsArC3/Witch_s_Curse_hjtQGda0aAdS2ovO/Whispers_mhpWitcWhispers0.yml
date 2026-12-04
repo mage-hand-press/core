@@ -5,10 +5,8 @@ img: icons/magic/unholy/silhouette-light-fire-blue.webp
 system:
   description:
     value: >-
-      <p>Unseen voices murmur in your ears at all times. As such, you can telepathically speak to
-      any creature you can see within 30 feet of you. You don’t need to share a language with the
-      creature for it to understand your telepathy, but the creature must be able to understand at
-      least one language.</p>
+      <p>Unseen voices murmur in your ears at all times. You have Telepathy with a range of 60
+      feet.</p>
     chat: ''
   source:
     custom: ''
@@ -156,10 +154,10 @@ effects:
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176607
-  modifiedTime: 1796074176608
+  modifiedTime: 1796420605414
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

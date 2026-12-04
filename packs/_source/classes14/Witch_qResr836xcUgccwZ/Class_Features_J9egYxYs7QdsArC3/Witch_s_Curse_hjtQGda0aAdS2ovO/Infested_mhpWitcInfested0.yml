@@ -6,11 +6,11 @@ system:
   description:
     value: >-
       <p>You are constantly followed by vermin, like insects and rats, which crawl on your skin and
-      swarm in your wake. As a result, you are immune to disease.</p><p>Additionally, you can
-      command these pests as your own. Starting at 2nd level, you can choose the form of a
-      @UUID[Compendium.dnd5e.monsters.8ihbbjkaOFTPbI73]{swarm of rats} for your familiar. Starting
-      at 7th level, you can choose a @UUID[Compendium.dnd5e.monsters.S0zDrv6lbnwWaz9E]{swarm of
-      insects}.</p>
+      swarm in your wake. Beasts have Disadvantage on attacks against you. Additionally, you can
+      command these pests as your own. At Witch level 2, you can choose the form of a
+      <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSwarmOfInsects]{Swarm of Insects}</strong> or
+      a <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSwarmOfRats000]{Swarm of Rats}</strong> for
+      your familiar.</p>
     chat: ''
   source:
     custom: ''
@@ -211,7 +211,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176521
-  modifiedTime: 1796255402384
+  modifiedTime: 1796420551358
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

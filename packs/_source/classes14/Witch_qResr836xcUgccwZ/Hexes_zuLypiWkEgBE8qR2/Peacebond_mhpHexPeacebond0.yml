@@ -147,7 +147,7 @@ system:
         visible: true
         ability: str
         bonus: ''
-  identifier: peacebond
+  identifier: hex-peacebond
   requirements: Witch
   prerequisites:
     level: null
@@ -166,7 +166,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167939
-  modifiedTime: 1796409211821
+  modifiedTime: 1796420421190
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

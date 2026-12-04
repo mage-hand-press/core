@@ -1,0 +1,237 @@
+folder: mz4aWB56C07JXVRx
+name: Witch's Broom
+type: feat
+img: icons/tools/hand/broom-straw-brown.webp
+system:
+  description:
+    value: >-
+      <p>You can take a &amp;Reference[Magic] action to enchant a mundane object—such as a broom,
+      cauldron, or rug—with the power of flight. While holding this item, you have a Fly Speed of 60
+      feet. This object remains enchanted until you use this Grand Hex to enchant a different
+      object.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 1
+    rules: '2024'
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    recovery: []
+    spent: 0
+  type:
+    value: class
+    subtype: grandHex
+  requirements: Witch
+  properties:
+    - mgc
+  activities:
+    LWbrlJbrXNNCyMMk:
+      type: enchant
+      name: ''
+      _id: LWbrlJbrXNNCyMMk
+      img: ''
+      sort: 100000
+      activation:
+        type: action
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects:
+        - _id: RunmTqRCZyCTfUOF
+          uuid: null
+          level:
+            min: null
+            max: null
+          riders:
+            activity: []
+            effect:
+              - tBl80qgbPFivzanU
+            item: []
+      flags: {}
+      range:
+        units: touch
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: object
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: true
+        identifier: ''
+      enchant:
+        self: false
+      restrictions:
+        allowMagical: true
+        categories: []
+        properties: []
+        type: ''
+  advancement: {}
+  identifier: witchs-broom
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+effects:
+  - origin: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    disabled: false
+    _id: tBl80qgbPFivzanU
+    tint: '#ffffff'
+    transfer: true
+    flags: {}
+    name: Witch's Broom
+    description: ''
+    statuses: []
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796074160024
+      modifiedTime: 1796259053945
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    img: icons/commodities/cloth/cloth-patterned-orange.webp
+    type: base
+    system:
+      changes:
+        - key: system.attributes.movement.speeds.fly
+          value: 60
+          priority: null
+          type: upgrade
+          phase: initial
+          _id: qc8ub9B7hQfwWx4v
+          conditions: '{}'
+          replacement: ''
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      conditions: |-
+        [{
+          "o": "NOT",
+          "v": {
+            "k": "attributes.ac.equippedArmor.system.type.value",
+            "o": "in",
+            "v": ["medium", "heavy"]
+          }
+        }, {
+          "k": "attributes.ac.equippedShield",
+          "o": "empty"
+        }]
+      magical: false
+      rider:
+        statuses: []
+    sort: 0
+    start: null
+    showIcon: 1
+    folder: null
+    _key: '!items.effects!mhpHexWitchsBroo.tBl80qgbPFivzanU'
+  - type: enchantment
+    name: Witch's Broom
+    img: icons/tools/hand/broom-straw-brown.webp
+    disabled: true
+    transfer: false
+    _id: RunmTqRCZyCTfUOF
+    system:
+      changes: []
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      magical: true
+      rider:
+        activities: []
+        effects: []
+        items: []
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796258941548
+      modifiedTime: 1796258941548
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexWitchsBroo.RunmTqRCZyCTfUOF'
+flags:
+  dnd5e:
+    riders:
+      effect:
+        - tBl80qgbPFivzanU
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074160024
+  modifiedTime: 1796420906963
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexWitchsBroo
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexWitchsBroo'

@@ -5,9 +5,9 @@ img: icons/magic/perception/orb-crystal-ball-scrying.webp
 system:
   description:
     value: >-
-      <p>You are cursed to have terrible visions of the future, presaging the death of your friends,
-      family, and yourself. Though many of these visions are cruel deceptions, they are sometimes
-      grimly accurate. You can add your Charisma modifier to your initiative rolls.</p>
+      <p>You are cursed to have grimly accurate visions of the future, presaging the death of your
+      friends, your family, and yourself. You gain a bonus to Initiative rolls equal to your
+      Charisma modifier (minimum bonus of +1).</p>
     chat: ''
   source:
     custom: ''
@@ -90,10 +90,10 @@ effects:
 flags: {}
 _stats:
   systemId: dnd5e
-  systemVersion: 6.1.1
+  systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176590
-  modifiedTime: 1796074176591
+  modifiedTime: 1796420597685
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

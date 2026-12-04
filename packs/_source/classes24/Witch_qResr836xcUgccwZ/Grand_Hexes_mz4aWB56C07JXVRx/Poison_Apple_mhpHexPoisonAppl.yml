@@ -1,0 +1,426 @@
+folder: mz4aWB56C07JXVRx
+name: Poison Apple
+type: feat
+img: icons/consumables/fruit/apple-ripe-red.webp
+system:
+  description:
+    value: >-
+      <p>As a &amp;Reference[Magic] action, you can produce a magical apple out of thin air. You
+      determine the apple’s appearance, such as a ruby-red color or a crystalline skin. The apple
+      shrivels and becomes nonmagical if it isn’t eaten within 24 hours. Once you produce an apple,
+      you can’t produce another one until you finish a Long Rest.</p><p><em><strong>Eating the
+      Apple.</strong></em> You can take a Bonus Action to eat the apple, granting the following
+      benefits.</p><div class="subfeature"><p><strong>Hit Points.</strong> You regain Hit Points
+      equal to twice your Witch level plus your Charisma modifier.</p><p><strong>Regain a Spell
+      Slot.</strong> You regain an expended spell slot of level 5 or lower.</p><p><strong>End
+      Condition.</strong> You can remove one of the following conditions from yourself:
+      &amp;Reference[Blinded apply=false], &amp;Reference[Deafened apply=false],
+      &amp;Reference[Paralyzed apply=false] (if the apple is fed to you as an action), or
+      &amp;Reference[Poisoned apply=false].</p></div><p><em><strong>Another Creature Eating the
+      Apple.</strong></em> If a creature other than yourself eats the apple, it doesn’t gain any
+      benefits. Instead, it must succeed on a Wisdom saving throw against your spell save DC with
+      Disadvantage or suffer the following effects.</p><div
+      class="subfeature"><p><strong>Poisoned.</strong> The creature has the &amp;Reference[Poisoned
+      apply=false] condition for 24 hours.</p><p><strong>Hit Point Loss.</strong> At the end of each
+      hour while the creature has the Poisoned condition, it takes 4d8 Necrotic damage and its Hit
+      Point maximum is reduced by an amount equal to the Necrotic damage taken. This damage ignores
+      &amp;Reference[Resistance] and &amp;Reference[Immunity]. If this reduction causes the creature
+      to drop to 0 Hit Points, the creature instead drops to 1 Hit Point and has the
+      &amp;Reference[Unconscious apply=false] condition, falling into a catatonic sleep for 1 year.
+      A <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplRemoveCurs]{Remove Curse}</em> spell or
+      similar magic can awaken this creature early.</p></div>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 2
+    rules: '2024'
+  cover: null
+  crewed: false
+  uses:
+    max: '1'
+    recovery:
+      - period: lr
+        type: recoverAll
+    spent: 0
+  type:
+    value: class
+    subtype: grandHex
+  requirements: Witch
+  properties:
+    - mgc
+  activities:
+    dnd5eactivity000:
+      _id: dnd5eactivity000
+      type: heal
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: spellSlots
+            value: '-1'
+            target: '1'
+            scaling:
+              mode: level
+        scaling:
+          allowed: true
+          max: '5'
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        concentration: false
+        value: ''
+        units: inst
+        special: ''
+        override: false
+        expiry: null
+      effects: []
+      range:
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: ''
+          type: self
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      healing:
+        number: null
+        denomination: null
+        bonus: ''
+        types:
+          - healing
+        custom:
+          enabled: true
+          formula: 2 * @classes.witch.levels + @abilities.cha.mod
+        scaling:
+          mode: whole
+          number: null
+          formula: ''
+        modifiers: []
+      img: ''
+      sort: 0
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      behaviors: []
+      name: Eat Apple
+    dnd5eactivity100:
+      _id: dnd5eactivity100
+      type: save
+      activation:
+        type: action
+        value: 1
+        condition: ''
+        override: false
+      consumption:
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+        scaling:
+          allowed: false
+          max: ''
+        spellSlot: true
+      description:
+        chatFlavor: ''
+        value: ''
+      duration:
+        concentration: false
+        value: '24'
+        units: hour
+        special: ''
+        override: false
+        expiry: null
+      effects:
+        - _id: Ob8Y4bYJE4MRmCuN
+          uuid: null
+          level: {}
+          onSave: false
+      range:
+        units: self
+        special: ''
+        override: false
+      target:
+        template:
+          count: ''
+          contiguous: false
+          type: ''
+          size: ''
+          width: ''
+          height: ''
+          units: ft
+          stationary: false
+        affects:
+          count: ''
+          type: ''
+          choice: false
+          special: ''
+        prompt: true
+        override: false
+      uses:
+        spent: 0
+        max: ''
+        recovery: []
+      damage:
+        onSave: none
+        parts:
+          - custom:
+              enabled: true
+              formula: 4d8
+            number: null
+            denomination: null
+            bonus: ''
+            modifiers: []
+            types: []
+            scaling:
+              number: 1
+      save:
+        ability:
+          - wis
+        dc:
+          calculation: spellcasting
+          formula: ''
+        visible: true
+        bonus: ''
+      img: ''
+      sort: 0
+      flags: {}
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      behaviors: []
+      name: Feed Apple
+    XqS590P6BTi0KoNx:
+      type: enchant
+      name: Produce Apple
+      _id: XqS590P6BTi0KoNx
+      img: ''
+      sort: -100000
+      activation:
+        type: action
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects:
+        - _id: 3g6EDLDdyKpZQjuT
+          uuid: null
+          level:
+            min: null
+            max: null
+          riders:
+            activity:
+              - dnd5eactivity000
+              - dnd5eactivity100
+            effect: []
+            item: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      enchant:
+        self: true
+      restrictions:
+        allowMagical: false
+        categories: []
+        properties: []
+        type: ''
+  advancement: {}
+  identifier: poison-apple
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+effects:
+  - type: enchantment
+    name: Poison Apple
+    img: icons/consumables/fruit/apple-ripe-red.webp
+    disabled: true
+    transfer: false
+    _id: 3g6EDLDdyKpZQjuT
+    system:
+      changes: []
+      origin:
+        actor: null
+        behavior: null
+        effect: null
+        item: null
+        message: null
+      magical: false
+      rider:
+        activities: []
+        effects: []
+        items: []
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    origin: null
+    tint: '#ffffff'
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796258556939
+      modifiedTime: 1796258564813
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexPoisonAppl.3g6EDLDdyKpZQjuT'
+  - name: Poisoned
+    img: icons/consumables/fruit/apple-ripe-red.webp
+    system:
+      origin:
+        item: Compendium.mage-hand-press-core.classes24.Item.mhpHexPoisonAppl
+        actor: null
+        behavior: null
+        effect: null
+        message: null
+      changes: []
+      conditions: '{}'
+      magical: true
+      rider:
+        statuses: []
+    transfer: false
+    _id: Ob8Y4bYJE4MRmCuN
+    type: base
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: >-
+      <p>You are &amp;Reference[poisoned apply=false]{poisoned} for up to 24 hours. For each hour
+      you are poisoned, you lose [[/r 4d8]] hit points. This loss can’t be reduced or avoided. If
+      this reduction causes you to drop to 0 hit points, you instead drop to 1 hit point and fall
+      into a catatonic sleep, remaining &amp;Reference[unconscious apply=false]{unconscious} for up
+      to 7 days. A <em>@UUID[Compendium.dnd5e.spells.XZhdgVK3cLoxNCQl]{remove curse}</em> spell or
+      similar magic can awaken you early.</p>
+    origin: null
+    tint: '#ffffff'
+    statuses:
+      - cursed
+      - poisoned
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags: {}
+    _stats:
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796258634801
+      modifiedTime: 1796258701566
+      lastModifiedBy: magehandpress000
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!mhpHexPoisonAppl.Ob8Y4bYJE4MRmCuN'
+flags:
+  dnd5e:
+    riders:
+      activity:
+        - dnd5eactivity000
+        - dnd5eactivity100
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074159968
+  modifiedTime: 1796421103659
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexPoisonAppl
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexPoisonAppl'

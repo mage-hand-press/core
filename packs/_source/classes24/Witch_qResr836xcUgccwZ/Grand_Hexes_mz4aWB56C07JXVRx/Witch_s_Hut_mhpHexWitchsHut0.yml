@@ -1,0 +1,212 @@
+folder: mz4aWB56C07JXVRx
+name: Witch's Hut
+type: feat
+img: modules/mage-hand-press-valdas-spire-of-secrets/assets/portraits/witch-hut.webp
+system:
+  description:
+    value: >-
+      <p>You can perform a ritual over the course of 8 hours, which can be done during a Long Rest,
+      to enchant a structure that fits within a 15-foot Cube, animating it as a Huge object, as per
+      the <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplAnimateObj]{Animate Objects}</em> spell.
+      The structure walks using a pair of magical legs.</p><p>The entrance to the structure is
+      linked to an extradimensional dwelling, as per the
+      <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplDemiplane0]{Demiplane}</em> spell. You can
+      command the structure from inside this dwelling. If the structure is destroyed, the
+      extradimensional dwelling is unharmed, but any creatures inside it are expelled into the
+      unoccupied spaces nearest to the entrance.</p><p>As a &amp;Reference[Magic] action, you can
+      teleport the structure to an unoccupied space you can see within 60 feet of you. Once you
+      teleport the structure, you can’t do so again until you finish a Long Rest.</p><p>You can
+      repeat the ritual to end the enchantment on your previous structure and enchant a new one.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    revision: 2
+    rules: '2024'
+  cover: null
+  crewed: false
+  uses:
+    max: '1'
+    recovery:
+      - period: lr
+        type: recoverAll
+    spent: 0
+  type:
+    value: class
+    subtype: grandHex
+  requirements: Witch
+  properties:
+    - mgc
+  activities:
+    3yWMOv5OH9o3Snkz:
+      type: summon
+      name: ''
+      _id: 3yWMOv5OH9o3Snkz
+      img: ''
+      sort: 0
+      activation:
+        type: hour
+        override: false
+        condition: ''
+        value: 24
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets: []
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: disp
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: object
+          count: '1'
+          special: that can fit within a 15-foot cube
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      bonuses:
+        ac: ''
+        hd: ''
+        hp: ''
+        attackDamage: ''
+        saveDamage: ''
+        healing: ''
+      creatureSizes: []
+      creatureTypes: []
+      match:
+        attacks: false
+        disposition: true
+        proficiency: false
+        saves: false
+        ability: ''
+      profiles:
+        - count: ''
+          name: ''
+          _id: 4v4jWF1KZR57l7NU
+          uuid: Compendium.mage-hand-press-core.actors14.Actor.mhpWitchsHut0000
+          level:
+            min: null
+            max: null
+          types: []
+      summon:
+        prompt: true
+        mode: ''
+      tempHP: ''
+    ZNb8B12rh7WH114a:
+      type: teleport
+      name: ''
+      _id: ZNb8B12rh7WH114a
+      img: ''
+      sort: 100000
+      activation:
+        type: action
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '60'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: object
+          count: '1'
+          special: the structure
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      teleport:
+        override: true
+        units: ft
+  advancement: {}
+  identifier: witchs-hut
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074160041
+  modifiedTime: 1796420947379
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexWitchsHut0
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexWitchsHut0'

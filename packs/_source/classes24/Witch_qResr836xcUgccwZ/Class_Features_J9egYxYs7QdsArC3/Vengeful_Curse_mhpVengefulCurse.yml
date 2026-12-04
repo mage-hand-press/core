@@ -1,0 +1,54 @@
+folder: J9egYxYs7QdsArC3
+name: Vengeful Curse
+type: feat
+_id: mhpVengefulCurse
+img: systems/dnd5e/icons/svg/items/feature.svg
+system:
+  activities: {}
+  uses:
+    spent: 0
+    recovery: []
+    max: ''
+  advancement: {}
+  description:
+    value: >-
+      <p>When an enemy you can see within 60 feet of yourself deals damage that causes you or an
+      ally you can see within 60 feet of yourself to become &amp;Reference[Bloodied apply=false],
+      you can take a Reaction to curse the enemy. Until the end of your next turn, the cursed
+      creature has Disadvantage on &amp;Reference[D20 Test]{D20 Tests}.</p><p>Once you use this
+      feature, you can’t use it again until you finish a Long Rest.</p>
+    chat: ''
+  identifier: vengeful-curse
+  source:
+    revision: 1
+    rules: '2024'
+    book: ''
+    page: ''
+    custom: ''
+    license: ''
+  crewed: false
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 18
+  properties: []
+  requirements: Witch
+  type:
+    value: class
+    subtype: ''
+effects: []
+sort: 0
+ownership:
+  default: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  createdTime: 1796419735014
+  modifiedTime: 1796419911012
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!items!mhpVengefulCurse'

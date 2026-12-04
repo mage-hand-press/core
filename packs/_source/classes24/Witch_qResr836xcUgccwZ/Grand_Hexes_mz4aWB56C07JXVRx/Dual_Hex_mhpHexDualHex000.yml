@@ -1,0 +1,56 @@
+folder: mz4aWB56C07JXVRx
+name: Dual Hex
+type: feat
+img: icons/magic/unholy/projectiles-binary-pink.webp
+system:
+  description:
+    value: >-
+      <p>When you cast a Hex as a &amp;Reference[Magic] action, you can cast a second Hex or cast
+      the original Hex a second time targeting a different creature as a part of the same action.
+      Both Hexes must have a casting time of an action. When you Cackle, you extend the duration of
+      both Hexes by 1 round.</p><p>Each target affected by your Hexes counts as being the sole
+      target of your Hex for Insidious Spell and other Witch features.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: grandHex
+  requirements: Witch
+  properties:
+    - mgc
+  identifier: dual-hex
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: null
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074159906
+  modifiedTime: 1796421210303
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpHexDualHex000
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpHexDualHex000'

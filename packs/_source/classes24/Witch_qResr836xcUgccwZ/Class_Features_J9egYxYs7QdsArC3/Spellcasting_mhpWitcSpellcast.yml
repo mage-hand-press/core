@@ -1,0 +1,77 @@
+folder: J9egYxYs7QdsArC3
+name: Spellcasting
+type: feat
+img: icons/magic/unholy/orb-hands-pink.webp
+system:
+  description:
+    value: >-
+      <p>You have learned to mold and reshape the magic that curses you into
+      spells.</p><p><em><strong>Cantrips.</strong></em> You know two cantrips of your choice from
+      the Witch spell list. <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplChillTouch]{Chill
+      Touch}</em> and <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplMinorIllus]{Minor
+      Illusion}</em> are recommended. You can choose Hexes when you pick Witch
+      cantrips.</p><p>Whenever you gain a Witch level, you can replace one of your cantrips with
+      another cantrip of your choice from the Witch spell list.</p><p>When you reach Witch levels 4
+      and 10, you learn another cantrip of your choice from the Witch spell list, as shown in the
+      Cantrips column of the Witch Features table.</p><p><em><strong>Spell Slots.</strong></em> The
+      Witch Features table shows how many spell slots you have to cast your level 1+ spells. You
+      regain all expended slots when you finish a Long Rest.</p><p><em><strong>Prepared Spells of
+      Level 1+.</strong></em> You prepare the list of level 1+ spells that are available for you to
+      cast with this feature. To start, choose two level 1 spells from the Witch spell list.
+      <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplTashasHide]{Hideous Laughter}</em> and
+      <em>@UUID[Compendium.dnd5e.spells24.Item.phbsplThunderwav]{Thunderwave}</em> are
+      recommended.</p><p>The number of spells on your list increases as you gain Witch levels, as
+      shown in the Prepared Spells column of the Witch Features table. Whenever that number
+      increases, choose additional spells from the Witch spell list until the number of spells on
+      your list matches the number on the table. The chosen spells must be of a level for which you
+      have spell slots.</p><p>If another Witch feature gives you spells that you always have
+      prepared, those spells don’t count against the number of spells you can prepare with this
+      feature, but those spells otherwise count as Witch spells for you.</p><p><em><strong>Changing
+      Your Prepared Spells.</strong></em> Whenever you gain a Witch level, you can replace one spell
+      on your list with another Witch spell for which you have spell
+      slots.</p><p><em><strong>Spellcasting Ability.</strong></em> Charisma is your spellcasting
+      ability for your Witch spells.</p><p><em><strong>Spellcasting Focus.</strong></em> You can use
+      an Arcane Focus as a Spellcasting Focus for your Witch spells.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: spellcasting
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 1
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134426
+  modifiedTime: 1796420347138
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcSpellcast
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcSpellcast'

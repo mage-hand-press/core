@@ -5,10 +5,11 @@ img: icons/creatures/abilities/mouth-teeth-human.webp
 system:
   description:
     value: >-
-      <p>No matter how much you eat, food turns to ash in your mouth. Your curse nourishes you, but
-      only at the edge of starvation, and you are constantly wracked by pangs of hunger. You don’t
-      need to eat or drink, but can still imbibe and benefit from potions. Additionally, you are
-      immune to the poisoned condition.</p>
+      <p>No matter how much you eat, food turns to ash in your mouth. Your curse nourishes you at
+      the edge of starvation, and you are constantly wracked by pangs of hunger. Forgoing food and
+      drink doesn’t give you levels of &amp;Reference[Exhaustion apply=false]. Additionally, you
+      have Resistance to Poison damage and you have Advantage on saving throws you make to avoid or
+      end the &amp;Reference[Poisoned apply=false] condition.</p>
     chat: ''
   source:
     custom: ''
@@ -58,7 +59,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176573
-  modifiedTime: 1796253114201
+  modifiedTime: 1796420589259
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

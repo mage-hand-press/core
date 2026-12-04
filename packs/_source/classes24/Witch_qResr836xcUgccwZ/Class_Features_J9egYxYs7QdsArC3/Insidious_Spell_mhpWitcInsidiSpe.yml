@@ -1,0 +1,54 @@
+folder: J9egYxYs7QdsArC3
+name: Insidious Spell
+type: feat
+img: icons/magic/control/buff-flight-wings-runes-blue-white.webp
+system:
+  description:
+    value: >-
+      <p>When a creature fails its saving throw against one of your Hexes, it has Disadvantage on
+      saving throws it makes against your Witch spells before the end of your next turn. Similarly,
+      if it fails its saving throw against one of your Witch spells, it has Disadvantage on saving
+      throws it makes against your Hexes until the end of your next turn.</p>
+    chat: ''
+  source:
+    custom: ''
+    book: ''
+    page: ''
+    license: ''
+    rules: '2024'
+    revision: 1
+  cover: null
+  crewed: false
+  uses:
+    max: ''
+    spent: 0
+    recovery: []
+  type:
+    value: class
+    subtype: ''
+  requirements: Witch
+  properties: []
+  identifier: insidious-spell
+  activities: {}
+  advancement: {}
+  enchant: {}
+  prerequisites:
+    items: []
+    repeatable: false
+    level: 5
+effects: []
+flags: {}
+_stats:
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  coreVersion: '14.370'
+  createdTime: 1796074134631
+  modifiedTime: 1796419931368
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_id: mhpWitcInsidiSpe
+sort: 0
+ownership:
+  default: 0
+_key: '!items!mhpWitcInsidiSpe'

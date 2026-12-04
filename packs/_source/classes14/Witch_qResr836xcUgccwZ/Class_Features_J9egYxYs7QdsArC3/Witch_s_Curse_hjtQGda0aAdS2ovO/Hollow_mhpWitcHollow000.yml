@@ -6,9 +6,8 @@ system:
   description:
     value: >-
       <p>Your soul has been divorced from your body, trapping you in a limbo between life and death.
-      When you or your familiar reduces a hostile creature to 0 hit points, you drain some of its
-      life force, gaining temporary hit points equal to your Charisma modifier + your witch level
-      (minimum of 1).</p>
+      Whenever you or your familiar reduces an enemy to 0 Hit Points, you gain Temporary Hit Points
+      equal to your Charisma modifier + your Witch level (minimum of 1).</p>
     chat: ''
   source:
     custom: ''
@@ -120,7 +119,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176504
-  modifiedTime: 1796253027117
+  modifiedTime: 1796420532568
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

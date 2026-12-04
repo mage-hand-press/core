@@ -5,8 +5,8 @@ img: icons/magic/life/heart-hand-gold-green.webp
 system:
   description:
     value: >-
-      <p>You are cursed to never find true love. Jaded and disaffected, not even magic can turn your
-      heart; as a result, you are immune to being charmed.</p>
+      <p>You are cursed to never find true love. You have Immunity to the &amp;Reference[Charmed
+      apply=false] condition.</p>
     chat: ''
   source:
     custom: ''
@@ -54,7 +54,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176539
-  modifiedTime: 1796253013645
+  modifiedTime: 1796420564336
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

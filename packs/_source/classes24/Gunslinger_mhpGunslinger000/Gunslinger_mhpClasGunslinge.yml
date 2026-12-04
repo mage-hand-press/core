@@ -5,12 +5,27 @@ img: modules/mage-hand-press-core/assets/options/gunslinger.webp
 system:
   description:
     value: >-
-      <blockquote><p>The Definitive Gritty, Risk-Taking Class</p></blockquote><p>Risk is in a
-      Gunslinger’s blood. They are bold renegades, bucking tradition and forging a new path with
-      dangerous and inelegant firearms. Gunslingers are infamous for surviving by their wits and
-      relying on split-second timing and a considerable amount of luck to survive.</p><p
-      class="hide-in-embed">@UUID[Compendium.mage-hand-press-core.journal.JournalEntry.mhpGunslinger55e.JournalEntryPage.mhpGunslinger000]{Continuing
-      reading…}</p>
+      <p>Risk is in a Gunslinger’s blood. They are bold renegades, bucking tradition and forging a
+      new path with dangerous and inelegant firearms. Gunslingers are infamous for surviving by
+      their wits and relying on split-second timing and a considerable amount of luck to
+      survive.</p><h3>Guts and Gunpowder</h3><p>Black powder isn’t for the faint of heart. Its
+      thunderous applause is volatile and imprecise—a barely controlled explosion directed at an
+      enemy. Only the truly fearless seek to master it. But Gunslingers have nerves of steel,
+      hurling death from their guns in a roaring cacophony. Adapted for shootouts, gunslingers are
+      mobile and daring, knowing that life or death hangs on snap decision-making and one’s own
+      mettle.</p><h3>Dangerous Outsiders</h3><p>A Gunslinger’s explosive lifestyle lends well to
+      wandering and adventuring. Gunslingers often shoot first and ask questions later, an attitude
+      which earns them few friends and bountiful enemies. In their travels, most gunslingers are
+      secretive and take great lengths to go unnoticed, lest they be spotted by old foes with scores
+      to settle.</p><p
+      class="hide-in-embed"><em>@UUID[Compendium.mage-hand-press-core.journal.JournalEntry.mhpGunslinger55e.JournalEntryPage.mhpGunslinger000]{Class
+      Details}</em></p><h3>Becoming a Gunslinger…</h3><h4>As a Level 1 Character</h4><ul><li><p
+      class="p4">Gain all of the traits in the Core Gunslinger Traits table.</p></li><li><p
+      class="p4">Gain the Gunslinger’s level 1 features, which are listed in the Gunslinger Features
+      table.</p></li></ul><h4>As a Multiclass Character</h4><ul><li><p class="p4">Gain the following
+      traits from the Core Gunslinger Traits table: Hit Point Die, and proficiency with Martial
+      Ranged weapons.</p></li><li><p class="p4">Gain the Gunslinger’s level 1 features, which are
+      listed in the Gunslinger Features table.</p></li></ul>
     chat: ''
   identifier: gunslinger
   source:
@@ -552,10 +567,10 @@ flags: {}
 _stats:
   duplicateSource: null
   exportSource: null
-  coreVersion: '14.367'
+  coreVersion: '14.370'
   systemId: dnd5e
-  systemVersion: 6.0.1
+  systemVersion: 6.1.2
   createdTime: 1789423553070
-  modifiedTime: 1789423553564
+  modifiedTime: 1796419242235
   lastModifiedBy: magehandpress000
 _key: '!items!mhpClasGunslinge'
