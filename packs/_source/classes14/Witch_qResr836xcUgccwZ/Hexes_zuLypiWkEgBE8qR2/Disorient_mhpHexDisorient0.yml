@@ -60,6 +60,8 @@ system:
         affects:
           choice: false
           type: creature
+          count: ''
+          special: ''
         override: false
       uses:
         spent: 0
@@ -85,7 +87,7 @@ system:
           max: null
         requireAttunement: false
         requireIdentification: false
-        requireMagic: false
+        requireMagic: true
         identifier: ''
       behaviors: []
       name: ''
@@ -146,7 +148,7 @@ system:
           max: null
         requireAttunement: false
         requireIdentification: false
-        requireMagic: false
+        requireMagic: true
         identifier: ''
       behaviors: []
       name: Penalize Roll
@@ -169,7 +171,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167757
-  modifiedTime: 1796256509813
+  modifiedTime: 1796409262091
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

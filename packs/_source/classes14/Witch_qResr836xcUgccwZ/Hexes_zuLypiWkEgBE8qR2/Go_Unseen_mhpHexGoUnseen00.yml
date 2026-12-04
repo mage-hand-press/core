@@ -49,7 +49,9 @@ system:
       effects:
         - _id: QgpmcpKjyqREMOTE
           uuid: Compendium.dnd5e.effects.ActiveEffect.QUmDKA6mnK7HoASC
-          level: {}
+          level:
+            min: null
+            max: null
       range:
         units: self
         override: false
@@ -85,7 +87,7 @@ system:
           max: null
         requireAttunement: false
         requireIdentification: false
-        requireMagic: false
+        requireMagic: true
         identifier: ''
       behaviors: []
       name: ''
@@ -108,7 +110,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167840
-  modifiedTime: 1796257810835
+  modifiedTime: 1796409237873
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

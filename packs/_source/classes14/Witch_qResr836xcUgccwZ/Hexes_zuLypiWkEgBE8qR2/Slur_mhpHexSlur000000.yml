@@ -49,8 +49,10 @@ system:
       effects:
         - _id: LNEDu2E4HNIWInbC
           uuid: null
-          level: {}
           onSave: false
+          level:
+            min: null
+            max: null
       range:
         units: ft
         override: false
@@ -93,7 +95,7 @@ system:
           max: null
         requireAttunement: false
         requireIdentification: false
-        requireMagic: false
+        requireMagic: true
         identifier: ''
       behaviors: []
       name: ''
@@ -161,7 +163,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074168038
-  modifiedTime: 1796257837585
+  modifiedTime: 1796409185759
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

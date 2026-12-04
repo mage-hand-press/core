@@ -50,8 +50,10 @@ system:
       effects:
         - _id: V2PFJeOxGYREMOTE
           uuid: Compendium.dnd5e.effects.ActiveEffect.HjLkxDzLNBogspf9
-          level: {}
           onSave: false
+          level:
+            min: null
+            max: null
       range:
         units: ft
         override: false
@@ -94,7 +96,7 @@ system:
           max: null
         requireAttunement: false
         requireIdentification: false
-        requireMagic: false
+        requireMagic: true
         identifier: ''
       behaviors: []
       name: ''
@@ -117,7 +119,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074168021
-  modifiedTime: 1796257834619
+  modifiedTime: 1796409189407
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

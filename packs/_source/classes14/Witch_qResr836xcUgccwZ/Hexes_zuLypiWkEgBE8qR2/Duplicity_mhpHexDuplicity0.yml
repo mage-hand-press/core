@@ -80,7 +80,7 @@ system:
           max: null
         requireAttunement: false
         requireIdentification: false
-        requireMagic: false
+        requireMagic: true
         identifier: ''
       behaviors: []
       name: ''
@@ -103,7 +103,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074167791
-  modifiedTime: 1796256719951
+  modifiedTime: 1796409249963
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

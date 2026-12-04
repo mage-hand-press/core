@@ -51,7 +51,9 @@ system:
       effects:
         - _id: bJaXNVG3GRaZx30N
           uuid: null
-          level: {}
+          level:
+            min: null
+            max: null
       flags: {}
       range:
         units: ft
@@ -81,7 +83,7 @@ system:
           max: null
         requireAttunement: false
         requireIdentification: false
-        requireMagic: false
+        requireMagic: true
         identifier: ''
       roll:
         prompt: false
@@ -158,7 +160,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074168071
-  modifiedTime: 1796257877811
+  modifiedTime: 1796409177881
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
