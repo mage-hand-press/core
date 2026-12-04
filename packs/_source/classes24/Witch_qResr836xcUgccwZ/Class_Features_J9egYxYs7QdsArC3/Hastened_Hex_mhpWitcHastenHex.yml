@@ -40,13 +40,13 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.1.2
   coreVersion: '14.370'
-  createdTime: 1796074134720
-  modifiedTime: 1796419701754
+  createdTime: 1796422063524
+  modifiedTime: 1796422063525
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_id: mhpWitcDyingCurs
+_id: mhpWitcHastenHex
 sort: 0
 ownership:
   default: 0
-_key: '!items!mhpWitcDyingCurs'
+_key: '!items!mhpWitcHastenHex'

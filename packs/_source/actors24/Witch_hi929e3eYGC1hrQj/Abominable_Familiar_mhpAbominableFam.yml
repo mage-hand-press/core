@@ -523,8 +523,8 @@ prototypeToken:
   prependAdjective: false
 items: []
 effects: []
-folder: null
-sort: 0
+folder: hi929e3eYGC1hrQj
+sort: 100000
 ownership:
   default: 0
 flags: {}
@@ -533,7 +533,7 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.1.2
   createdTime: 1796421770877
-  modifiedTime: 1796421779971
+  modifiedTime: 1796422029153
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

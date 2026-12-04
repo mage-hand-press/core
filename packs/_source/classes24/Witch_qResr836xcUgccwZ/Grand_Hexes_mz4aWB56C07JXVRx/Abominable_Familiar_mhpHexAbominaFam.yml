@@ -1,7 +1,7 @@
 folder: mz4aWB56C07JXVRx
 name: Abominable Familiar
 type: feat
-_id: mhpAbominableFam
+_id: mhpHexAbominaFam
 img: systems/dnd5e/icons/svg/items/feature.svg
 system:
   activities: {}
@@ -47,9 +47,9 @@ _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.2
-  createdTime: 1796420834029
-  modifiedTime: 1796421801915
+  createdTime: 1796422079509
+  modifiedTime: 1796422079509
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_key: '!items!mhpAbominableFam'
+_key: '!items!mhpHexAbominaFam'

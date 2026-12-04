@@ -519,8 +519,7 @@ prototypeToken:
   prependAdjective: false
 items: []
 effects: []
-folder: null
-sort: 0
+folder: hi929e3eYGC1hrQj
 ownership:
   default: 0
 flags: {}
@@ -528,9 +527,10 @@ _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.2
-  createdTime: 1796254918397
-  modifiedTime: 1796254918402
+  createdTime: 1796422025291
+  modifiedTime: 1796422030039
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
+sort: 200000
 _key: '!actors!mhpWitchsHut0000'

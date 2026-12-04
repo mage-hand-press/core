@@ -1,7 +1,7 @@
 folder: J9egYxYs7QdsArC3
 name: Vengeful Curse
 type: feat
-_id: mhpVengefulCurse
+_id: mhpWitcVengefCur
 img: systems/dnd5e/icons/svg/items/feature.svg
 system:
   activities: {}
@@ -46,9 +46,9 @@ _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.2
-  createdTime: 1796419735014
-  modifiedTime: 1796419911012
+  createdTime: 1796422063626
+  modifiedTime: 1796422063626
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
-_key: '!items!mhpVengefulCurse'
+_key: '!items!mhpWitcVengefCur'

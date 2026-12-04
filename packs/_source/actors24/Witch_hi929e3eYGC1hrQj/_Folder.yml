@@ -1,0 +1,19 @@
+type: Actor
+folder: null
+name: Witch
+color: null
+sorting: a
+_id: hi929e3eYGC1hrQj
+description: ''
+sort: 0
+flags: {}
+_stats:
+  coreVersion: '14.370'
+  systemId: dnd5e
+  systemVersion: 6.1.2
+  createdTime: 1796422027692
+  modifiedTime: 1796422027692
+  lastModifiedBy: magehandpress000
+  duplicateSource: null
+  exportSource: null
+_key: '!folders!hi929e3eYGC1hrQj'
