@@ -84,7 +84,8 @@
 			"banner": "modules/mage-hand-press-core/assets/interface/banners/equipment24.webp",
 			"type": "Item",
 			"ownership": {
-				"PLAYER": "LIMITED"
+				"PLAYER": "OBSERVER",
+				"GAMEMASTER": "OWNER"
 			},
 			"system": "dnd5e",
 			"flags": {
@@ -101,7 +102,8 @@
 			"banner": "modules/mage-hand-press-core/assets/interface/banners/equipment14.webp",
 			"type": "Item",
 			"ownership": {
-				"PLAYER": "LIMITED"
+				"PLAYER": "OBSERVER",
+				"GAMEMASTER": "OWNER"
 			},
 			"system": "dnd5e",
 			"flags": {
