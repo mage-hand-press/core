@@ -111,8 +111,762 @@ pages:
           then alphabetized, and each spell’s school of magic is listed. New spells are marked with
           an asterisk (*). In the Special column, C means the spell requires Concentration, R means
           it’s a Ritual, and M means it requires a specific Material component.</p>
-      spells: []
-      unlinkedSpells: []
+      spells:
+        - Compendium.dnd5e.spells24.Item.phbsplAcidSplash
+        - Compendium.dnd5e.spells24.Item.phbsplChillTouch
+        - Compendium.dnd5e.spells24.Item.phbsplDancingLig
+        - Compendium.dnd5e.spells24.Item.phbsplMageHand00
+        - Compendium.dnd5e.spells24.Item.phbsplMessage000
+        - Compendium.dnd5e.spells24.Item.phbsplMinorIllus
+        - Compendium.dnd5e.spells24.Item.phbsplPrestidigi
+        - Compendium.dnd5e.spells24.Item.phbsplStarryWisp
+        - Compendium.dnd5e.spells24.Item.phbsplTrueStrike
+        - Compendium.dnd5e.spells24.Item.phbsplAnimalFrie
+        - Compendium.dnd5e.spells24.Item.phbsplBane000000
+        - Compendium.dnd5e.spells24.Item.phbsplCharmPerso
+        - Compendium.dnd5e.spells24.Item.phbsplColorSpray
+        - Compendium.dnd5e.spells24.Item.phbsplComprehend
+        - Compendium.dnd5e.spells24.Item.phbsplDetectMagi
+        - Compendium.dnd5e.spells24.Item.phbsplDisguiseSe
+        - Compendium.dnd5e.spells24.Item.phbsplDissonantW
+        - Compendium.dnd5e.spells24.Item.phbsplExpeditiou
+        - Compendium.dnd5e.spells24.Item.phbsplFaerieFire
+        - Compendium.dnd5e.spells24.Item.phbsplHex0000000
+        - Compendium.dnd5e.spells24.Item.phbsplTashasHide
+        - Compendium.dnd5e.spells24.Item.phbEvilAndGoodPr
+        - Compendium.dnd5e.spells24.Item.phbsplRayofSickn
+        - Compendium.dnd5e.spells24.Item.phbsplSilentImag
+        - Compendium.dnd5e.spells24.Item.phbsplSleep00000
+        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithA
+        - Compendium.dnd5e.spells24.Item.phbsplThunderwav
+        - Compendium.dnd5e.spells24.Item.phbsplUnseenServ
+        - Compendium.dnd5e.spells24.Item.phbsplAnimalMess
+        - Compendium.dnd5e.spells24.Item.phbsplAugury0000
+        - Compendium.dnd5e.spells24.Item.phbsplBlindnessD
+        - Compendium.dnd5e.spells24.Item.phbsplCalmEmotio
+        - Compendium.dnd5e.spells24.Item.phbsplDarkness00
+        - Compendium.dnd5e.spells24.Item.phbsplDarkvision
+        - Compendium.dnd5e.spells24.Item.phbsplDetectThou
+        - Compendium.dnd5e.spells24.Item.phbsplEnlargeRed
+        - Compendium.dnd5e.spells24.Item.phbsplEnthrall00
+        - Compendium.dnd5e.spells24.Item.phbsplHoldPerson
+        - Compendium.dnd5e.spells24.Item.phbsplInvisibili
+        - Compendium.dnd5e.spells24.Item.phbsplKnock00000
+        - Compendium.dnd5e.spells24.Item.phbsplLevitate00
+        - Compendium.dnd5e.spells24.Item.phbsplLocateObje
+        - Compendium.dnd5e.spells24.Item.phbsplMistyStep0
+        - Compendium.dnd5e.spells24.Item.phbPhantasmalFor
+        - Compendium.dnd5e.spells24.Item.phbsplRayofEnfee
+        - Compendium.dnd5e.spells24.Item.phbsplSeeInvisib
+        - Compendium.dnd5e.spells24.Item.phbsplShatter000
+        - Compendium.dnd5e.spells24.Item.phbsplSpiderClim
+        - Compendium.dnd5e.spells24.Item.phbsplSuggestion
+        - Compendium.dnd5e.spells24.Item.phbsplBestowCurs
+        - Compendium.dnd5e.spells24.Item.phbsplClairvoyan
+        - Compendium.dnd5e.spells24.Item.phbsplCounterspe
+        - Compendium.dnd5e.spells24.Item.phbsplDispelMagi
+        - Compendium.dnd5e.spells24.Item.phbsplFear000000
+        - Compendium.dnd5e.spells24.Item.phbsplFly0000000
+        - Compendium.dnd5e.spells24.Item.phbsplHypnoticPa
+        - Compendium.dnd5e.spells24.Item.phbsplMagicCircl
+        - Compendium.dnd5e.spells24.Item.phbsplMajorImage
+        - Compendium.dnd5e.spells24.Item.phbsplNondetecti
+        - Compendium.dnd5e.spells24.Item.phbsplRemoveCurs
+        - Compendium.dnd5e.spells24.Item.phbsplSending000
+        - Compendium.dnd5e.spells24.Item.phbsplSlow000000
+        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithD
+        - Compendium.dnd5e.spells24.Item.phbsplSpeakwithP
+        - Compendium.dnd5e.spells24.Item.phbsplStinkingCl
+        - Compendium.dnd5e.spells24.Item.phbsplTongues000
+        - Compendium.dnd5e.spells24.Item.phbsplArcaneEye0
+        - Compendium.dnd5e.spells24.Item.phbsplBanishment
+        - Compendium.dnd5e.spells24.Item.phbsplEvardsBlac
+        - Compendium.dnd5e.spells24.Item.phbsplCharmMonst
+        - Compendium.dnd5e.spells24.Item.phbsplCompulsion
+        - Compendium.dnd5e.spells24.Item.phbsplConfusion0
+        - Compendium.dnd5e.spells24.Item.phbsplDimensionD
+        - Compendium.dnd5e.spells24.Item.phbsplDominateBe
+        - Compendium.dnd5e.spells24.Item.phbsplGreaterInv
+        - Compendium.dnd5e.spells24.Item.phbsplHallucinat
+        - Compendium.dnd5e.spells24.Item.phbsplLocateCrea
+        - Compendium.dnd5e.spells24.Item.phbsplPhantasmal
+        - Compendium.dnd5e.spells24.Item.phbsplPolymorph0
+        - Compendium.dnd5e.spells24.Item.phbsplAwaken0000
+        - Compendium.dnd5e.spells24.Item.phbsplContagion0
+        - Compendium.dnd5e.spells24.Item.phbsplDispelEvil
+        - Compendium.dnd5e.spells24.Item.phbsplDominatePe
+        - Compendium.dnd5e.spells24.Item.phbsplDream00000
+        - Compendium.dnd5e.spells24.Item.phbsplGeas000000
+        - Compendium.dnd5e.spells24.Item.phbsplHoldMonste
+        - Compendium.dnd5e.spells24.Item.phbsplInsectPlag
+        - Compendium.dnd5e.spells24.Item.phbsplMislead000
+        - Compendium.dnd5e.spells24.Item.phbsplModifyMemo
+        - Compendium.dnd5e.spells24.Item.phbsplPlanarBind
+        - Compendium.dnd5e.spells24.Item.phbsplScrying000
+        - Compendium.dnd5e.spells24.Item.phbsplSeeming000
+        - Compendium.dnd5e.spells24.Item.phbsplTelekinesi
+        - Compendium.dnd5e.spells24.Item.phbsplEyebite000
+        - Compendium.dnd5e.spells24.Item.phbsplFleshtoSto
+        - Compendium.dnd5e.spells24.Item.phbsplMassSugges
+        - Compendium.dnd5e.spells24.Item.phbsplProgrammed
+        - Compendium.dnd5e.spells24.Item.phbsplTrueSeeing
+        - Compendium.dnd5e.spells24.Item.phbsplEtherealne
+        - Compendium.dnd5e.spells24.Item.phbsplMirageArca
+        - Compendium.dnd5e.spells24.Item.phbsplPlaneShift
+        - Compendium.dnd5e.spells24.Item.phbsplProjectIma
+        - Compendium.dnd5e.spells24.Item.phbsplSequester0
+        - Compendium.dnd5e.spells24.Item.phbsplSymbol0000
+        - Compendium.dnd5e.spells24.Item.phbsplTeleport00
+        - Compendium.dnd5e.spells24.Item.phbsplAntipathyS
+        - Compendium.dnd5e.spells24.Item.phbsplBefuddleme
+        - Compendium.dnd5e.spells24.Item.phbsplDominateMo
+        - Compendium.dnd5e.spells24.Item.phbsplGlibness00
+        - Compendium.dnd5e.spells24.Item.phbsplMindBlank0
+        - Compendium.dnd5e.spells24.Item.phbsplPowerWordS
+        - Compendium.dnd5e.spells24.Item.phbsplAstralProj
+        - Compendium.dnd5e.spells24.Item.phbsplForesight0
+        - Compendium.dnd5e.spells24.Item.phbsplImprisonme
+        - Compendium.dnd5e.spells24.Item.phbsplTruePolymo
+        - Compendium.dnd5e.spells24.Item.phbsplWeird00000
+      unlinkedSpells:
+        - _id: FLYVVhZ3ycWGK7tA
+          identifier: candy-blash
+          name: Candy Blast
+          system:
+            level: 0
+            school: con
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelCandyBlas
+        - _id: ShW9ZqBmOCFJqeGw
+          identifier: eldritch-orb
+          name: Eldritch Orb
+          system:
+            level: 0
+            school: evo
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelEldritOrb
+        - _id: GivI6WomdDjkXfhq
+          identifier: hex-abate
+          name: 'Hex: Abate'
+          system:
+            level: 0
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexAbate0
+        - _id: V5NuKGnM7BlTnWZa
+          identifier: hex-apathy
+          name: 'Hex: Apathy'
+          system:
+            level: 0
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexApathy
+        - _id: UFuGCPzVABPy199c
+          identifier: hex-bleeding
+          name: 'Hex: Bleeding'
+          system:
+            level: 0
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexBleedi
+        - _id: cdtWzEtGYfw8hZl1
+          identifier: hex-charm
+          name: 'Hex: Charm'
+          system:
+            level: 0
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexCharm0
+        - _id: JgdNIUMV3zlcGLVf
+          identifier: hex-disorient
+          name: 'Hex: Disorient'
+          system:
+            level: 0
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexDisori
+        - _id: VGS8Dnv9qjNAAkPm
+          identifier: hex-doomward
+          name: 'Hex: Doomward'
+          system:
+            level: 0
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexDoomwa
+        - _id: IwCDKv6tBs3GEF5R
+          identifier: hex-duplicity
+          name: 'Hex: Duplicity'
+          system:
+            level: 0
+            school: ill
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexDuplic
+        - _id: AHDdqndsRCmTZHec
+          identifier: hex-evil-eye
+          name: 'Hex: Evil Eye'
+          system:
+            level: 0
+            school: ill
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexEvilEy
+        - _id: crkCH97q0RwCDaOT
+          identifier: hex-fortune
+          name: 'Hex: Fortune'
+          system:
+            level: 0
+            school: div
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexFortun
+        - _id: tdUG1bfCfdHbXmAA
+          identifier: hex-garble
+          name: 'Hex: Garble'
+          system:
+            level: 0
+            school: ill
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexGarble
+        - _id: 8EPQhimQZBRrF2qO
+          identifier: hex-hobble
+          name: 'Hex: Hobble'
+          system:
+            level: 0
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexHobble
+        - _id: hS0TQFhy4nxJ31jk
+          identifier: hex-mire
+          name: 'Hex: Mire'
+          system:
+            level: 0
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexMire00
+        - _id: qYuHYkoVX0RaWQEw
+          identifier: hex-misfortune
+          name: 'Hex: Misfortune'
+          system:
+            level: 0
+            school: div
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexMisfor
+        - _id: rspQaAsIRm5aHXU0
+          identifier: hex-obfuscate
+          name: 'Hex: Obfuscate'
+          system:
+            level: 0
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexObfusc
+        - _id: Na7hb5M0DOCKkYC3
+          identifier: hex-peacebond
+          name: 'Hex: Peacebond'
+          system:
+            level: 0
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexPeaceb
+        - _id: de4yRTkWRH1Sl6fH
+          identifier: hex-poc
+          name: 'Hex: Pox'
+          system:
+            level: 0
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexPox000
+        - _id: iySL8EFgnOaxmZbC
+          identifier: hex-ruin
+          name: 'Hex: Ruin'
+          system:
+            level: 0
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexRuin00
+        - _id: iGXWUm6TmILj177A
+          identifier: hex-stupor
+          name: 'Hex: Stupor'
+          system:
+            level: 0
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexStupor
+        - _id: e6itHkxQn2qOAABG
+          identifier: hex-tremors
+          name: 'Hex: Tremors'
+          system:
+            level: 0
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexTremor
+        - _id: Xbx1ZQ4l6MNtHTY1
+          identifier: hex-vanish
+          name: 'Hex: Vanish'
+          system:
+            level: 0
+            school: ill
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexVanish
+        - _id: Eht811eu8ged4nXq
+          identifier: hex-ward
+          name: 'Hex: Ward'
+          system:
+            level: 0
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHexWard00
+        - _id: a9ryT0tfph9IIHqE
+          identifier: hocuspocus
+          name: Hocuspocus
+          system:
+            level: 0
+            school: con
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHocuspocu
+        - _id: IBwzKOtjwOpV80FI
+          identifier: minor-lifesteal
+          name: Minor Lifesteal
+          system:
+            level: 0
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelMinorLife
+        - _id: outeOG0BS6aOwhrF
+          identifier: scurry
+          name: Scurry
+          system:
+            level: 0
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelScurry000
+        - _id: Qrrj1Nt9TCzCyhYy
+          identifier: shriek
+          name: Shriek
+          system:
+            level: 0
+            school: evo
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelShriek000
+        - _id: xI9nvVauz800bAOs
+          identifier: accursed-act
+          name: Accursed Act
+          system:
+            level: 1
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelAccursAct
+        - _id: VhRReHoGfXGQBUjg
+          identifier: arcane-anomaly
+          name: Arcane Anomaly
+          system:
+            level: 1
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelArcaneAno
+        - _id: EccUBC51vO20AdGA
+          identifier: curse-of-chains
+          name: Curse of Chains
+          system:
+            level: 1
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelCurseChai
+        - _id: 6aDEHMDPDOyCIgzJ
+          identifier: curse-ward
+          name: Curse Ward
+          system:
+            level: 1
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelCurseWard
+        - _id: 8bUlN13mPSQEwhBC
+          identifier: face-swap
+          name: Face Swap
+          system:
+            level: 1
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelFaceSwap0
+        - _id: WnR6j2o6ypawacVJ
+          identifier: flawed-reconstruction
+          name: Flawed Reconstruction
+          system:
+            level: 1
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelFlawedRec
+        - _id: nCFpBKksYB25aDGW
+          identifier: hollowing-curse
+          name: Hollowing Curse
+          system:
+            level: 1
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelHollowCur
+        - _id: endYfREECUGzmPJp
+          identifier: prehensile-hair
+          name: Prehensile Hair
+          system:
+            level: 1
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelPrehenHai
+        - _id: Nm9ROSYWmS2iNr3P
+          identifier: psychedelics
+          name: Psychedelics
+          system:
+            level: 1
+            school: ill
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelPsychedel
+        - _id: fikUW5lCDUFtoLaq
+          identifier: curse-of-blades
+          name: Curse of Blades
+          system:
+            level: 2
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelCurseBlad
+        - _id: UohS1WsnIzdyIuai
+          identifier: intrusive-thought
+          name: Intrusive Thought
+          system:
+            level: 2
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelIntrusTho
+        - _id: 8JtniuWGFBy8C6A3
+          identifier: protect-threshold
+          name: Protect Threshold
+          system:
+            level: 2
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelProtecThr
+        - _id: nNFcMAmNA1ttDvtA
+          identifier: restore-youth
+          name: Restore Youth
+          system:
+            level: 3
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelRestorYou
+        - _id: aCRa671IwxGmm232
+          identifier: ruby-eye-curse
+          name: Ruby-Eye Curse
+          system:
+            level: 3
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelRubyECurs
+        - _id: VIQO4CpkY8fo6YCm
+          identifier: seance
+          name: Séance
+          system:
+            level: 3
+            school: div
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelSeance000
+        - _id: yexDo9N7U9scO8Py
+          identifier: curse-of-aging
+          name: Curse of Aging
+          system:
+            level: 4
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelCurseAgin
+        - _id: FGLqEYBaIVJMwaal
+          identifier: gahouls-scapegoat
+          name: Gahoul’s Scapegoat
+          system:
+            level: 4
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelGahoulSca
+        - _id: rc5ubxOz3YdluDMq
+          identifier: mandys-enchanted-carriage
+          name: Mandy’s Enchanted Carriage
+          system:
+            level: 4
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelMandyEnch
+        - _id: 83xnHHCmGvgTAU5g
+          identifier: mandys-feral-follower
+          name: Mandy’s Feral Follower
+          system:
+            level: 4
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelMandyFera
+        - _id: tDGHTDNFIZ69oAKa
+          identifier: mandys-marvelous-dress
+          name: Mandy’s Marvelous Dress
+          system:
+            level: 4
+            school: con
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelMandyMarv
+        - _id: rZkPcbFyxWl9bIg5
+          identifier: soul-effigy
+          name: Soul Effigy
+          system:
+            level: 4
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelSoulEffig
+        - _id: dP7OMn8wbVsrmQ8z
+          identifier: curse-object
+          name: Curse Object
+          system:
+            level: 5
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelCurseObje
+        - _id: t4rimhJSOfcQG1kH
+          identifier: pharaohs-curse
+          name: Pharaoh’s Curse
+          system:
+            level: 5
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelPharaoCur
+        - _id: hkxk3haVSEfqyKQH
+          identifier: corruption-curse
+          name: Corruption Curse
+          system:
+            level: 6
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelCorrupCur
+        - _id: t2URTNMSkP8DhMTh
+          identifier: demand
+          name: Demand
+          system:
+            level: 6
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelDemand000
+        - _id: 2zLQ2KAIs2md9faz
+          identifier: demand
+          name: Demand
+          system:
+            level: 6
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelDemand000
+        - _id: AHkJMhYR9DoT74tB
+          identifier: elemental-curse
+          name: Elemental Curse
+          system:
+            level: 6
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelElemenCur
+        - _id: nGVdRcsaYFrKVfAf
+          identifier: frenzy
+          name: Frenzy
+          system:
+            level: 6
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelFrenzy000
+        - _id: ROcOz4DXxF6UBoEG
+          identifier: curse-of-binding
+          name: Curse of Binding
+          system:
+            level: 7
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: null
+        - _id: 8vftxAx8p15HFUIN
+          identifier: identity-curse
+          name: Identity Curse
+          system:
+            level: 9
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelIdentiCur
+        - _id: ZC7vALkO04NsaEwo
+          name: Secret Enclave
+          system:
+            level: 9
+            school: con
+          source:
+            uuid: Compendium.mage-hand-press-complete-witch.spells24.Item.mhpSpelSecretEnc
+            book: Complete Witch
+            page: ''
+            custom: ''
+          identifier: secret-enclave
       identifier: witch
     title:
       show: true
@@ -131,9 +885,9 @@ pages:
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.1.1
+      systemVersion: 6.1.2
       createdTime: 1796070839736
-      modifiedTime: 1796070907076
+      modifiedTime: 1796434088877
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
