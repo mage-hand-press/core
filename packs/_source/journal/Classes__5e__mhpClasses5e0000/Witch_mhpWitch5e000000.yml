@@ -238,8 +238,435 @@ pages:
       grouping: level
       description:
         value: ''
-      spells: []
-      unlinkedSpells: []
+      spells:
+        - Compendium.dnd5e.spells.Item.JLTQyqXEaJDrTXyW
+        - Compendium.dnd5e.spells.Item.vrN18tbTw7io5MWd
+        - Compendium.dnd5e.spells.Item.CAxSzHWizrafT033
+        - Compendium.dnd5e.spells.Item.Utk1OQRwYkMkFRD3
+        - Compendium.dnd5e.spells.Item.icZokbgV1jIMpNCv
+        - Compendium.dnd5e.spells.Item.oIzA2MEHwxhtQneU
+        - Compendium.dnd5e.spells.Item.udsLtG0BugXHR2JQ
+        - Compendium.dnd5e.spells.Item.eCPQuQkIabFKTl9u
+        - Compendium.dnd5e.spells.Item.dl8YwvMboBqX2OC4
+        - Compendium.dnd5e.spells.Item.8zT7njvqbpXs4Cel
+        - Compendium.dnd5e.spells.Item.mGGlcLdggHwcL7MG
+        - Compendium.dnd5e.spells.Item.hDOENzjuj5WpLq7B
+        - Compendium.dnd5e.spells.Item.95K2aUhAGV9qXjnf
+        - Compendium.dnd5e.spells.Item.eS7XnnApoxRxYXPs
+        - Compendium.dnd5e.spells.Item.4dSvfvTy2ZIJ3K4k
+        - Compendium.dnd5e.spells.Item.ghXTfe7sgCbgf1Q8
+        - Compendium.dnd5e.spells.Item.A3q2gTNqG6fvNGrv
+        - Compendium.dnd5e.spells.Item.zPGohqJRir6MyQ3U
+        - Compendium.dnd5e.spells.Item.nqBDWkVOfcGZt4YU
+        - Compendium.dnd5e.spells.Item.BQk5Row4NymMnUQl
+        - Compendium.dnd5e.spells.Item.xmDBqZhRVrtLP8h2
+        - Compendium.dnd5e.spells.Item.BrBZdCCrJRIVg7YX
+        - Compendium.dnd5e.spells.Item.KhwiSi9fwVfUPtku
+        - Compendium.dnd5e.spells.Item.WTbOQBsarsL1LuXJ
+        - Compendium.dnd5e.spells.Item.ccduLIvutyNqvkgv
+        - Compendium.dnd5e.spells.Item.X8w9EzYLGc4vQ1H2
+        - Compendium.dnd5e.spells.Item.zwGsAv6kmwzYGhh3
+        - Compendium.dnd5e.spells.Item.3MYDjS6k9IYL0aTj
+        - Compendium.dnd5e.spells.Item.hJ6ZiA3fpoY8v9cp
+        - Compendium.dnd5e.spells.Item.ppWAAEul0QHtm4er
+        - Compendium.dnd5e.spells.Item.30ZgXtijJVCxQk5N
+        - Compendium.dnd5e.spells.Item.3Lo9boi7P2ro6QV4
+        - Compendium.dnd5e.spells.Item.1N8dDMMgZ1h1YJ3B
+        - Compendium.dnd5e.spells.Item.1nhIxh0DsJsntCfj
+        - Compendium.dnd5e.spells.Item.MRxldJd6C4bsBo3O
+        - Compendium.dnd5e.spells.Item.SleYkHovQ8NagmeV
+        - Compendium.dnd5e.spells.Item.wqfAVANuQonNBgnL
+        - Compendium.dnd5e.spells.Item.ODhLKBxLnvvLOnw1
+        - Compendium.dnd5e.spells.Item.DQzlB5Y3k791W5bH
+        - Compendium.dnd5e.spells.Item.wJKpSvSTbSkTjqyb
+        - Compendium.dnd5e.spells.Item.KJRVzeMQXPj8Gtyx
+        - Compendium.dnd5e.spells.Item.zMAWdyc8UVb37BK4
+        - Compendium.dnd5e.spells.Item.pO4zGe5LmFIYqJiL
+        - Compendium.dnd5e.spells.Item.cg50KpBkBdPK6vPL
+        - Compendium.dnd5e.spells.Item.Ek45cBpVXvJdv1Qy
+        - Compendium.dnd5e.spells.Item.15Fa6q1nH27XfbR8
+        - Compendium.dnd5e.spells.Item.XXUDGFELgoskdOD0
+        - Compendium.dnd5e.spells.Item.yfbK8gZqESlaoY5t
+        - Compendium.dnd5e.spells.Item.6g3WLOZ2u0EbaLAd
+        - Compendium.dnd5e.spells.Item.y8A4HfTwd93ypdEz
+        - Compendium.dnd5e.spells.Item.nslx2nT3p4lNkmdp
+        - Compendium.dnd5e.spells.Item.aU62xVUBYkAQWIHv
+        - Compendium.dnd5e.spells.Item.XZhdgVK3cLoxNCQl
+        - Compendium.dnd5e.spells.Item.GtGjNjPBgUHxGYAD
+        - Compendium.dnd5e.spells.Item.yqUDoxk4x0NWG5Bz
+        - Compendium.dnd5e.spells.Item.I2LUSF5ogc7Bj62e
+        - Compendium.dnd5e.spells.Item.2VXGS206tuChoeXy
+        - Compendium.dnd5e.spells.Item.TwlD4PLcltv7Xh7j
+        - Compendium.dnd5e.spells.Item.gopnZvS0c2jD5FP8
+        - Compendium.dnd5e.spells.Item.ImlCJQwR1VL40Qem
+        - Compendium.dnd5e.spells.Item.pxpb2eOB6bv4phAf
+        - Compendium.dnd5e.spells.Item.DGONTFbk5eORs5qv
+        - Compendium.dnd5e.spells.Item.P6f1PPKPd9BCb742
+        - Compendium.dnd5e.spells.Item.9hQXdMSmerkTsHDe
+        - Compendium.dnd5e.spells.Item.A4RsPuSvB9wFtz1j
+        - Compendium.dnd5e.spells.Item.LrPvWHBPmiMQQsKB
+        - Compendium.dnd5e.spells.Item.tEpDmYZNGc9f5OhJ
+        - Compendium.dnd5e.spells.Item.sTIkQK7KuQNOyY0C
+        - Compendium.dnd5e.spells.Item.gXtzz9t1DTzJeLr4
+        - Compendium.dnd5e.spells.Item.BYNvBJzHcF5VJhXw
+        - Compendium.dnd5e.spells.Item.04nMsTWkIFvkbXlY
+        - Compendium.dnd5e.spells.Item.CjIq8Ed7bu3vVwT1
+        - Compendium.dnd5e.spells.Item.TkJ8Wtg1L7TZtspm
+        - Compendium.dnd5e.spells.Item.91Sw6vOIaO7U8DvM
+        - Compendium.dnd5e.spells.Item.kSPRpeIx3w3nihrF
+        - Compendium.dnd5e.spells.Item.JQyigMNPiDnGI18b
+        - Compendium.dnd5e.spells.Item.l9Ju5KE7bbn3WpTm
+        - Compendium.dnd5e.spells.Item.OVikYmSdHliAG2YD
+        - Compendium.dnd5e.spells.Item.MBMaQLwoy05qzMJ3
+        - Compendium.dnd5e.spells.Item.r3243JU4AyQJyfX4
+        - Compendium.dnd5e.spells.Item.42O2aNBW7vK90gTL
+        - Compendium.dnd5e.spells.Item.fVbCxFRaORalHB20
+        - Compendium.dnd5e.spells.Item.mbFw57uyfLkyiw5k
+        - Compendium.dnd5e.spells.Item.HQfd7jJyULIoGxrZ
+        - Compendium.dnd5e.spells.Item.ZRqu3Xh9FmlBCZGy
+        - Compendium.dnd5e.spells.Item.kozNy29b0X6exFhY
+        - Compendium.dnd5e.spells.Item.yw0tYQkOMCgKZ8Ur
+        - Compendium.dnd5e.spells.Item.5OGFdJw35QXp6mh6
+        - Compendium.dnd5e.spells.Item.bA2sk9eMKBeY7EPD
+        - Compendium.dnd5e.spells.Item.XzkJpE6XpZfKjODD
+        - Compendium.dnd5e.spells.Item.PQuEgKyCdovOvhqN
+        - Compendium.dnd5e.spells.Item.f38w5rd9SgdmWc6F
+        - Compendium.dnd5e.spells.Item.ePhRKHXRE7l1sEoQ
+        - Compendium.dnd5e.spells.Item.J6Jpw5XzB5aTeqnz
+        - Compendium.dnd5e.spells.Item.wvLbtemkH8gyBpdc
+        - Compendium.dnd5e.spells.Item.B2kbmgbA2WQR00kx
+        - Compendium.dnd5e.spells.Item.L4J89JXqbKs6puEV
+        - Compendium.dnd5e.spells.Item.GJ2WYm3SQFR0winH
+        - Compendium.dnd5e.spells.Item.eEpy1ONlXumKS1mp
+        - Compendium.dnd5e.spells.Item.hYCrN82dMJFuJODB
+        - Compendium.dnd5e.spells.Item.1RzxKZzkQOoioxPj
+        - Compendium.dnd5e.spells.Item.bllEWfm9xfEKynhv
+        - Compendium.dnd5e.spells.Item.35j2QIMmIk6aEdxj
+        - Compendium.dnd5e.spells.Item.TIoadMIsUKD4edXi
+        - Compendium.dnd5e.spells.Item.6HEEhLdJz32TL4Js
+        - Compendium.dnd5e.spells.Item.ZVnL9L8v1KC9TBF4
+        - Compendium.dnd5e.spells.Item.QbQZKoXOgHWN06aa
+        - Compendium.dnd5e.spells.Item.Wl2vtJ4hCt2tpWfR
+      unlinkedSpells:
+        - _id: yvPuTjlVJlrGs3qP
+          identifier: candy-blash
+          name: Candy Blast
+          system:
+            level: 0
+            school: con
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCandyBlas
+        - _id: eLtRpre1YycqlDc0
+          identifier: eldritch-orb
+          name: Eldritch Orb
+          system:
+            level: 0
+            school: evo
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelEldritOrb
+        - _id: aULyGcZ641pZ2sqL
+          identifier: hocuspocus
+          name: Hocuspocus
+          system:
+            level: 0
+            school: con
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelHocuspocu
+        - _id: b6xon944m5wpomh7
+          identifier: minor-lifesteal
+          name: Minor Lifesteal
+          system:
+            level: 0
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelMinorLife
+        - _id: jWIaPvBHeXDvCHN4
+          identifier: accursed-act
+          name: Accursed Act
+          system:
+            level: 1
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelAccursAct
+        - _id: Rb2nNnpKDMuG8ALf
+          identifier: curse-of-chains
+          name: Curse of Chains
+          system:
+            level: 1
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCurseChai
+        - _id: oLUE7UNlo5GqMhwt
+          identifier: curse-of-tomes
+          name: Curse of Tomes
+          system:
+            level: 1
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCurseTome
+        - _id: P17ruEqdfSDPoFHi
+          identifier: face-swap
+          name: Face Swap
+          system:
+            level: 1
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelFaceSwap0
+        - _id: 1BpHCJwu9GPrk5km
+          identifier: flawed-reconstruction
+          name: Flawed Reconstruction
+          system:
+            level: 1
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelFlawedRec
+        - _id: X1CkyvZeW7VWad8l
+          identifier: hollowing-curse
+          name: Hollowing Curse
+          system:
+            level: 1
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelHollowCur
+        - _id: hFcjmWEXJa8X2mt0
+          identifier: prehensile-hair
+          name: Prehensile Hair
+          system:
+            level: 1
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelPrehenHai
+        - _id: aGjlrScMIkkxNPrQ
+          identifier: psychedelics
+          name: Psychedelics
+          system:
+            level: 1
+            school: ill
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelPsychedel
+        - _id: GGz0TLtlslQwjC4k
+          identifier: curse-ward
+          name: Curse Ward
+          system:
+            level: 2
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCurseWard
+        - _id: 0YmtTlaoMorZwLjw
+          identifier: intrusive-thought
+          name: Intrusive Thought
+          system:
+            level: 2
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelIntrusTho
+        - _id: ghFkKuLhdMKYKY71
+          identifier: protect-threshold
+          name: Protect Threshold
+          system:
+            level: 2
+            school: abj
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelProtecThr
+        - _id: AyN5vvPRhCLQBdKg
+          identifier: curse-of-blades
+          name: Curse of Blades
+          system:
+            level: 3
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCurseBlad
+        - _id: gsa26kNW6PsG69Nx
+          identifier: restore-youth
+          name: Restore Youth
+          system:
+            level: 3
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelRestorYou
+        - _id: EseTfx5r9ozBnlKL
+          identifier: ruby-eye-curse
+          name: Ruby-Eye Curse
+          system:
+            level: 3
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelRubyECurs
+        - _id: pGnejJ794Mz2rjAG
+          identifier: curse-of-aging
+          name: Curse of Aging
+          system:
+            level: 4
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCurseAgin
+        - _id: iatPHUwq6V7l3xJO
+          identifier: soul-bond
+          name: Soul Bond
+          system:
+            level: 4
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelSoulBond0
+        - _id: yPR13hfXjYhdEP71
+          identifier: curse-weapon
+          name: Curse Weapon
+          system:
+            level: 5
+            school: trs
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCurseWeap
+        - _id: TNyzM7qqfCkPzlVo
+          identifier: pharaohs-curse
+          name: Pharaoh’s Curse
+          system:
+            level: 5
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelPharaoCur
+        - _id: bbEsakj93vsgcevl
+          identifier: corruption-curse
+          name: Corruption Curse
+          system:
+            level: 6
+            school: nec
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCorrupCur
+        - _id: AQ0h9tTzRZJUXm3y
+          identifier: demand
+          name: Demand
+          system:
+            level: 6
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelDemand000
+        - _id: 3YJ5PNtnTGKAxnoq
+          identifier: elemental-curse
+          name: Elemental Curse
+          system:
+            level: 6
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelElemenCur
+        - _id: 3ee3rvcQ2BkaybZQ
+          identifier: frenzy
+          name: Frenzy
+          system:
+            level: 6
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelFrenzy000
+        - _id: YCiZBRzeP6eMgm4l
+          identifier: curse-of-binding
+          name: Curse of Binding
+          system:
+            level: 7
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelCurseBind
+        - _id: wpwTBBXVF9iQdyR0
+          identifier: identity-curse
+          name: Identity Curse
+          system:
+            level: 9
+            school: enc
+          source:
+            book: Complete Witch
+            page: ''
+            custom: ''
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelIdentiCur
+        - _id: uEeU5OdHcbjfd2Mr
+          name: Secret Enclave
+          system:
+            level: 9
+            school: con
+          source:
+            uuid: Compendium.mage-hand-press-complete-witch.spells14.Item.mhpSpelSecretEnc
+            book: Complete Witch
+            page: ''
+            custom: ''
+          identifier: secret-enclave
       identifier: witch
     title:
       show: true
@@ -258,9 +685,9 @@ pages:
     _stats:
       coreVersion: '14.370'
       systemId: dnd5e
-      systemVersion: 6.1.1
+      systemVersion: 6.1.2
       createdTime: 1796070986996
-      modifiedTime: 1796070993661
+      modifiedTime: 1796432110617
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
