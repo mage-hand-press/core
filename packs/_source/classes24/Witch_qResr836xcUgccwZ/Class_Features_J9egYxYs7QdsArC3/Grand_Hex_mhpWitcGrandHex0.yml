@@ -40,15 +40,33 @@ system:
           '11':
             count: 1
             replacement: false
+          '12':
+            count: null
+            replacement: true
           '13':
             count: 1
-            replacement: false
+            replacement: true
+          '14':
+            count: null
+            replacement: true
           '15':
             count: 1
-            replacement: false
-          '18':
+            replacement: true
+          '16':
+            count: null
+            replacement: true
+          '17':
             count: 1
-            replacement: false
+            replacement: true
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
         allowDrops: true
         type: feat
         pool: []
@@ -63,7 +81,9 @@ system:
         added: {}
         replaced: {}
       flags: {}
-      hint: <p>By 11th level, you have perfected deeply malevolent forms of magic.</p>
+      hint: >-
+        <p>You have perfected deeply malevolent forms of magic. You gain one Grand Hex of your
+        choice.</p>
       name: Choose Grand Hex
       img: null
   enchant: {}
@@ -78,7 +98,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134762
-  modifiedTime: 1796419873114
+  modifiedTime: 1796428500146
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

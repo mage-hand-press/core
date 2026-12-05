@@ -44,36 +44,87 @@ system:
             replacement: false
           '2':
             count: 1
-            replacement: false
+            replacement: true
+          '3':
+            count: null
+            replacement: true
+          '4':
+            count: null
+            replacement: true
           '5':
             count: 1
-            replacement: false
+            replacement: true
+          '6':
+            count: null
+            replacement: true
+          '7':
+            count: null
+            replacement: true
+          '8':
+            count: null
+            replacement: true
           '9':
             count: 1
-            replacement: false
+            replacement: true
+          '10':
+            count: null
+            replacement: true
+          '11':
+            count: null
+            replacement: true
+          '12':
+            count: null
+            replacement: true
           '13':
             count: 1
-            replacement: false
+            replacement: true
+          '14':
+            count: null
+            replacement: true
+          '15':
+            count: null
+            replacement: true
+          '16':
+            count: null
+            replacement: true
           '17':
             count: 1
-            replacement: false
+            replacement: true
+          '18':
+            count: null
+            replacement: true
+          '19':
+            count: null
+            replacement: true
+          '20':
+            count: null
+            replacement: true
         allowDrops: true
-        type: feat
+        type: spell
         pool: []
-        spell: null
+        spell:
+          ability: []
+          method: spell
+          uses:
+            max: ''
+            per: ''
+            requireSlot: false
+          prepared: 2
         restriction:
-          list: []
+          list:
+            - class:witch
           school: []
           type: class
           subtype: hex
+          level: '0'
         sorting: a
       value:
         added: {}
         replaced: {}
       flags: {}
       hint: >-
-        <p>You can learn a number of powerful incantations, known as hexes, derived from the same
-        insidious magic that cursed you.</p>
+        <p>You learn a number of powerful cantrips, known as Hexes, derived from the same insidious
+        magic that cursed you.</p>
       name: Choose Hexes
       img: null
   enchant: {}
@@ -88,7 +139,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134479
-  modifiedTime: 1796420157157
+  modifiedTime: 1796428392054
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

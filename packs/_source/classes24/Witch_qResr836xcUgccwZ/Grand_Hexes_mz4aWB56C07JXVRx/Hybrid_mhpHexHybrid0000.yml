@@ -191,11 +191,78 @@ system:
             bonus: '@mod'
             modifiers: []
             types:
-              - bludgeoning
-              - piercing
-              - slashing
+              - force
             scaling:
               number: 1
+    27gZcDRCiTrfctZ5:
+      type: utility
+      name: Restore Use
+      _id: 27gZcDRCiTrfctZ5
+      img: systems/dnd5e/icons/svg/action/restore-use.svg
+      sort: 300000
+      activation:
+        type: ''
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: true
+          max: '5'
+        spellSlot: true
+        targets:
+          - type: spellSlots
+            value: '1'
+            target: '5'
+            scaling:
+              mode: level
+          - type: itemUses
+            value: '-1'
+            target: ''
+            scaling:
+              mode: ''
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
   advancement: {}
   identifier: hybrid
   enchant: {}
@@ -218,7 +285,6 @@ effects:
           type: add
           value:
             formula: 10 + @abilities.dex.mod + @abilities.cha.mod
-            shielded: false
           phase: initial
           _id: bmxpogmhzT7NZAKK
           conditions: '{}'
@@ -251,7 +317,7 @@ effects:
       systemId: dnd5e
       systemVersion: 6.1.2
       createdTime: 1796258334898
-      modifiedTime: 1796258371051
+      modifiedTime: 1796429815325
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -263,7 +329,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074159944
-  modifiedTime: 1796421176995
+  modifiedTime: 1796429836290
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

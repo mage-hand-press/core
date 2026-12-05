@@ -40,9 +40,9 @@ system:
         allowReplacements: false
         choices: []
         grants:
+          - dr:poison
           - ci:dehydration
           - ci:malnutrition
-          - ci:poisoned
         mode: default
       flags: {}
       level: 1
@@ -59,7 +59,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176573
-  modifiedTime: 1796420743622
+  modifiedTime: 1796428118237
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

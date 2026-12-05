@@ -50,7 +50,7 @@ system:
       _id: 0rPk2AmoAI4uvoZw
       configuration:
         items:
-          - uuid: Compendium.dnd5e.spells.Item.eCPQuQkIabFKTl9u
+          - uuid: Compendium.dnd5e.spells24.Item.phbsplProduceFla
             optional: false
             sort: 0
         optional: false
@@ -79,7 +79,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176429
-  modifiedTime: 1796420646534
+  modifiedTime: 1796427928176
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

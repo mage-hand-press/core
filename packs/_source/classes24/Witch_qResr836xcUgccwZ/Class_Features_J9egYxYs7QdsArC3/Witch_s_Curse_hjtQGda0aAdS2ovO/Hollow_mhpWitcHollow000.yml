@@ -34,7 +34,7 @@ system:
       activation:
         type: ''
         value: null
-        condition: when you or your familiar reduces a hostile creature to 0 hit points
+        condition: when you or your familiar reduces an enemy to 0 Hit Points
         override: false
       consumption:
         targets: []
@@ -119,7 +119,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176504
-  modifiedTime: 1796420685734
+  modifiedTime: 1796428027058
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

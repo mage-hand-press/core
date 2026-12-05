@@ -9,12 +9,14 @@ system:
       improves in the following ways.</p><p><em><strong>Force Damage.</strong></em> Whenever your
       familiar deals damage with an attack, it can deal your choice of Force or its normal damage
       type.</p><p><em><strong>Expanded Options.</strong></em> You can choose one of the following
-      forms for your familiar: <strong>Fright</strong>,* <strong>Grep</strong>,*
+      forms for your familiar:
+      <strong>@UUID[Compendium.mage-hand-press-complete-witch.actors24.Actor.mhpFright0000000]{Fright}</strong>,
+      <strong>@UUID[Compendium.mage-hand-press-complete-witch.actors24.Actor.mhpGrep000000000]{Grep}</strong>,
       <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmImp00000000000]{Imp}</strong>,
       <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmQuasit00000000]{Quasit}</strong>,
       <strong>@UUID[Compendium.dnd5e.actors24.Actor.mmSprite00000000]{Sprite}</strong>, or
-      <strong>Yarn Golem</strong>.* The statistics for creatures marked with an asterisk can be
-      found in the Familiars section later in the class description.</p>
+      <strong>@UUID[Compendium.mage-hand-press-complete-witch.actors24.Actor.mhpYarnGolem0000]{Yarn
+      Golem}</strong>.</p>
     chat: ''
   source:
     custom: ''
@@ -49,7 +51,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134676
-  modifiedTime: 1796421879105
+  modifiedTime: 1796429015298
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

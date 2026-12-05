@@ -10,7 +10,10 @@ pages:
       description:
         value: >-
           <p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpClasWitch0000
-          caption=false]</p>
+          caption=false]</p><aside class="notable"><h4 data-no-toc="">Male and Female
+          Witches</h4><p>Witches are commonly considered to be only female, but in reality, Witches
+          can be any gender. This misconception stems from the fact that masculine Witches are often
+          called “Hexers” or incorrectly deemed Warlocks by common folk.</p></aside>
         additionalHitPoints: ''
         additionalTraits: ''
         additionalEquipment: ''
@@ -39,7 +42,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.2
       createdTime: 1796070802551
-      modifiedTime: 1796421838109
+      modifiedTime: 1796422204107
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
@@ -57,7 +60,7 @@ pages:
       format: 1
       content: >-
         <p>Grand Hex options appear in alphabetical
-        order.</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpAbominableFam
+        order.</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexAbominaFam
         caption=false
         nameStyle=h3]</p><p>@Embed[Compendium.mage-hand-press-core.classes24.Item.mhpHexCauldron00
         caption=false
@@ -90,7 +93,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.1
       createdTime: 1796070820742
-      modifiedTime: 1796421912780
+      modifiedTime: 1796422144351
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null

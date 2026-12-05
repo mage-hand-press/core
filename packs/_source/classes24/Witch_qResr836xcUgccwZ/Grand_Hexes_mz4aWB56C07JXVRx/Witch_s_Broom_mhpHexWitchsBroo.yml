@@ -129,7 +129,7 @@ effects:
       systemId: dnd5e
       systemVersion: 6.1.2
       createdTime: 1796074160024
-      modifiedTime: 1796259053945
+      modifiedTime: 1796430212150
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -152,18 +152,7 @@ effects:
         effect: null
         item: null
         message: null
-      conditions: |-
-        [{
-          "o": "NOT",
-          "v": {
-            "k": "attributes.ac.equippedArmor.system.type.value",
-            "o": "in",
-            "v": ["medium", "heavy"]
-          }
-        }, {
-          "k": "attributes.ac.equippedShield",
-          "o": "empty"
-        }]
+      conditions: '{}'
       magical: false
       rider:
         statuses: []

@@ -49,7 +49,7 @@ effects:
       changes:
         - key: system.attributes.init.roll.bonus
           type: add
-          value: '@abilities.cha.mod'
+          value: max(1, @abilities.cha.mod)
           phase: initial
           _id: mfDVvGNHStiLsTeA
           conditions: '{}'
@@ -81,7 +81,7 @@ effects:
       systemId: dnd5e
       systemVersion: 6.1.2
       createdTime: 1796253128852
-      modifiedTime: 1796253144527
+      modifiedTime: 1796428137352
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null

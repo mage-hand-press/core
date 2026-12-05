@@ -63,6 +63,7 @@ system:
             target: '1'
             scaling:
               mode: level
+              formula: ''
         scaling:
           allowed: true
           max: '5'
@@ -113,7 +114,7 @@ system:
           enabled: true
           formula: 2 * @classes.witch.levels + @abilities.cha.mod
         scaling:
-          mode: whole
+          mode: ''
           number: null
           formula: ''
         modifiers: []
@@ -411,7 +412,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074159968
-  modifiedTime: 1796258781562
+  modifiedTime: 1796430129961
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

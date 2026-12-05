@@ -2,13 +2,86 @@ folder: J9egYxYs7QdsArC3
 name: Vengeful Curse
 type: feat
 _id: mhpWitcVengefCur
-img: systems/dnd5e/icons/svg/items/feature.svg
+img: icons/magic/unholy/hand-claw-glow-orange.webp
 system:
-  activities: {}
+  activities:
+    RKWXbgEFsDSX5hlh:
+      type: utility
+      name: Curse
+      _id: RKWXbgEFsDSX5hlh
+      img: ''
+      sort: 0
+      activation:
+        type: reaction
+        override: false
+        condition: >-
+          when an enemy you can see within 60 feet of yourself deals damage that causes you or an
+          ally you can see within 60 feet of yourself to become Bloodied
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: round
+        expiry: sourceEnd
+        concentration: false
+        override: false
+        value: '1'
+      effects:
+        - _id: Y96f2POjxbREMOTE
+          uuid: Compendium.dnd5e.effects.ActiveEffect.UzcM4kRFU9oCbLkN
+          level: {}
+      flags: {}
+      range:
+        units: ft
+        override: false
+        special: ''
+        value: '60'
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: enemy
+          count: '1'
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
   uses:
     spent: 0
-    recovery: []
-    max: ''
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '1'
   advancement: {}
   description:
     value: >-
@@ -47,7 +120,7 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.1.2
   createdTime: 1796422063626
-  modifiedTime: 1796422063626
+  modifiedTime: 1796428598402
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

@@ -57,7 +57,7 @@ system:
       effects: []
       range:
         value: '60'
-        units: ft
+        units: self
         special: ''
         override: false
       target:
@@ -86,15 +86,19 @@ system:
         name: ''
         prompt: false
         visible: false
-      img: null
+      img: ''
       sort: 0
       flags: {}
       visibility:
-        level: {}
+        level:
+          min: null
+          max: null
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
+        identifier: ''
       behaviors: []
+      name: ''
   advancement: {}
   identifier: cackle
   enchant: {}
@@ -109,7 +113,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134527
-  modifiedTime: 1796420123568
+  modifiedTime: 1796428418240
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

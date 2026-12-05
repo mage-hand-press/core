@@ -12,7 +12,7 @@ system:
   identifier: abominable-familiar
   abilities:
     str:
-      value: 10
+      value: 19
       proficient: 0
       max: null
       attack:
@@ -31,7 +31,7 @@ system:
           max: null
           mode: 0
     dex:
-      value: 10
+      value: 17
       proficient: 0
       max: null
       attack:
@@ -50,7 +50,7 @@ system:
           max: null
           mode: 0
     con:
-      value: 10
+      value: 18
       proficient: 0
       max: null
       attack:
@@ -88,7 +88,7 @@ system:
           max: null
           mode: 0
     wis:
-      value: 10
+      value: 11
       proficient: 0
       max: null
       attack:
@@ -107,7 +107,7 @@ system:
           max: null
           mode: 0
     cha:
-      value: 10
+      value: 13
       proficient: 0
       max: null
       attack:
@@ -128,7 +128,62 @@ system:
   bonuses:
     spell:
       dc: ''
-  rolls: {}
+  rolls:
+    ability:
+      check:
+        bonus: ''
+        min: null
+        max: null
+        mode: 0
+      save:
+        bonus: ''
+        min: null
+        max: null
+        mode: 0
+      skill:
+        bonus: ''
+        min: null
+        max: null
+        mode: 0
+      tool:
+        bonus: ''
+        min: null
+        max: null
+        mode: 0
+    attack:
+      bonus: ''
+      msak:
+        bonus: ''
+        min: null
+        max: null
+        mode: 0
+      mwak:
+        bonus: ''
+        min: null
+        max: null
+        mode: 0
+      rsak:
+        bonus: ''
+        min: null
+        max: null
+        mode: 0
+      rwak:
+        bonus: ''
+        min: null
+        max: null
+        mode: 0
+      min: null
+      max: null
+      mode: 0
+    damage:
+      msak:
+        bonus: ''
+      mwak:
+        bonus: ''
+      rsak:
+        bonus: ''
+      rwak:
+        bonus: ''
   skills:
     acr:
       ability: dex
@@ -327,9 +382,8 @@ system:
   attributes:
     ac:
       calcs:
-        - unarmored
-        - armored
-      flat: null
+        - natural
+      flat: 13
       formulas: []
       override: null
     init:
@@ -339,19 +393,26 @@ system:
         max: null
         mode: 0
     movement:
-      speeds: {}
-      units: null
+      speeds:
+        walk: '40'
+        burrow: ''
+        climb: '40'
+        fly: ''
+        swim: ''
+      units: ft
       hover: false
       ignoredDifficultTerrain: []
+      bonus: ''
+      special: ''
     attunement:
       max: 3
     senses:
       ranges:
         blindsight: null
-        darkvision: null
+        darkvision: 60
         tremorsense: null
         truesight: null
-      units: null
+      units: ft
       special: ''
     spell:
       level: 0
@@ -368,11 +429,12 @@ system:
     hd:
       spent: 0
     hp:
-      max: null
+      max: 0
       temp: null
       tempmax: null
       value: 0
-      formula: ''
+      formula: 0d8
+      dt: null
     death:
       roll:
         min: null
@@ -387,16 +449,20 @@ system:
     biography:
       value: ''
       public: ''
-    alignment: ''
+    alignment: Unaligned
     ideal: ''
     bond: ''
     flaw: ''
     race: null
-    type: {}
+    type:
+      value: monstrosity
+      custom: ''
+      subtype: ''
+      swarm: ''
     habitat:
       value: []
       custom: ''
-    cr: 1
+    cr: null
     treasure:
       value: []
   resources:
@@ -418,7 +484,7 @@ system:
     custom: ''
     license: ''
   traits:
-    size: med
+    size: lg
     di:
       value: []
       custom: ''
@@ -435,19 +501,24 @@ system:
       amount: {}
       bypasses: []
     ci:
-      value: []
+      value:
+        - charmed
+        - frightened
       custom: ''
     languages:
       value: []
-      custom: ''
-      communication: {}
+      custom: Understands the languages you know
+      communication:
+        telepathy:
+          value: null
+          units: ft
     important: false
 prototypeToken:
   name: Abominable Familiar
   displayName: 0
   actorLink: false
-  width: 1
-  height: 1
+  width: 2
+  height: 2
   depth: 1
   texture:
     src: systems/dnd5e/icons/svg/actors/npc.svg
@@ -521,19 +592,382 @@ prototypeToken:
   randomImg: false
   appendNumber: false
   prependAdjective: false
-items: []
+items:
+  - _id: NogdHzHTLgHuHvkq
+    name: Multiattack
+    type: feat
+    system:
+      type:
+        value: monster
+        subtype: ''
+      activities:
+        Ms63W7e3Mv2Margn:
+          type: utility
+          name: Use
+          _id: Ms63W7e3Mv2Margn
+          sort: 0
+          activation:
+            type: action
+            value: null
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: true
+            targets: []
+          description:
+            value: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+            expiry: null
+          effects: []
+          range:
+            override: false
+            units: self
+          target:
+            template:
+              contiguous: false
+              units: ft
+              stationary: false
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+          roll:
+            prompt: false
+            visible: false
+          img: null
+          behaviors: []
+          flags: {}
+          visibility:
+            level: {}
+            requireAttunement: false
+            requireIdentification: false
+            requireMagic: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      description:
+        value: >-
+          <p>The [[lookup @name lowercase]]{monster} makes two [[/item .3k2d6J5lhGMGz1kW]] attacks.
+          When you reach Witch level 17, it makes three Rend attacks.</p>
+        chat: ''
+      identifier: multiattack
+      source:
+        revision: 1
+        rules: '2024'
+      enchant: {}
+      prerequisites:
+        level: null
+        items: []
+        repeatable: false
+      properties: []
+      requirements: ''
+      advancement: {}
+      crewed: false
+    folder: 4T18pEvubPMQLzvD
+    img: icons/skills/melee/strike-weapons-orange.webp
+    effects: []
+    flags:
+      dnd5e:
+        riders:
+          activity: []
+          effect: []
+    _stats:
+      duplicateSource: null
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796429444647
+      modifiedTime: 1796429482440
+      lastModifiedBy: magehandpress000
+      exportSource: null
+      compendiumSource: Compendium.dnd5e.monsterfeatures24.Item.mmMultiattack000
+    sort: 5900000
+    ownership:
+      default: 0
+    _key: '!actors.items!mhpAbominableFam.NogdHzHTLgHuHvkq'
+  - _id: 3k2d6J5lhGMGz1kW
+    name: Rend
+    type: weapon
+    system:
+      type:
+        value: natural
+        baseItem: ''
+      activities:
+        VP3t6lmmuXKGCRwX:
+          _id: VP3t6lmmuXKGCRwX
+          type: attack
+          sort: 0
+          activation:
+            type: action
+            value: null
+            override: false
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: true
+            targets: []
+          description:
+            value: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+            expiry: null
+          effects: []
+          range:
+            override: false
+            units: self
+          target:
+            template:
+              contiguous: false
+              units: ft
+              stationary: false
+            affects:
+              choice: false
+            override: false
+            prompt: true
+          uses:
+            spent: 0
+            recovery: []
+          attack:
+            critical:
+              threshold: null
+            flat: false
+            type: {}
+          damage:
+            critical: {}
+            includeBase: true
+            parts: []
+          img: null
+          behaviors: []
+          flags: {}
+          visibility:
+            level: {}
+            requireAttunement: false
+            requireIdentification: false
+            requireMagic: false
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      description:
+        value: >-
+          <p><em>Melee Attack Roll:</em> Bonus equals your spell attack modifier, reach 5 ft.
+          <em>Hit:</em> 1d8 + 4 plus your Charisma modifier Force damage.</p>
+        chat: ''
+      identifier: rend
+      source:
+        revision: 1
+        rules: '2024'
+      identified: true
+      unidentified:
+        description: ''
+      container: null
+      quantity: 1
+      weight:
+        value: 0
+        units: lb
+      price:
+        value: 0
+        denomination: gp
+      attunement: ''
+      armor:
+        value: null
+      cover: null
+      hp:
+        value: null
+        max: null
+        dt: null
+        conditions: ''
+      ammunition: {}
+      damage:
+        base:
+          number: 1
+          denomination: 8
+          types:
+            - force
+          custom:
+            enabled: false
+          scaling:
+            number: 1
+          bonus: ''
+          modifiers: []
+        versatile:
+          number: null
+          denomination: null
+          types: []
+          custom:
+            enabled: false
+          scaling:
+            number: 1
+          modifiers: []
+      properties: []
+      proficient: null
+      range:
+        value: null
+        long: null
+        reach: null
+        units: ft
+      mastery: ''
+      rarities: []
+      crew:
+        value: []
+      attuned: false
+      equipped: true
+    folder: pSCWWdqMX9eUATRJ
+    img: icons/skills/melee/shield-damaged-broken-orange.webp
+    effects: []
+    flags: {}
+    _stats:
+      duplicateSource: null
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796429447584
+      modifiedTime: 1796429515735
+      lastModifiedBy: magehandpress000
+      exportSource: null
+      compendiumSource: Compendium.dnd5e.monsterfeatures24.Item.mmRend0000000000
+    sort: 16500000
+    ownership:
+      default: 0
+    _key: '!actors.items!mhpAbominableFam.3k2d6J5lhGMGz1kW'
+  - _id: 537VX8cwlX4ygEQo
+    name: Rampage
+    type: feat
+    img: icons/creatures/abilities/mouth-teeth-human.webp
+    system:
+      activities:
+        BnHr5C9OxhQv8tBC:
+          type: utility
+          _id: BnHr5C9OxhQv8tBC
+          sort: 0
+          activation:
+            type: bonus
+            value: null
+            override: false
+            condition: ''
+          consumption:
+            scaling:
+              allowed: false
+            spellSlot: true
+            targets: []
+          description:
+            chatFlavor: ''
+            value: ''
+          duration:
+            units: inst
+            concentration: false
+            override: false
+            expiry: null
+          effects: []
+          range:
+            override: false
+            units: self
+            special: ''
+          target:
+            template:
+              contiguous: false
+              units: ft
+              type: ''
+              stationary: false
+            affects:
+              choice: false
+              type: ''
+            override: false
+            prompt: false
+          uses:
+            spent: 0
+            recovery: []
+            max: ''
+          roll:
+            prompt: false
+            visible: false
+            formula: ''
+            name: ''
+          name: ''
+          img: ''
+          behaviors: []
+          flags: {}
+          visibility:
+            level:
+              min: null
+              max: null
+            requireAttunement: false
+            requireIdentification: false
+            requireMagic: false
+            identifier: ''
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      description:
+        value: >-
+          <p class="feature">Immediately after dealing damage to a creature that is already
+          &amp;Reference[Bloodied], the [[lookup @name lowercase]]{monster} moves up to half its
+          Speed, and it makes one [[/item .3k2d6J5lhGMGz1kW]] attack.</p>
+        chat: ''
+      identifier: rampage
+      source:
+        revision: 1
+        rules: '2024'
+      advancement: {}
+      enchant: {}
+      prerequisites:
+        level: null
+        repeatable: false
+        items: []
+      properties: []
+      requirements: ''
+      type:
+        value: ''
+        subtype: ''
+      crewed: false
+    effects: []
+    folder: 4T18pEvubPMQLzvD
+    flags: {}
+    _stats:
+      duplicateSource: null
+      coreVersion: '14.370'
+      systemId: dnd5e
+      systemVersion: 6.1.2
+      createdTime: 1796429450582
+      modifiedTime: 1796429566870
+      lastModifiedBy: magehandpress000
+      exportSource: null
+      compendiumSource: Compendium.dnd5e.monsterfeatures24.Item.mmRampage0000000
+    sort: 0
+    ownership:
+      default: 0
+    _key: '!actors.items!mhpAbominableFam.537VX8cwlX4ygEQo'
 effects: []
 folder: hi929e3eYGC1hrQj
 sort: 100000
 ownership:
   default: 0
-flags: {}
+flags:
+  dnd5e:
+    statBlockOverride:
+      ac: 13 plus your Charisma modifier
+      hp: >-
+        5 plus five times your Witch level (the familiar has a number of Hit Dice [d8s] equal to
+        your Witch level)
+      cr: None
+      pb: PB equals your Proficiency Bonus
 _stats:
   coreVersion: '14.370'
   systemId: dnd5e
   systemVersion: 6.1.2
   createdTime: 1796421770877
-  modifiedTime: 1796422029153
+  modifiedTime: 1796429742651
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

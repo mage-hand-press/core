@@ -50,7 +50,7 @@ system:
         type: hour
         override: false
         condition: ''
-        value: 24
+        value: 8
       behaviors: []
       consumption:
         scaling:
@@ -114,8 +114,8 @@ system:
       profiles:
         - count: ''
           name: ''
-          _id: 4v4jWF1KZR57l7NU
-          uuid: Compendium.mage-hand-press-core.actors14.Actor.mhpWitchsHut0000
+          _id: HWlT3XUrVPDKzjZy
+          uuid: Compendium.mage-hand-press-core.actors24.Actor.mhpWitchsHut0000
           level:
             min: null
             max: null
@@ -201,7 +201,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074160041
-  modifiedTime: 1796420947379
+  modifiedTime: 1796430244203
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

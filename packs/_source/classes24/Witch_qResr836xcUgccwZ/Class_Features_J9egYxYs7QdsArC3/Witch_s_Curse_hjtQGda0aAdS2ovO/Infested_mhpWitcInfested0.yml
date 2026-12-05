@@ -84,7 +84,7 @@ system:
         requireAttunement: false
         requireIdentification: false
         requireMagic: false
-        identifier: witch
+        identifier: ''
       bonuses:
         ac: ''
         hd: ''
@@ -103,18 +103,18 @@ system:
       profiles:
         - count: ''
           name: ''
-          _id: xl08e8zlJDDwdetl
-          uuid: Compendium.dnd5e.monsters.Actor.8ihbbjkaOFTPbI73
+          _id: 2pa7F9BHTtwpSW75
+          uuid: Compendium.dnd5e.actors24.Actor.mmSwarmOfInsects
           level:
             min: null
             max: null
           types: []
         - count: ''
           name: ''
-          _id: dmczAtvrvfrSb3Tj
-          uuid: Compendium.dnd5e.monsters.Actor.S0zDrv6lbnwWaz9E
+          _id: nHFZAiwW2ZTZ2gfw
+          uuid: Compendium.dnd5e.actors24.Actor.mmSwarmOfRats000
           level:
-            min: 7
+            min: null
             max: null
           types: []
       summon:
@@ -122,19 +122,6 @@ system:
         mode: ''
       tempHP: ''
   advancement:
-    kYDx0D2xEVCEonsC:
-      name: ''
-      type: Trait
-      _id: kYDx0D2xEVCEonsC
-      configuration:
-        allowReplacements: false
-        choices: []
-        grants:
-          - ci:diseased
-        mode: default
-      flags: {}
-      level: 1
-      hint: ''
     xYBgHMUkKiChM8yk:
       name: ''
       type: ModifyItem
@@ -211,7 +198,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176521
-  modifiedTime: 1796420699037
+  modifiedTime: 1796428072644
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

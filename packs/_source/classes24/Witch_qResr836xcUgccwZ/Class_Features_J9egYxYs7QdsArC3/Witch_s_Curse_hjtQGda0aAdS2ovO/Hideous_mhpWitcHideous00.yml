@@ -52,16 +52,19 @@ system:
         units: round
         special: ''
         override: false
-        expiry: sourceEnd
+        expiry: targetEnd
       effects:
         - _id: MDOmkuHfYQREMOTE
           uuid: Compendium.dnd5e.effects.ActiveEffect.OpCz3oGBfDZfxAlt
-          level: {}
           onSave: false
+          level:
+            min: null
+            max: null
       range:
-        units: any
+        units: ft
         special: ''
         override: false
+        value: '30'
       target:
         template:
           count: ''
@@ -134,7 +137,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074176486
-  modifiedTime: 1796420679047
+  modifiedTime: 1796428001624
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

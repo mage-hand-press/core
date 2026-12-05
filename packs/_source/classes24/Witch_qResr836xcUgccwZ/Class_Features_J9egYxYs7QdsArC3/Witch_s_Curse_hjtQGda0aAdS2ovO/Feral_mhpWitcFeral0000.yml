@@ -68,7 +68,7 @@ effects:
       systemId: dnd5e
       systemVersion: 6.1.2
       createdTime: 1796074176465
-      modifiedTime: 1796252764483
+      modifiedTime: 1796427969885
       lastModifiedBy: magehandpress000
       compendiumSource: null
       duplicateSource: null
@@ -79,9 +79,8 @@ effects:
       changes:
         - key: system.attributes.ac.formulas
           value:
-            formula: 12 + @abilities.dex.mod
+            formula: 13 + @abilities.dex.mod
             armored: false
-            shielded: false
           priority: null
           type: add
           phase: initial

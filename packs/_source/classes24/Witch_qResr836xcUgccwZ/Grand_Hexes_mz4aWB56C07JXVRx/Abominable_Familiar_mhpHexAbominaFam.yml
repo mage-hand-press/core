@@ -2,18 +2,181 @@ folder: mz4aWB56C07JXVRx
 name: Abominable Familiar
 type: feat
 _id: mhpHexAbominaFam
-img: systems/dnd5e/icons/svg/items/feature.svg
+img: icons/creatures/magical/humanoid-silhouette-dashing-blue.webp
 system:
-  activities: {}
+  activities:
+    n8HYMQVyBptsquEH:
+      type: utility
+      name: Restore Use
+      _id: n8HYMQVyBptsquEH
+      img: systems/dnd5e/icons/svg/action/restore-use.svg
+      sort: 100000
+      activation:
+        type: ''
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: true
+          max: '5'
+        spellSlot: true
+        targets:
+          - type: spellSlots
+            value: '1'
+            target: '5'
+            scaling:
+              mode: level
+              formula: ''
+          - type: itemUses
+            value: '-1'
+            target: ''
+            scaling:
+              mode: ''
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: inst
+        expiry: null
+        concentration: false
+        override: false
+      effects: []
+      flags: {}
+      range:
+        units: self
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: ''
+          count: ''
+          special: ''
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: false
+        identifier: ''
+      roll:
+        prompt: false
+        visible: false
+        name: ''
+        formula: ''
+    7IZ664gsiSSApCVo:
+      type: summon
+      name: ''
+      _id: 7IZ664gsiSSApCVo
+      img: ''
+      sort: -100000
+      activation:
+        type: action
+        override: false
+        condition: ''
+      behaviors: []
+      consumption:
+        scaling:
+          allowed: false
+        spellSlot: true
+        targets:
+          - type: itemUses
+            value: '1'
+            target: ''
+            scaling: {}
+      description:
+        value: ''
+        chatFlavor: ''
+      duration:
+        units: hour
+        expiry: null
+        concentration: true
+        override: false
+        value: '1'
+      effects: []
+      flags: {}
+      range:
+        units: any
+        override: false
+        special: ''
+      target:
+        template:
+          contiguous: false
+          stationary: false
+          units: ft
+          type: ''
+        affects:
+          choice: false
+          type: creature
+          count: '1'
+          special: your familiar
+        override: false
+        prompt: true
+      uses:
+        spent: 0
+        recovery: []
+        max: ''
+      visibility:
+        level:
+          min: null
+          max: null
+        requireAttunement: false
+        requireIdentification: false
+        requireMagic: true
+        identifier: ''
+      bonuses:
+        ac: '@abilities.cha.mod'
+        hd: '@classes.witch.levels'
+        hp: 5 * @classes.witch.levels
+        attackDamage: '@abilities.cha.mod'
+        saveDamage: ''
+        healing: ''
+      creatureSizes: []
+      creatureTypes: []
+      match:
+        attacks: true
+        disposition: true
+        proficiency: true
+        saves: false
+        ability: ''
+      profiles:
+        - count: ''
+          name: ''
+          _id: dKRW9UM6vRheW2s2
+          uuid: Compendium.mage-hand-press-core.actors24.Actor.mhpAbominableFam
+          level:
+            min: null
+            max: null
+          types: []
+      summon:
+        prompt: true
+        mode: ''
+      tempHP: ''
   uses:
     spent: 0
-    recovery: []
-    max: ''
+    recovery:
+      - period: lr
+        type: recoverAll
+    max: '1'
   advancement: {}
   description:
     value: >-
-      <p>As a Magic action, you can shape-shift your familiar into an abominable monster. This
-      transformation lasts for 1 hour or until your Concentration ends. Your familiar uses the
+      <p>As a &amp;Reference[Magic] action, you can shape-shift your familiar into an abominable
+      monster. This transformation lasts for 1 hour or until your Concentration ends. Your familiar
+      uses the
       <strong>@UUID[Compendium.mage-hand-press-core.actors24.Actor.mhpAbominableFam]{Abominable
       Familiar}</strong> stat block and retains none of the benefits of the Familiar feature, except
       for Spell Channeling and Synchronized Turns. On its turn, the familiar can use
@@ -48,7 +211,7 @@ _stats:
   systemId: dnd5e
   systemVersion: 6.1.2
   createdTime: 1796422079509
-  modifiedTime: 1796422079509
+  modifiedTime: 1796429429580
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null
