@@ -248,6 +248,11 @@
 			"FirearmSimple": "Simple Firearm"
 		},
 		"Witch": {
+			"Cackle": {
+				"ExtendedEffects": "Extended Effects",
+				"Hint": "Extend the duration of active Hexes by one round.",
+				"Title": "Cackle"
+			},
 			"GrandHex": "Grand Hex",
 			"Hex": "Hex",
 			"WitchCurse": "Witch’s Curse"

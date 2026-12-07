@@ -32,7 +32,7 @@ system:
   activities:
     dnd5eactivity000:
       _id: dnd5eactivity000
-      type: utility
+      type: mage-hand-press-core.cackle
       activation:
         type: bonus
         value: 1
@@ -113,7 +113,7 @@ _stats:
   systemVersion: 6.1.2
   coreVersion: '14.370'
   createdTime: 1796074134527
-  modifiedTime: 1796428418240
+  modifiedTime: 1796670124082
   lastModifiedBy: magehandpress000
   duplicateSource: null
   exportSource: null

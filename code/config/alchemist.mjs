@@ -1,4 +1,4 @@
-import { PrimeBombActivity } from "../automation/prime-bomb-activity.mjs";
+import { PrimeBombActivity } from "../documents/prime-bomb-activity.mjs";
 
 /**
  * Initialize Alchemist configuration changes.
