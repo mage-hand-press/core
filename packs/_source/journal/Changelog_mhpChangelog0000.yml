@@ -353,12 +353,12 @@ pages:
       content: >-
         <h3 data-no-toc>Version 2.3.0</h3><ul><li><p>[<a
         href="https://github.com/mage-hand-press/premium-content/issues/65" title="Implement Witch
-        base class">#65</a>] Implemented Witch base class</p><ul><li><p>Added starting
-        equipment</p></li><li><p>Moved Hexes, Witch's Curse, &amp; Grand Hex advancement into
-        feature</p></li><li><p>Converted hexes to features rather than spells</p></li><li><p>Updated
-        Witch's Curses</p><ul><li><p>Added advancement to Witch's Curses when possible rather than
-        AEs</p></li><li><p>Changed Drowned AE to set Swim speed equal to
-        walking</p></li><li><p>Adjusted AC formula in Feral to not allow armor or
+        base class">#65</a>] Implemented Witch base class</p><ul><li><p>Added Cackle
+        activity</p></li><li><p>Added starting equipment</p></li><li><p>Moved Hexes, Witch's Curse,
+        &amp; Grand Hex advancement into feature</p></li><li><p>Converted hexes to features rather
+        than spells</p></li><li><p>Updated Witch's Curses</p><ul><li><p>Added advancement to Witch's
+        Curses when possible rather than AEs</p></li><li><p>Changed Drowned AE to set Swim speed
+        equal to walking</p></li><li><p>Adjusted AC formula in Feral to not allow armor or
         shield</p></li><li><p>Added AE and End of Next Turn expiry to Hideous
         activity</p></li><li><p>Added Modify Item advancement to Infested to modify
         Familiar</p></li><li><p>Added immunity to Dehydration &amp; Malnutrition to
@@ -396,7 +396,7 @@ pages:
       systemId: dnd5e
       systemVersion: 6.1.2
       createdTime: 1796259668205
-      modifiedTime: 1796259846682
+      modifiedTime: 1796672837221
       lastModifiedBy: magehandpress000
       duplicateSource: null
       exportSource: null
