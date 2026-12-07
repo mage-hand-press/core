@@ -120,6 +120,8 @@
 			"Explosive": "Explosive",
 			"Foregrip": "Foregrip",
 			"Heat": "Heat",
+			"Hex": "Hex",
+			"HexAbbr": "Hx",
 			"Misfire": "Misfire",
 			"Mounted": "Mounted",
 			"Nonlethal": "Nonlethal",
